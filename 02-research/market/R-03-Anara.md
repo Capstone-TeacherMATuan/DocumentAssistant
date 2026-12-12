@@ -146,39 +146,52 @@ Mức ưu tiên dưới đây là đề xuất BA, chưa phải backlog đã ch�
 - `DOC-IMG`: 1 tài liệu PDF bằng hình ảnh scan, không có văn bản.
 
 **Plan:**
-| ID | Thao tác dự kiến | Tiêu chí quan sát | Trạng thái |
-| --- | --- | --- | --- |
-| EXP-10-PRE | Kiểm tra mức Usage trước khi thực hiện các test bên dưới | Ghi nhận mức Usage (sử dụng cho EXP-10) | NOT RUN |
-| EXP-01 | Import lần lượt 4 tài liệu đã chuẩn bị vào một folder | Quan sát cột `Full text`, độ khớp metadata | NOT RUN |
-| EXP-02 | Thực hiện thêm annotation, comment | Kiểm tra annotation và comment đã thêm sau khi tải lại trang hoặc đóng tài liệu và mở lại | NOT RUN |
-| EXP-03 | Bôi đen 1 đoạn văn bản, chọn `Copy with citation`, mở 1 file trắng và paste đoạn đã copy -> Thay đổi Citation format | Kiểm tra kết quả copy được gắn kèm trích dẫn, format trích dẫn đúng format đã chọn và thay đổi khi đổi format. | NOT RUN |
-| EXP-04 | Dùng `@mention` để giới hạn source trong tài liệu `DOC-EN`, hỏi 5 câu liên quan đến tài liệu trên | Ghi nhận số câu trả lời đúng, số trích dẫn phù hợp | NOT RUN |
-| EXP-05 | Dùng `@Library` để giới hạn source trong các tài liệu đã import, hỏi 3 câu yêu cầu kiểm tra chéo giữa các tài liệu | Ghi nhận số câu trả lời đúng, số trích dẫn phù hợp | NOT RUN |
-| EXP-06 | Dùng `@mention` để giới hạn source trong 1 tài liệu nhất định, hỏi 2 câu không có trong tài liệu | Ghi nhận câu trả lời của AI | NOT RUN |
-| EXP-07 | Sử dụng chức năng export với tài liệu đã thử ở EXP-03 | Kiểm tra tài liệu được export: kiểu file, nội dung, các trích dẫn | NOT RUN |
-| EXP-08 | Tạo matrix (View) gồm 3 cột trên 3 tài liệu có văn bản (trừ `DOC-IMG`) | Đối chiếu từng ô với nguồn, ghi nhận số kết quả sai | NOT RUN |
-| EXP-09 | Sử dụng chức năng Share thư mục | Ghi nhận giới hạn tài khoản Free | NOT RUN |
-| EXP-10 | Kiểm tra mức Usage sau khi thực hiện các test trên, đối chiếu với kết quả từ EXP-10-PRE; kiểm tra mức Usage vào thời điểm reset | Ghi nhận mức tiêu thụ Daily usage và thời điểm reset, quan sát thời điểm Usage được reset | NOT RUN |
+| ID | Thao tác dự kiến | Tiêu chí quan sát | Trạng thái | Note |
+| --- | --- | --- | --- | --- |
+| EXP-10-PRE | Kiểm tra mức Usage trước khi thực hiện các test bên dưới | Ghi nhận mức Usage (sử dụng cho EXP-10) | DONE | |
+| EXP-01 | Import lần lượt 4 tài liệu đã chuẩn bị vào một folder | Quan sát cột `Full text`, độ khớp metadata | DONE | |
+| EXP-02 | Thực hiện thêm annotation, comment | Kiểm tra annotation và comment đã thêm sau khi tải lại trang hoặc đóng tài liệu và mở lại | DONE | |
+| EXP-03 | Bôi đen 1 đoạn văn bản, chọn `Copy with citation`, mở 1 file trắng và paste đoạn đã copy -> Thay đổi Citation format | Kiểm tra kết quả copy được gắn kèm trích dẫn, format trích dẫn đúng format đã chọn và thay đổi khi đổi format. | DONE | |
+| EXP-04 | Dùng `@mention` để giới hạn source trong tài liệu `DOC-EN`, hỏi 5 câu liên quan đến tài liệu trên | Ghi nhận số câu trả lời đúng, số trích dẫn phù hợp | PASS | |
+| EXP-05 | Dùng `@Library` để giới hạn source trong các tài liệu đã import, hỏi 3 câu yêu cầu kiểm tra chéo giữa các tài liệu | Ghi nhận số câu trả lời đúng, số trích dẫn phù hợp | FAIL | Citation sai do AI trả về thường chỉ đến 1 ảnh ở gần đoạn nội dung cần trích dẫn |
+| EXP-06 | Dùng `@mention` để giới hạn source trong 1 tài liệu nhất định, hỏi 2 câu không có trong tài liệu | Ghi nhận câu trả lời của AI | PASS | AI báo không có câu trả lời phù hợp trong tài liệu đã import |
+| EXP-07 | Sử dụng chức năng export với tài liệu đã thử ở EXP-03 | Kiểm tra tài liệu được export: kiểu file, nội dung, các trích dẫn | DONE | Không thể hiển thị công thức toán học được viết theo định dạng LaTeX, kể cả khi export dạng PDF LaTeX |
+| EXP-08 | Tạo matrix (View) gồm 3 cột trên 3 tài liệu có văn bản (trừ `DOC-IMG`) | Đối chiếu từng ô với nguồn, ghi nhận số kết quả sai | PASS |
+| EXP-09 | Sử dụng chức năng Share thư mục | Ghi nhận giới hạn tài khoản Free | DONE |
+| EXP-10 | Kiểm tra mức Usage sau khi thực hiện các test trên, đối chiếu với kết quả từ EXP-10-PRE; kiểm tra mức Usage vào thời điểm reset | Ghi nhận mức tiêu thụ Daily usage và thời điểm reset, quan sát thời điểm Usage được reset | PENDING | Đang chờ lượt reset usage tiếp theo |
 
 **Các chỉ số đề xuất:**
 - `QA_accuracy`: tỉ lệ AI trả lời đúng câu hỏi
+    + EXP-04: 100%
+    + EXP-05: 100%
+    + EXP-06: 100%
 - `citation_accuracy`: tỉ lệ AI trích dẫn đúng
+    + EXP-04: 100%
+    + EXP-05: 89.19%
+    + EXP-06: 90%
 - `matrix_accuracy`: tỉ lệ kết quả đúng trong matrix
+    + 100%
 - `AI_usage`: mức độ tiêu thụ usage sau các test trên
-Lưu ý: Chưa có số liệu, không gán PASS/FAIL trước khi chạy.
+    + 53% usage của gói Free
+
+**Lưu ý:**
+- Không gán PASS/FAIL khi chưa có số liệu và trước khi chạy, chỉ xét PASS/FAIL với tính năng sử dụng AI.
+- Tạm xét tiêu trí PASS là `QA_accuracy` >= 90% và `citation_accuracy` >= 90%
+- Dữ liệu kiểm chứng có quy mô nhỏ, kết quả chỉ mang giá trị tham khảo.
 
 ### 6.2. Evidence log
 
 | ID | Minh chứng dự kiến | Trạng thái |
 | --- | --- | --- |
-| E01 | Giao diện thư viện, trạng thái `Full text` và metadata tại tab Details | Pending |
-| E02 | Trình đọc PDF với highlight đa màu và danh sách Annotations | Pending |
-| E03 | Khung Ask chat và đoạn văn bản gốc được tô sáng khi bấm citation | Pending |
-| E04 | Phản hồi của AI với câu hỏi nằm ngoài nội dung tài liệu nguồn | Pending |
-| E05 | Bảng Literature Matrix (Views) và hộp thoại *Source evidence* của ô dữ liệu | Pending |
-| E06 | Thanh đo phần trăm `Usage` và thông tin gói tại `Settings > Billing` | Pending |
-| E07 | Hộp thoại giới hạn chia sẻ thư mục gói Free hoặc kết quả tệp Export | Pending |
-| E08 | Usage được reset: ảnh chụp mức usage trước và sau thời điểm reset có kèm timestamp | Pending |
+| E01 | Giao diện thư viện, trạng thái `Full text` và metadata tại tab Details | AVAILABLE |
+| E02 | Trình đọc PDF với highlight đa màu và danh sách Annotations | AVAILABLE |
+| E03 | Khung Ask chat và đoạn văn bản gốc được tô sáng khi bấm citation | AVAILABLE |
+| E04 | Phản hồi của AI với câu hỏi nằm ngoài nội dung tài liệu nguồn | AVAILABLE |
+| E05 | Bảng Literature Matrix (Views) và hộp thoại *Source evidence* của ô dữ liệu | AVAILABLE |
+| E06 | Thanh đo phần trăm `Usage` và thông tin gói tại `Settings > Billing` | AVAILABLE |
+| E07 | Hộp thoại giới hạn chia sẻ thư mục gói Free | AVAILABLE |
+| E08 | Kết quả tệp Export | AVAILABLE |
+| E09 | Usage được reset: ảnh chụp mức usage trước và sau thời điểm reset có kèm timestamp | PENDING |
 
 Đường dẫn lưu ảnh đề xuất: `02-research/market/evidence/R-03-anara/`. Chưa có thư mục/ảnh được tạo trong repo. Ảnh tài liệu của nhà cung cấp (nếu sử dụng) phải ghi rõ nguồn, không được xem là ảnh thực nghiệm. Không đưa dữ liệu cá nhân vào ảnh.
 
