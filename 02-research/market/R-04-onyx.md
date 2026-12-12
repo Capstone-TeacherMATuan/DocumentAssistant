@@ -7,9 +7,10 @@
 | Sprint / Task | S001 / R-04 |
 | Owner đề xuất | Hiếu Trần |
 | Reviewer đề xuất | Phuc Hau |
-| Trạng thái | **Proposed — Pending Approval** |
-| Phiên bản | 0.1 — Desk research |
+| Trạng thái | **Tested — Ready for Review** |
+| Phiên bản | 0.2 — Desk research & Hands-on test (Azure VM) |
 | Ngày khảo sát nguồn công khai | 10/12/2026 (UTC+7) |
+| Ngày thực nghiệm | 12/12/2026 (UTC+7) |
 | Hạn bản nháp / hoàn tất | 09/12/2026 22:00 / 10/12/2026 22:00 (UTC+7), chờ nhóm xác nhận |
 | Docs PR / Reviewer feedback | TBD — chưa tạo PR, chưa review |
 
@@ -51,7 +52,19 @@ Các pain point dưới đây tổng hợp từ tài liệu công bố của Ony
 
 ### 2.3. Trải nghiệm thực tế
 
-**Not yet tested.** Chưa dựng môi trường local (Docker) hoặc dùng thử bản Cloud. Chưa đo thực tế tốc độ lập chỉ mục, độ chính xác citation trên tài liệu tiếng Việt/Anh, hay mức tiêu thụ tài nguyên. Kịch bản kiểm chứng nằm ở mục 6.
+**Đã thực nghiệm trực tiếp (12/12/2026)** với **Onyx Community Edition `v5.2.3`** triển khai bằng Docker Compose trên **Microsoft Azure VM**:
+
+- **Môi trường triển khai (Azure VM):**
+  - **Cấu hình:** `Standard_D4s_v4` (4 vCPU, **16 GB RAM**, ổ đĩa 64 GB, Ubuntu Server 24.04 LTS) tại region `japaneast` (Resource Group `rg-onyx-test`), mở port `80` và `3000`.
+  - **Triển khai Docker:** Chạy cụm container đầy đủ (`relational_db`, `opensearch`, `cache`, `inference_model_server`, `indexing_model_server`, `api_server`, `background`, `mcp_server`, `web_server`, `nginx`) kèm `--profile s3-filestore` (`minio`, `object-store`) và biến `USER_AUTH_SECRET` trong `.env`.
+  - **Kết nối LLM:** Cấu hình qua `Custom Models (LiteLLM-compatible providers)` kết nối **Groq** với model `openai/gpt-oss-20b`.
+- **Ghi nhận rào cản tiếp cận thực nghiệm:**
+  - **Máy cá nhân 8 GB RAM (Windows + Docker Desktop):** `onyx-stack-api_server-1` liên tục bị hệ thống `Killed` (OOMKill) ngay khi khởi động do cụm service quá nặng.
+  - **Onyx Cloud:** Yêu cầu link mời/tạo workspace từ Onyx team, không cho tự đăng ký trực tiếp bằng email cá nhân tại trang đăng nhập.
+
+![Giao diện chính Onyx v5.2.3 trên Azure VM](evidence/R-04-onyx/MainUI.png)
+
+![Cấu hình kết nối Custom Models qua LiteLLM](evidence/R-04-onyx/ConnectToModel.png)
 
 ## 3. Bảng đối chiếu tính năng
 
@@ -96,7 +109,7 @@ Quy ước: **Có (DOC)** = có tài liệu chính thức mô tả; **Không** =
 | **Ưu:** Hybrid Search (`BM25` + `Vector`) + Inline Citations | Tài liệu RAG Onyx | Tham khảo cách nâng cao độ chính xác truy xuất và hiển thị bằng chứng từng đoạn |
 | **Ưu:** Mã nguồn mở MIT, hỗ trợ LLM local (Ollama/vLLM) | GitHub Onyx | Cho phép đọc code tham khảo kiến trúc pipeline và kiểm soát chi phí AI |
 | **Hạn chế:** Không có trình đọc PDF, annotation, metadata học thuật | Định vị Enterprise Search | Không thể dùng thay thế phần quản lý tài liệu/đọc PDF như Zotero; DocumentAssistant cần tự xây hoặc kết hợp |
-| **Hạn chế:** Yêu cầu hạ tầng tương đối nặng khi self-host | Kiến trúc Docker/K8s + Vector DB | Cần cân nhắc tài nguyên máy chủ nếu nhóm chọn kiến trúc tương tự |
+| **Hạn chế:** Yêu cầu hạ tầng nặng khi self-host | Thực nghiệm trên Windows 8 GB RAM (OOMKill) & Azure VM 16 GB RAM | Cần tối thiểu ~16 GB RAM để chạy ổn định cả stack; nhóm cần cân nhắc kiến trúc gọn nhẹ hơn |
 
 ### 4.3. Bảo mật và dữ liệu
 
@@ -123,28 +136,42 @@ Quy ước: **Có (DOC)** = có tài liệu chính thức mô tả; **Không** =
 
 ## 6. Nguồn chính thức, bằng chứng và kế hoạch kiểm chứng
 
-### 6.1. Test plan — chưa chạy
+### 6.1. Kết quả kiểm chứng thực nghiệm (Azure VM — 12/12/2026)
 
-Dự kiến dựng thử **Onyx Community Edition** qua Docker (hoặc dùng thử bản Cloud nếu có free trial) với 3 tài liệu PDF (gồm tiếng Việt và tiếng Anh) để kiểm chứng:
+Thực nghiệm trên **Onyx `v5.2.3` (Community Edition)** chạy trên Azure VM `Standard_D4s_v4` (16 GB RAM) với **3 file PDF mẫu** (2 tiếng Anh: `01_rag_architecture_guide.pdf`, `02_access_control_policy.pdf`; 1 tiếng Việt: `03_tai_lieu_nghien_cuu_tieng_viet.pdf`) và model `openai/gpt-oss-20b` (Groq).
 
-| ID | Thao tác dự kiến | Tiêu chí quan sát | Trạng thái |
+| ID | Thao tác thực hiện | Kết quả quan sát thực tế | Trạng thái |
 | --- | --- | --- | --- |
-| EXP-01 | Upload 3 PDF (Việt/Anh), kiểm tra trạng thái lập chỉ mục | Tài liệu được chunking và index thành công | Not run |
-| EXP-02 | Hỏi 5 câu có đáp án trong PDF | Ghi số câu đúng và độ chính xác của inline citation | Not run |
-| EXP-03 | Hỏi 2 câu ngoài nội dung tài liệu | Kiểm tra khả năng từ chối khi thiếu căn cứ | Not run |
-| EXP-04 | Kiểm tra phân quyền với 2 tài khoản/nhóm khác nhau | Tài khoản không có quyền không thể truy xuất nội dung qua RAG | Not run |
-| EXP-05 | Thử kết nối LLM local (Ollama) hoặc API key | Ghi nhận cấu hình và tài nguyên tiêu thụ | Not run |
+| **EXP-01** | Upload 3 PDF mẫu (Anh & Việt) trực tiếp vào khung chat | Tải lên và nhận diện cả 3 file PDF thành công (xem `EXP-01.png`) | **Pass** |
+| **EXP-02** | Hỏi 5 câu có đáp án trong 3 PDF (4 câu tiếng Anh, 1 câu tiếng Việt) | Trả lời chính xác **5/5 câu (100%)**, phản hồi nhanh (~1s), trích dẫn đúng tên file và mục (`§1`, `§2`), xử lý tốt cả nội dung tiếng Việt (xem `EXP-02.png`) | **Pass** |
+| **EXP-03** | Hỏi 2 câu hoàn toàn ngoài nội dung 3 PDF | Hệ thống kiểm tra kho tài liệu (3 steps) và **từ chối trả lời thay vì suy đoán**, liệt kê đúng 3 file hiện có trong kho (xem `EXP-03.png`) | **Pass** |
+| **EXP-04** | Kiểm tra phân quyền nâng cao với nhiều tài khoản | Chưa tạo tài khoản thứ 2 để test chéo; log khởi động xác nhận *"Enterprise Edition code is loaded. Paid features stay locked until a valid license is applied"* | **Partial / Noted** |
+| **EXP-05** | Đối chiếu tài nguyên triển khai local vs Azure Cloud | Máy local 8 GB RAM bị OOMKill (`api_server` bị kill); triển khai trên Azure VM `Standard_D4s_v4` (16 GB RAM, `japaneast`) chạy ổn định, chi phí ước tính ~$0.23–$0.26/giờ | **Pass** |
+
+**Chỉ số đo được:** `QA accuracy` = **5/5 (100%)**; `Out-of-scope refusal` = **2/2 (100%)**.
 
 ### 6.2. Evidence log
 
-Đường dẫn lưu ảnh đề xuất: `02-research/market/evidence/R-04-onyx/` (chưa tạo).
+Tất cả ảnh chụp màn hình thực nghiệm được lưu tại `02-research/market/evidence/R-04-onyx/`:
 
-| ID | Minh chứng dự kiến | Trạng thái |
-| --- | --- | --- |
-| E01 | Giao diện upload tài liệu và trạng thái index | Pending |
-| E02 | Câu trả lời RAG kèm inline citation mở đoạn nguồn | Pending |
-| E03 | Kết quả kiểm thử câu hỏi ngoài nguồn | Pending |
-| E04 | Kiểm thử phân quyền truy cập tài liệu | Pending |
+| ID | Minh chứng thực tế | File đính kèm | Trạng thái |
+| --- | --- | --- | --- |
+| **E00a** | Giao diện chính Onyx `v5.2.3` sau khi triển khai trên Azure VM | [MainUI.png](evidence/R-04-onyx/MainUI.png) | Done |
+| **E00b** | Màn hình cấu hình `Custom Models` (LiteLLM-compatible providers) | [ConnectToModel.png](evidence/R-04-onyx/ConnectToModel.png) | Done |
+| **E01** | Upload 3 file PDF mẫu (Anh/Việt) cùng model `openai/gpt-oss-20b` | [EXP-01.png](evidence/R-04-onyx/EXP-01.png) | Done |
+| **E02** | Kết quả trả lời chính xác 5/5 câu hỏi từ 3 PDF mẫu | [EXP-02.png](evidence/R-04-onyx/EXP-02.png) | Done |
+| **E03** | Onyx từ chối trả lời 2 câu hỏi ngoài nguồn tài liệu | [EXP-03.png](evidence/R-04-onyx/EXP-03.png) | Done |
+
+#### Hình ảnh minh chứng chi tiết
+
+**`EXP-01` — Đính kèm 3 file PDF mẫu trên giao diện Chat (`openai/gpt-oss-20b`):**
+![EXP-01 Upload 3 file PDF mẫu](evidence/R-04-onyx/EXP-01.png)
+
+**`EXP-02` — Kết quả trả lời chính xác 5/5 câu hỏi từ kho tài liệu Việt/Anh:**
+![EXP-02 Kết quả hỏi đáp 5 câu trong nguồn](evidence/R-04-onyx/EXP-02.png)
+
+**`EXP-03` — Từ chối trả lời khi câu hỏi không có căn cứ trong tài liệu:**
+![EXP-03 Từ chối câu hỏi ngoài nguồn](evidence/R-04-onyx/EXP-03.png)
 
 ### 6.3. References
 
@@ -158,8 +185,8 @@ Dự kiến dựng thử **Onyx Community Edition** qua Docker (hoặc dùng th�
 - [x] Có ứng viên, URL và lý do lựa chọn.
 - [x] Có bản desk research theo sáu mục thống nhất và nguồn chính thức.
 - [ ] Nhóm xác nhận ứng viên và phân công.
-- [ ] Thực nghiệm và đính kèm evidence.
+- [x] Thực nghiệm và đính kèm evidence; ghi rõ trường hợp không truy cập được.
 - [ ] Tạo PR vào `docs`, gắn link PR/file/evidence vào card Trello.
 - [ ] Reviewer (Phuc Hau) phản hồi và xác nhận tiêu chí hoàn thành.
 
-**Verdict hiện tại:** Proposed / chưa đủ điều kiện Done. Reviewer feedback: TBD.
+**Verdict hiện tại:** Ready for Review (đã hoàn tất desk research, triển khai thực nghiệm trên Azure VM và đính kèm evidence; chờ tạo PR và review). Reviewer feedback: TBD.
