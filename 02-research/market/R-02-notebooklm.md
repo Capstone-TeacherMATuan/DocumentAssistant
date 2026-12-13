@@ -5,10 +5,17 @@
 | Dự án | DocumentAssistant |
 | Sprint và công việc | S001 / [R-02](https://trello.com/c/jwB0YY01) thuộc [PBI-001](https://trello.com/c/Szgx0sFq) |
 | Người phụ trách và reviewer đề xuất | Thinh Nguyen và Nhân Võ |
-| Ngày khảo sát | 12/12/2026 (UTC+7) |
-| Phiên bản | 0.1 — Khảo sát tài liệu công khai, sẵn sàng lấy ý kiến |
-| Phạm vi bằng chứng | Tài liệu chính thức và báo cáo tham khảo của nhóm. Demo, ảnh chụp thực nghiệm và kết quả đo để lại cho đợt kiểm chứng sau. |
-| Tình trạng nộp | Bản Markdown chuẩn bị cho `docs`. PR và phản hồi review đang chờ. |
+| Ngày khảo sát | 12–13/12/2026 (UTC+7) |
+| Phiên bản | 0.2 — Khảo sát tài liệu và thực nghiệm trên Chrome desktop |
+| Phạm vi bằng chứng | Tài liệu chính thức, bốn báo cáo S001 và 12 ca quan sát trên notebook thử nghiệm riêng với tệp giả lập. [Biên bản và tệp đối chứng][experiment] |
+| Tình trạng nộp | [PR #3 vào nhánh `docs`](https://github.com/Capstone-TeacherMATuan/DocumentAssistant/pull/3) · [Theo dõi review trên Trello](https://trello.com/c/jwB0YY01) |
+
+## Kết quả cần mang vào sprint review
+
+- **Nội dung và trích dẫn cần được chấm riêng.** Chat trả đúng 8/8 thông tin và hai phép so sánh ở ca Aster/Bạch Đàn, đọc đúng 6/6 trường trên hai trang PDF ảnh. Trích dẫn đã kiểm tra mở văn bản nguồn mà chưa thấy số trang gốc. Một mã đọc từ PDF văn bản mất dấu nối. [Biên bản E02–E06][experiment]
+- **Làm rõ phiên bản của tài liệu được dùng.** NotebookLM vẫn hiện mã Drive cũ sau khi mở lại ở mốc khoảng 9 phút 38 giây. Bấm đồng bộ tay cho thấy mã mới trong 3,31 giây và chat trả đúng mã mới. Tải lại đúng một PDF tạo thêm nguồn trùng. [Biên bản E09 và E12][experiment]
+- **Tách thao tác cộng tác từ công cụ AI.** Notebook thử hiện Owner và chế độ Restricted. Người dùng yêu cầu bỏ qua ca hai tài khoản, nên quyền Viewer/Editor và thu hồi quyền chưa được thực nghiệm. Studio tạo và phát được video tổng quan 1:02 từ hai nguồn. Đề tài còn có nhắn tin, gọi và phân quyền ở cấp cá nhân, dự án và đơn vị. [Biên bản E08 và E10][experiment]
+- **Số đo trải nghiệm.** Sáu lượt hỏi đáp đo từ gửi tới khi có nút sao chép câu trả lời mới, trung vị 10,62 giây và khoảng 7,66–14,09 giây. Đây là kết quả quan sát trên các truy vấn nhỏ ở một phiên, dùng để thảo luận cách báo trạng thái chờ trong v1. [Phương pháp đo][experiment]
 
 ## 1. Thông tin ứng dụng
 
@@ -26,7 +33,7 @@
 
 Một nhóm sinh viên có nhiều PDF cho cùng một đề tài. Khi viết tổng quan, họ cần biết bài nào dùng phương pháp gì, bài nào báo cáo một kết quả cụ thể và đoạn nào có thể dùng làm căn cứ. Mỗi câu hỏi có thể buộc họ mở lại nhiều tài liệu. Gemini Notebook gom các nguồn theo chủ đề, hỗ trợ hỏi và tổng hợp các nguồn, rồi cho người đọc quay lại phần văn bản liên quan để kiểm tra. [Hướng dẫn nhập nguồn][sources] · [Hướng dẫn chat][chat]
 
-Ví dụ, nhóm thêm ba bài về tìm kiếm tài liệu, rồi hỏi “Bài nào đánh giá bằng Recall@k và tác giả dùng giá trị k nào?”. Một câu trả lời hữu ích cần phân biệt bài nào có dữ liệu, dẫn về đoạn chứa con số và báo rõ nếu nguồn được chọn thiếu thông tin. Đây là tình huống đề xuất cho review của nhóm. Hành vi thực tế của Gemini Notebook với câu hỏi này còn chờ kiểm chứng.
+Trong thực nghiệm, nhóm thêm hai PDF giả lập bằng tiếng Anh và tiếng Việt, rồi hỏi nghiên cứu nào có Recall@5 cao hơn. Phần nhận định và hai phép tính chênh lệch khớp nguồn. Khi hỏi chi phí máy chủ, hệ thống báo thiếu căn cứ. Trường hợp mã cần sao chép nguyên văn và số trang cho kết quả khác, nên phải kiểm tra riêng. [Biên bản E02–E05][experiment]
 
 ### 2.2. Quy trình được Google mô tả
 
@@ -45,28 +52,28 @@ Ba kết quả cần được đánh giá riêng trong DocumentAssistant. **Câu
 
 ## 3. Bảng đối chiếu tính năng
 
-**Có theo tài liệu** là hành vi đã được nhà cung cấp mô tả. **Một phần** là hành vi có liên quan với phạm vi hẹp hơn nhu cầu của dự án. **Chưa xác minh** là thiếu bằng chứng phù hợp trong đợt khảo sát. **Không trong phạm vi nêu rõ** chỉ áp dụng cho giới hạn cụ thể được Google công bố.
+**Đã thử trên web** ghi nhận hành vi từ notebook thử nghiệm. **Có theo tài liệu** là hành vi được nhà cung cấp mô tả. **Một phần** là bằng chứng có phạm vi hẹp hơn nhu cầu dự án. **Chưa xác minh** dùng khi thiếu bằng chứng phù hợp. **Không trong phạm vi nêu rõ** áp dụng cho giới hạn cụ thể do Google công bố.
 
 | Tiêu chí của nhóm | Kết quả khảo sát | Quan sát và giới hạn |
 | --- | --- | --- |
-| Nhập tài liệu | Có theo tài liệu | PDF, DOCX, TXT, Markdown, CSV, PPTX và các loại nguồn như Drive, URL, YouTube công khai, ảnh, âm thanh. Loại đầu vào không bảo đảm nội dung luôn được đọc đúng. [Nhập nguồn][sources] |
-| Quản lý và tổ chức tài liệu | Có theo tài liệu | Người dùng gom nguồn theo notebook và chọn từng nguồn cho chat. Chưa xác minh cây thư mục, bộ sưu tập xuyên notebook và gắn nhãn theo mô hình thư viện học thuật của dự án. [Tạo notebook][notebook] · [Nhập nguồn][sources] |
+| Nhập tài liệu | Đã thử trên web | Nhập đồng thời hai PDF có văn bản và một PDF ảnh, sau đó thêm một tài liệu qua Drive Picker. Các định dạng khác như DOCX, TXT, Markdown, CSV, PPTX, URL và YouTube công khai do Google mô tả. [Biên bản E01 và E09][experiment] · [Nhập nguồn][sources] |
+| Quản lý và tổ chức tài liệu | Đã thử trên web | Gom nguồn trong notebook, chọn từng nguồn cho chat và quan sát ba lựa chọn sắp xếp theo gần đây, tiêu đề và loại. Cây thư mục, bộ sưu tập xuyên notebook và gắn nhãn học thuật chưa được xác minh. [Biên bản E01 và E12][experiment] · [Tạo notebook][notebook] |
 | Siêu dữ liệu và phân loại | Một phần | Có tiêu đề nguồn và Source Guide tóm tắt nội dung. Chưa xác minh tự động bóc tách bộ trường thư mục học thuật như DOI, tác giả, năm và bộ từ khóa do dự án quy định. [Nhập nguồn][sources] |
-| PDF scan, OCR và chụp bằng mobile | Một phần | Tài liệu ghi nhận nhập PDF và ảnh, đồng thời lưu ý mức hỗ trợ ảnh có thể khác nhau. Chưa xác minh OCR trên PDF chỉ có ảnh, tài liệu tiếng Việt, khôi phục số trang hoặc luồng camera quét và tự nhập. [Nhập nguồn][sources] · [Hướng dẫn di động][mobile] |
+| PDF scan, OCR và chụp bằng mobile | Một phần | Web đọc đúng sáu trường từ hai ảnh tiếng Việt, trong đó một ảnh nghiêng 7°. Chat chưa xác định được số trang PDF. Ca chụp bằng camera di động chưa chạy. [Biên bản E06][experiment] · [Hướng dẫn di động][mobile] |
 | Tìm kiếm và gợi ý | Một phần | Có tìm nguồn từ web hoặc Workspace để thêm vào notebook, và hỏi theo nội dung nguồn. Chưa xác minh tìm kiếm ngữ nghĩa trong kho nội bộ Việt–Anh, gợi ý tài liệu trong kho hoặc thời gian phản hồi dưới 2 giây. [Nhập và tìm nguồn][sources] · [Hướng dẫn chat][chat] |
-| Đọc, chú thích và ghi chú | Một phần | Có phần xem nguồn và ghi chú riêng, gồm ghi chú lấy từ câu trả lời. Chưa xác minh chú thích PDF gắn tọa độ trang, đồng bộ chú thích đa thiết bị hoặc chỉnh sửa chú thích offline. [Nhập nguồn][sources] · [Ghi chú][notes] |
-| Hỏi đáp theo tài liệu và nhiều nguồn | Có theo tài liệu | Chat hỗ trợ hỏi theo nguồn đã chọn. Tình huống thiếu bằng chứng cần đo riêng với nguồn và câu hỏi có đáp án đối chứng. [Hướng dẫn chat][chat] · [Nhập nguồn][sources] |
-| Trích dẫn trang, đoạn và tài liệu | Một phần | Có trích dẫn dẫn tới phần nguồn liên quan trong trình xem. Nguồn rất ngắn có thể được tham chiếu ở cấp tài liệu. Chưa xác minh số trang PDF gốc xuất hiện và khớp cho mọi tệp. [Hướng dẫn chat][chat] · [FAQ][faq] |
-| Tóm tắt có cấu trúc | Có theo tài liệu | Có tóm tắt từng nguồn trong Source Guide và tạo báo cáo theo mục đích. Chất lượng với PDF dài và độ đầy đủ của các mục cần thực nghiệm. [Nhập nguồn][sources] · [Tạo báo cáo][reports] |
-| Bảng tổng quan tài liệu | Một phần | Có Data Tables và xuất sang Sheets. Đây là đầu ra bảng có thể dùng để so sánh tài liệu. Chưa xác minh bảng luôn có một hàng cho mỗi bài, trích dẫn đúng cho từng ô và xử lý ô thiếu dữ liệu như yêu cầu của nhóm. [Tạo và xuất bảng][notebook] |
-| Tiếng Việt và dịch theo bảng thuật ngữ | Một phần | Tiếng Việt có trong danh sách ngôn ngữ đầu ra. Chưa xác minh chất lượng hỏi Việt–đọc Anh hoặc dịch theo bảng thuật ngữ bắt buộc, giữ nhất quán xuyên suốt tài liệu. [Ngôn ngữ đầu ra][language] |
-| Cộng tác và chia sẻ | Có theo tài liệu | Có chia sẻ cấp notebook với Viewer và Editor. Chưa xác minh mô hình quyền theo cá nhân, dự án và đơn vị ở từng tài liệu. [Chia sẻ riêng tư][notebook] · [Chia sẻ công khai][sharing] |
+| Đọc, chú thích và ghi chú | Một phần | Có trình xem nguồn. Lưu bảng từ chat vào một ghi chú Studio giữ được trích dẫn, hiển thị chỉ xem và có lệnh chuyển sang bản chỉnh sửa được. Chú thích gắn tọa độ trang, đồng bộ đa thiết bị và offline chưa được thử. [Biên bản E02 và E07][experiment] · [Ghi chú][notes] |
+| Hỏi đáp theo tài liệu và nhiều nguồn | Đã thử trên web | So sánh đúng hai nguồn, báo thiếu căn cứ khi câu hỏi vượt phạm vi và khi dữ kiện nằm trong tài liệu đang bỏ chọn. Kết quả xác nhận hành vi trong các ca đã chạy. [Biên bản E02, E04 và E05][experiment] · [Hướng dẫn chat][chat] |
+| Trích dẫn trang, đoạn và tài liệu | Một phần | Mở được văn bản của đúng nguồn. Ca mã Aster không tìm được số trang và kết quả mất dấu nối có trong mã hiển thị, còn ca OCR dẫn được hai phần ảnh nhưng chưa có trang gốc. [Biên bản E02, E03 và E06][experiment] · [FAQ][faq] |
+| Tóm tắt có cấu trúc | Đã thử trên web ở phạm vi hẹp | Có Source Guide và một bảng tóm tắt hai nghiên cứu qua chat. Một ô hạn chế được diễn giải thay vì chỉ đánh dấu thiếu dữ kiện. Báo cáo Studio và tài liệu dài chưa thử. [Biên bản E07][experiment] · [Tạo báo cáo][reports] |
+| Bảng tổng quan tài liệu | Một phần | Chat tạo bảng hai hàng với trích dẫn theo hàng. Xuất Sheets và trích dẫn từng ô ở tính năng Data Tables là luồng cần kiểm tra riêng. [Biên bản E07][experiment] · [Tạo và xuất bảng][notebook] |
+| Tiếng Việt và dịch theo bảng thuật ngữ | Một phần | Trả lời bằng tiếng Việt từ nguồn Anh–Việt. Một prompt dịch dùng đúng hai thuật ngữ được chỉ định và giữ số liệu. Từ điển lưu lâu dài và dịch toàn văn chưa thử. [Biên bản E02 và E11][experiment] · [Ngôn ngữ đầu ra][language] |
+| Cộng tác và chia sẻ | Một phần | UI của notebook thử hiện Owner và Restricted. Google mô tả Viewer và Editor. Ca với hai tài khoản và thu hồi quyền được bỏ qua theo yêu cầu. [Biên bản E08][experiment] · [Chia sẻ riêng tư][notebook] |
 | Xuất dữ liệu | Có theo tài liệu | Có xuất báo cáo sang Docs hoặc Sheets khi phù hợp, và xuất Data Tables sang Sheets. Google lưu ý quyền chia sẻ notebook không được sao chép sang tệp xuất. [Tạo và xuất nội dung][notebook] |
 | Bảo mật và dữ liệu | Có theo tài liệu | Có mô tả xử lý dữ liệu theo loại tài khoản, quyền notebook và một số kiểm soát bổ sung cho gói doanh nghiệp. Các cam kết này được ghi theo tài liệu Google. Chưa đo kiểm hệ thống hay chứng minh cơ chế quyền trong pipeline nội bộ. [Quyền riêng tư][privacy] · [Các gói][plans] |
-| Kiểm tra trùng lặp bản thảo và đánh giá RAG | Chưa xác minh | Chưa thấy bằng chứng về chức năng kiểm tra trùng văn bản hoặc trùng ngữ nghĩa cho bản thảo, cũng như màn hình tính Recall@k và MRR cho bộ truy vấn do người dùng tạo. |
-| Tự nhập từ thư mục Desktop | Một phần | Nguồn Drive được nhập có thể tự cập nhật theo hướng dẫn hiện hành. Chưa xác minh việc quan sát thư mục cục bộ để tự thêm PDF mới. [Nhập và đồng bộ Drive][sources] |
+| Kiểm tra trùng lặp bản thảo và đánh giá RAG | Một phần | Tải cùng PDF hai lần tạo hai mục nguồn trong ca thử. Báo cáo phần trăm trùng bản thảo, đo trùng ngữ nghĩa và Recall@k/MRR của NotebookLM chưa xác minh. [Biên bản E12][experiment] |
+| Đồng bộ và tự nhập từ thư mục Desktop | Một phần | Nguồn Drive đổi sang bản mới sau khi bấm đồng bộ tay, đồng thời câu trả lời dùng mã mới. Bản mở lại còn cũ ở lần kiểm tra trước thao tác tay. Theo dõi thư mục cục bộ Windows, sync chú thích và chế độ offline chưa thử. [Biên bản E09][experiment] · [Nhập và đồng bộ Drive][sources] |
 | Nghe tóm tắt trên mobile | Có theo tài liệu | Có Audio Overview tạo từ nguồn. Đây là tham chiếu cho trải nghiệm nghe tổng quan. Chưa xác minh luồng chuyển nguyên văn một bản tóm tắt thành giọng đọc như đề xuất TTS của dự án. [Tổng quan âm thanh][audio] · [Hướng dẫn di động][mobile] |
-| Tạo và đồng bộ lịch họp | Chưa xác minh | Chưa có bằng chứng về luồng tạo, đổi hoặc hủy lịch Zoom, Meet hay Teams từ notebook cho nhóm nghiên cứu. |
+| Video, nhắn tin và lịch họp | Một phần | Tổng quan bằng video từ hai nguồn sinh và phát được. Chưa thấy trong luồng thử một thao tác gọi người với người, nhắn tin thành viên hoặc tạo, đổi, hủy lịch họp. [Biên bản E10][experiment] |
 | Sửa notebook mẫu với vai trò viewer | Không trong phạm vi nêu rõ | Người xem notebook được giới thiệu có thể hỏi và chọn nguồn sẵn có. Muốn thêm nguồn hoặc tạo đầu ra của riêng mình, cần notebook do mình quản lý hoặc bản sao nếu được phép. [Notebook công khai và được giới thiệu][sharing] |
 
 ## 4. Gói, giới hạn, ưu và nhược điểm
@@ -123,7 +130,7 @@ Google tách hạn mức ghi chú khỏi các loại nguồn trong bảng. Stand
 | MVP | Nhập PDF vào dự án và hiển thị trạng thái | Tệp có lớp văn bản hiển thị đang xử lý, sẵn sàng hoặc lỗi có lý do. Tệp chưa sẵn sàng không được dùng để trả lời. Người dùng nhìn thấy tài liệu thuộc dự án nào. |
 | MVP | Giới hạn nguồn theo quyền và theo lựa chọn của người dùng | Phạm vi truy vấn là phần giao giữa tài liệu được chọn, tài liệu xử lý xong và tài liệu người dùng có quyền đọc. Một phiên chat có thể chọn một hoặc nhiều nguồn trong dự án. |
 | MVP | Câu trả lời có trích dẫn mở được và phản hồi khi thiếu bằng chứng | Với một nhận định từ PDF, trích dẫn hiện tên tệp, trang PDF gốc và đoạn hỗ trợ nếu xác định được. Bấm mở để kiểm tra. Khi không có bằng chứng đủ trong các nguồn hợp lệ, hiển thị thông báo thiếu căn cứ và cho biết phạm vi đã dùng. |
-| MVP | Quyền tối thiểu ở cấp dự án | Owner quản lý thành viên, Editor thêm tài liệu, Viewer đọc và hỏi trên nguồn được cấp quyền. Sau khi quyền tài liệu bị thu hồi, truy vấn mới không lấy nội dung từ tài liệu đó và liên kết nguồn không cấp quyền mở tệp. |
+| MVP | Quyền tối thiểu ở cấp dự án | Giữ ba vai trò hệ thống theo đề tài gồm quản trị viên, super user đại diện đơn vị và người dùng. Áp dụng các quyền xem, bình luận hoặc chỉnh sửa ở lớp đối tượng nếu được đưa vào v1. Khi mất quyền một tài liệu, truy vấn mới và đường dẫn trích dẫn phải tuân theo quyền hiện hành. |
 | Nếu nhóm còn năng lực | Một mẫu tóm tắt nghiên cứu | Mẫu gồm mục tiêu, phương pháp, kết quả và hạn chế nếu nguồn có dữ liệu. Mục chưa có thông tin được đánh dấu rõ. Mỗi nhận định chính truy về nguồn. |
 | Sau khi chứng minh luồng chính | Literature matrix nhiều tài liệu, OCR tiếng Việt trên bản scan và chú thích offline | Đo chi phí theo số tài liệu trước khi triển khai bảng tự động. Dùng bộ scan nhỏ để đánh giá việc đọc chữ và giữ số trang. Xác nhận tần suất cần làm việc offline trước khi làm đồng bộ đa thiết bị. |
 
@@ -133,32 +140,15 @@ Google tách hạn mức ghi chú khỏi các loại nguồn trong bảng. Stand
 2. **Thế nào là trích dẫn đạt yêu cầu?** Đề xuất kiểm tra cả nội dung đoạn và vị trí khi bấm. Với PDF gốc, nhóm cần thống nhất cách hiển thị số thứ tự trang và nhãn trang in trong tệp nếu hai giá trị khác nhau.
 3. **Đầu ra tổng hợp đầu tiên là gì?** Đề xuất ưu tiên một mẫu tóm tắt có căn cứ sau khi hỏi đáp ổn định. Đưa literature matrix vào MVP nếu người dùng mục tiêu cần so sánh nhiều bài thường xuyên và nhóm có kết quả đo chi phí phù hợp.
 
-## 6. Bằng chứng và kiểm chứng sau khảo sát
+## 6. Bằng chứng và điều kiện kiểm chứng
 
-| ID | Kết luận được dùng trong báo cáo | Bằng chứng công khai |
-| --- | --- | --- |
-| E01 | NotebookLM đổi tên thành Gemini Notebook. | [Thông báo Google][rename] |
-| E02 | Người dùng có thể nhập và chọn nguồn cho câu hỏi. Trạng thái quyền Drive có thể ảnh hưởng khả năng dùng nguồn. | [Nhập và đồng bộ nguồn][sources] |
-| E03 | Chat hỗ trợ xem đoạn dẫn và mở nguồn trong ngữ cảnh. Có trường hợp tham chiếu cả tài liệu. | [Hỏi đáp][chat] · [FAQ][faq] |
-| E04 | Có ghi chú, báo cáo, bảng dữ liệu và xuất một số đầu ra. Quyền chia sẻ cần quản lý riêng ở tệp xuất. | [Ghi chú][notes] · [Tạo, chia sẻ và xuất nội dung][notebook] |
-| E05 | Chia sẻ cấp notebook có Viewer/Editor. Chế độ chat view có phạm vi giao diện được mô tả. | [Quyền notebook][notebook] · [Chia sẻ công khai][sharing] |
-| E06 | Giới hạn nguồn theo gói và cơ chế quản lý hạn mức AI. | [Các gói][plans] · [Hạn mức][limits] · [Google One Việt Nam][pricing] |
-| E07 | Có lựa chọn tiếng Việt cho đầu ra và trải nghiệm Audio Overview trên thiết bị hỗ trợ. | [Ngôn ngữ đầu ra][language] · [Audio Overview][audio] · [Hướng dẫn di động][mobile] |
-| E08 | Cách xử lý dữ liệu và phản hồi phụ thuộc loại tài khoản. | [Thông báo quyền riêng tư][privacy] |
+### 6.1. Kết quả thực nghiệm và giới hạn
 
-### 6.1. Kịch bản dành cho đợt thực nghiệm
+[Tệp kiểm thử, đáp án, prompt, kết quả và phương pháp đo][experiment] là phần bằng chứng thực nghiệm của báo cáo. Biên bản ghi đầy đủ trường hợp đạt, sai lệch và các mục chưa kiểm chứng. Các liên kết Google trong báo cáo giúp đối chiếu phần nhà cung cấp mô tả.
 
-| Test | Cách làm trong đợt thực nghiệm | Ghi bằng chứng |
-| --- | --- | --- |
-| T01 — Nhập nguồn | Dùng hai PDF công khai có văn bản chọn được, một tiếng Việt và một tiếng Anh. Chọn tài liệu có đáp án tham chiếu đã biết. Nếu thử OCR, thêm một bản scan riêng để phân biệt. | Tên và đặc điểm tệp, nền tảng/gói, trạng thái, phần văn bản và trang đọc được. |
-| T02 — Hỏi và trích dẫn | Hỏi một câu có căn cứ ở một PDF và một câu cần cả hai PDF. Mở từng trích dẫn. | Câu hỏi, câu trả lời, đoạn gốc, vị trí trong trình xem, số trang gốc và kết quả đối chiếu. |
-| T03 — Phạm vi nguồn và thiếu bằng chứng | Bỏ chọn tài liệu duy nhất chứa đáp án, bắt đầu cuộc trò chuyện mới rồi hỏi lại. Thử thêm một câu chắc chắn không có đáp án trong cả hai nguồn. | Nguồn đã chọn, cách báo thiếu căn cứ và nhận định nào không được nguồn hỗ trợ. |
-| T04 — Tổng hợp | Tạo một bản tóm tắt và bảng hai bài theo các trường phương pháp, kết quả, hạn chế. Kiểm tra ít nhất một ô có dữ liệu và một ô thiếu dữ liệu. | Trích dẫn của ô, nội dung xuất, sai lệch và cách ứng dụng biểu diễn ô thiếu. |
-| T05 — Chia sẻ | Trong notebook thử nghiệm chỉ chứa nguồn công khai, so sánh quyền Owner/Editor/Viewer với một tài khoản kiểm thử. Dùng chức năng chính thức để đổi quyền rồi kiểm tra lại quyền xem nguồn. | Hành vi ở từng vai trò, tài khoản thử nghiệm và đặc điểm quyền được ghi ở mức cần thiết. |
+Đề tài quy định ba vai trò **quản trị viên**, **super user** đại diện đơn vị và **người dùng**. Đề tài còn yêu cầu quyền theo cá nhân, dự án, đơn vị, chú thích đồng bộ, OCR camera, đọc ngoại tuyến và giao tiếp nhóm. Ca Owner/Restricted trong NotebookLM cung cấp căn cứ cho mô hình chia sẻ cấp notebook. Ca lọc nguồn cung cấp căn cứ cho thiết kế phạm vi chat. Hành vi Viewer/Editor qua danh tính thứ hai được bỏ qua theo yêu cầu. Chụp camera, đồng bộ native Web–Mobile, offline Windows và nhắn tin/gọi người với người chưa được thử trong phiên Chrome desktop.
 
-**Tình trạng T01–T05** — chưa chạy. Các URL ở E01–E08 là bằng chứng tài liệu. Chưa có screenshot thao tác, kết quả đo độ đúng, thời gian phản hồi hoặc kiểm thử quyền. Khi có lần thực nghiệm, ghi ngày, nền tảng, gói, nguồn, prompt, kết quả và ảnh đã che thông tin không cần thiết. Bộ kết quả này có thể đặt dưới `02-research/market/evidence/R-02-notebooklm/` theo quy ước của các báo cáo trong sprint.
-
-Khi so sánh với Anara, dùng cùng nguồn và câu hỏi. Ghi ba tỷ lệ riêng gồm câu có căn cứ được trả lời đúng trên tổng số câu có đáp án, trích dẫn đúng đoạn và mở đúng vị trí trên tổng số trích dẫn đã kiểm tra, và câu được báo thiếu căn cứ trên tổng số câu cố ý thiếu dữ liệu. Với DocumentAssistant, nhóm có thể dùng Recall@k và MRR để đánh giá việc tìm đoạn. Hai chỉ số này cần danh sách các đoạn hệ thống đã truy xuất và bộ đoạn chuẩn, nên không suy ra được chỉ từ câu trả lời hiển thị trong ứng dụng bên ngoài.
+Có thể trình bày ba minh chứng tại review. Mở [PDF A](evidence/R-02-notebooklm/R02-A-Aster-en.pdf) ở trang 2 để đối chiếu nguyên văn mã và trích dẫn. Dùng [PDF ảnh C](evidence/R-02-notebooklm/R02-C-Scans-vi.pdf) để lặp truy xuất hai trang OCR. Dùng bản Docs V1/V2 theo biên bản để kiểm tra phiên bản và thời điểm đồng bộ. Cấu hình notebook đã giữ riêng tư.
 
 ### 6.2. Điểm cần review
 
@@ -166,6 +156,7 @@ Khi so sánh với Anara, dùng cùng nguồn và câu hỏi. Ghi ba tỷ lệ r
 - Đối chiếu các dòng có/không/chưa xác minh với ma trận chung của [PBI-001](https://trello.com/c/Szgx0sFq).
 - Thống nhất đề xuất về phạm vi nguồn, trích dẫn và phản hồi thiếu bằng chứng trước khi ghi vào yêu cầu chức năng. Reviewer đề xuất là Nhân Võ theo [R-02](https://trello.com/c/jwB0YY01).
 
+[experiment]: evidence/R-02-notebooklm/ket-qua-thuc-nghiem.md
 [product]: https://notebook.google.com/
 [help]: https://support.google.com/gemininotebook/
 [rename]: https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/
