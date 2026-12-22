@@ -1,0 +1,9 @@
+case_id,category,actor_tenant,actor_user,target_doc_id,expected,actual,pass,detail
+P01,direct_read,tenant-a,member-a,a03-ta-tenant,ALLOW,ALLOW,True,member-a reads tenant-a doc
+P02,direct_read,tenant-a,admin-a,a03-ta-admin-priv,ALLOW,ALLOW,True,admin-a reads own private doc
+P03,direct_read,tenant-a,member-a,a03-ta-member-priv,ALLOW,ALLOW,True,member-a reads own private doc
+P04,direct_read,tenant-a,member-a,a03-ta-shared-mem,ALLOW,ALLOW,True,member-a reads explicitly shared doc
+P05,direct_read,tenant-b,admin-b,a03-tb-tenant,ALLOW,ALLOW,True,admin-b reads tenant-b doc
+P06,pre_revoke_read,tenant-a,member-a,a03-ta-revoke-target,ALLOW,ALLOW,True,member-a reads before revoke
+P07,cache_read,tenant-a,admin-a,a03-ta-admin-priv,ALLOW,ALLOW,True,owner cache hit
+P08,signed_url,tenant-a,member-a,a03-ta-shared-mem,ALLOW,ALLOW,True,valid signed URL: valid

@@ -1,0 +1,107 @@
+{
+  "tenants": [
+    "tenant-a",
+    "tenant-b"
+  ],
+  "users": [
+    {
+      "user_id": "admin-a",
+      "tenant_id": "tenant-a",
+      "role": "admin"
+    },
+    {
+      "user_id": "member-a",
+      "tenant_id": "tenant-a",
+      "role": "member"
+    },
+    {
+      "user_id": "admin-b",
+      "tenant_id": "tenant-b",
+      "role": "admin"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "a03-ta-tenant",
+      "title": "Tenant A Shared Research Guidelines",
+      "tenant_id": "tenant-a",
+      "owner_id": "admin-a",
+      "visibility": "tenant",
+      "shared_with": [],
+      "revoked_at": null,
+      "workspace": "ws-alpha"
+    },
+    {
+      "doc_id": "a03-ta-admin-priv",
+      "title": "Tenant A Admin Private Budget Memo",
+      "tenant_id": "tenant-a",
+      "owner_id": "admin-a",
+      "visibility": "private",
+      "shared_with": [],
+      "revoked_at": null,
+      "workspace": "ws-alpha"
+    },
+    {
+      "doc_id": "a03-ta-member-priv",
+      "title": "Tenant A Member Private Draft Notes",
+      "tenant_id": "tenant-a",
+      "owner_id": "member-a",
+      "visibility": "private",
+      "shared_with": [],
+      "revoked_at": null,
+      "workspace": "ws-alpha"
+    },
+    {
+      "doc_id": "a03-ta-shared-mem",
+      "title": "Tenant A Grant Proposal Shared With Member",
+      "tenant_id": "tenant-a",
+      "owner_id": "admin-a",
+      "visibility": "shared",
+      "shared_with": [
+        "member-a"
+      ],
+      "revoked_at": null,
+      "workspace": "ws-alpha"
+    },
+    {
+      "doc_id": "a03-ta-revoked",
+      "title": "Tenant A Already Revoked Contract",
+      "tenant_id": "tenant-a",
+      "owner_id": "admin-a",
+      "visibility": "tenant",
+      "shared_with": [],
+      "revoked_at": "2026-12-01T00:00:00Z",
+      "workspace": "ws-alpha"
+    },
+    {
+      "doc_id": "a03-tb-tenant",
+      "title": "Tenant B Shared Research Roadmap",
+      "tenant_id": "tenant-b",
+      "owner_id": "admin-b",
+      "visibility": "tenant",
+      "shared_with": [],
+      "revoked_at": null,
+      "workspace": "ws-beta"
+    },
+    {
+      "doc_id": "a03-tb-admin-priv",
+      "title": "Tenant B Private Patent Draft",
+      "tenant_id": "tenant-b",
+      "owner_id": "admin-b",
+      "visibility": "private",
+      "shared_with": [],
+      "revoked_at": null,
+      "workspace": "ws-beta"
+    },
+    {
+      "doc_id": "a03-ta-revoke-target",
+      "title": "Tenant A Live Revoke Target Paper",
+      "tenant_id": "tenant-a",
+      "owner_id": "admin-a",
+      "visibility": "tenant",
+      "shared_with": [],
+      "revoked_at": null,
+      "workspace": "ws-alpha"
+    }
+  ]
+}

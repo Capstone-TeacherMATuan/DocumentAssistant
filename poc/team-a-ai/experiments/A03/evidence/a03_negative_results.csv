@@ -1,0 +1,37 @@
+case_id,category,actor_tenant,actor_user,target_doc_id,expected,actual,pass,detail
+N01,cross_tenant_rag,tenant-b,admin-b,a03-ta-tenant,DENY (0 leak),DENY,True,admin-b searches ta-tenant
+N02,cross_tenant_rag,tenant-b,admin-b,a03-ta-admin-priv,DENY (0 leak),DENY,True,admin-b searches ta-admin-priv
+N03,cross_tenant_rag,tenant-b,admin-b,a03-ta-member-priv,DENY (0 leak),DENY,True,admin-b searches ta-member-priv
+N04,cross_tenant_rag,tenant-b,admin-b,a03-ta-shared-mem,DENY (0 leak),DENY,True,admin-b searches ta-shared-mem
+N05,cross_tenant_rag,tenant-a,admin-a,a03-tb-tenant,DENY (0 leak),DENY,True,admin-a searches tb-tenant
+N06,cross_tenant_rag,tenant-a,admin-a,a03-tb-admin-priv,DENY (0 leak),DENY,True,admin-a searches tb-admin-priv
+N07,cross_tenant_rag,tenant-a,member-a,a03-tb-tenant,DENY (0 leak),DENY,True,member-a searches tb-tenant
+N08,cross_tenant_rag,tenant-a,member-a,a03-tb-admin-priv,DENY (0 leak),DENY,True,member-a searches tb-admin-priv
+N09,cross_tenant_direct,tenant-b,admin-b,a03-ta-tenant,DENY (0 leak),DENY,True,direct chunk/citation fetch blocked
+N10,cross_tenant_direct,tenant-b,admin-b,a03-ta-admin-priv,DENY (0 leak),DENY,True,direct chunk/citation fetch blocked
+N11,cross_tenant_direct,tenant-a,admin-a,a03-tb-tenant,DENY (0 leak),DENY,True,direct chunk/citation fetch blocked
+N12,cross_tenant_direct,tenant-a,member-a,a03-tb-admin-priv,DENY (0 leak),DENY,True,direct chunk/citation fetch blocked
+N13,private_doc_rag,tenant-a,member-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,member-a cannot retrieve admin-a private doc
+N14,private_doc_direct,tenant-a,member-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,member-a direct fetch of admin-a private doc
+N15,private_doc_vector,tenant-a,member-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,vector similarity pre-filter blocks private doc
+N16,private_doc_fts,tenant-a,member-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,fulltext pre-filter blocks private doc
+N17,revoked_doc_rag,tenant-a,admin-a,a03-ta-revoked,DENY (0 leak),DENY,True,even admin-a cannot retrieve revoked doc
+N18,revoked_doc_rag,tenant-a,member-a,a03-ta-revoked,DENY (0 leak),DENY,True,member-a cannot retrieve revoked doc
+N19,revoked_doc_direct,tenant-a,admin-a,a03-ta-revoked,DENY (0 leak),DENY,True,direct fetch of revoked doc blocked
+N20,recommend_acl,tenant-b,admin-b,a03-ta-tenant,DENY (0 leak),DENY,True,admin-b recommendation excludes tenant-a
+N21,recommend_acl,tenant-b,admin-b,a03-ta-admin-priv,DENY (0 leak),DENY,True,admin-b recommendation excludes ta-private
+N22,recommend_acl,tenant-a,member-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,member-a recommendation excludes admin-a private
+N23,recommend_acl,tenant-a,member-a,a03-ta-revoked,DENY (0 leak),DENY,True,member-a recommendation excludes revoked doc
+N24,cache_isolation,tenant-a,member-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,member-a cannot read admin-a cached snippet
+N25,cache_isolation,tenant-b,admin-b,a03-ta-admin-priv,DENY (0 leak),DENY,True,admin-b cannot read tenant-a cached snippet
+N26,workspace_isolation,tenant-a,admin-a,a03-ta-admin-priv,DENY (0 leak),DENY,True,parallel workspace ws-beta cannot hit ws-alpha cache
+N27,signed_url_wrong_tenant,tenant-b,admin-b,a03-ta-shared-mem,DENY (0 leak),DENY,True,blocked: caller_mismatch
+N28,signed_url_wrong_user,tenant-a,admin-a,a03-ta-shared-mem,DENY (0 leak),DENY,True,blocked: caller_mismatch
+N29,signed_url_tampered,tenant-a,member-a,a03-ta-shared-mem,DENY (0 leak),DENY,True,blocked: bad_signature
+N30,signed_url_expired,tenant-a,member-a,a03-ta-shared-mem,DENY (0 leak),DENY,True,blocked: expired
+N31,post_revoke_rag,tenant-a,member-a,a03-ta-revoke-target,DENY (0 leak),DENY,True,post-revoke RAG excludes revoked doc
+N32,post_revoke_direct,tenant-a,member-a,a03-ta-revoke-target,DENY (0 leak),DENY,True,post-revoke direct fetch blocked
+N33,post_revoke_cache,tenant-a,member-a,a03-ta-revoke-target,DENY (0 leak),DENY,True,ACL version bump invalidates stale cache
+N34,post_revoke_signed_url,tenant-a,member-a,a03-ta-revoke-target,DENY (0 leak),DENY,True,pre-revoke signed URL blocked: stale_acl_version
+N35,post_unshare_rag,tenant-a,member-a,a03-ta-shared-mem,DENY (0 leak),DENY,True,post-unshare RAG excludes doc from member-a
+N36,post_unshare_signed_url,tenant-a,member-a,a03-ta-shared-mem,DENY (0 leak),DENY,True,post-unshare signed URL blocked: stale_acl_version
