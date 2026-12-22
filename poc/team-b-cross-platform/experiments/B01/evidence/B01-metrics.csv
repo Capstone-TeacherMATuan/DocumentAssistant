@@ -1,0 +1,11 @@
+experiment_id,run_id,commit,environment,dataset,metric,value,unit,sample_count,raw_evidence
+B01,winui3-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,startup_p95,177.00,ms,5,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,winui3-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,working_set_ram_mean,97.83,MB,5,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,winui3-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,private_mem_mean,16.91,MB,5,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,winui3-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,folder_size,88.87,MB,1,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,maui-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,startup_p95,499.00,ms,5,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,maui-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,working_set_ram_mean,172.63,MB,5,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,maui-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,private_mem_mean,116.91,MB,5,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,maui-desktop,e6c1f85,Win11-10.0.26300-x64,minimal-shell-release,folder_size,167.28,MB,1,poc/team-b-cross-platform/experiments/B01/evidence/b01_desktop_metrics.csv
+B01,web-mfe-lighthouse,e6c1f85,Win11-Chrome-Headless,1-shell-2-remotes,lcp_desktop,209,ms,1,poc/team-b-cross-platform/experiments/B01/evidence/b01_lcp_desktop.json
+B01,web-mfe-lighthouse,e6c1f85,Win11-Chrome-Headless,1-shell-2-remotes,lcp_mobile,2813,ms,1,poc/team-b-cross-platform/experiments/B01/evidence/b01_lcp_mobile.json

@@ -1,0 +1,11 @@
+﻿Timestamp,AppName,Run,StartupMs,WorkingSetMB,PrivateMemMB,FolderSizeMB,OSVersion
+2026-12-22T22:00:19.7022572+07:00,WinUI3,1,169,97.81,16.95,88.87,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:00:26.8744335+07:00,WinUI3,2,145,97.89,16.96,88.87,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:00:34.0615446+07:00,WinUI3,3,144,97.82,16.89,88.87,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:00:41.2835729+07:00,WinUI3,4,179,97.88,16.92,88.87,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:00:48.4834289+07:00,WinUI3,5,145,97.77,16.83,88.87,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:01:02.2654356+07:00,DotNetMAUI,1,343,176.29,117.73,167.28,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:01:09.7685200+07:00,DotNetMAUI,2,284,172.21,116.8,167.28,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:01:17.2293802+07:00,DotNetMAUI,3,275,171.55,116.47,167.28,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:01:24.7104600+07:00,DotNetMAUI,4,281,171.96,117.63,167.28,"Microsoft Windows 11 Home Single Language 10.0.26300"
+2026-12-22T22:01:32.4329716+07:00,DotNetMAUI,5,538,171.14,115.9,167.28,"Microsoft Windows 11 Home Single Language 10.0.26300"

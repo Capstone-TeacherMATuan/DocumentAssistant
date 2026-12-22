@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CanonicalAnnotationV1",
+  "type": "object",
+  "required": [
+    "annotation_id",
+    "client_op_id",
+    "doc_id",
+    "doc_version",
+    "page_index",
+    "type",
+    "anchor",
+    "updated_at"
+  ],
+  "properties": {
+    "annotation_id": { "type": "string" },
+    "client_op_id": { "type": "string", "description": "UUID v4 chống trùng lặp khi sync/retry (B03/B04)" },
+    "doc_id": { "type": "string" },
+    "doc_version": { "type": "integer", "minimum": 1 },
+    "page_index": { "type": "integer", "minimum": 0 },
+    "type": { "type": "string", "enum": ["highlight", "note", "area"] },
+    "color": { "type": "string", "default": "#FFF59D" },
+    "anchor": {
+      "type": "object",
+      "required": ["coord_space", "base_rotation", "rects"],
+      "properties": {
+        "coord_space": { "type": "string", "const": "normalized_top_left_v1" },
+        "base_rotation": { "type": "integer", "enum": [0, 90, 180, 270] },
+        "rects": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["x", "y", "w", "h"],
+            "properties": {
+              "x": { "type": "number", "minimum": 0, "maximum": 1 },
+              "y": { "type": "number", "minimum": 0, "maximum": 1 },
+              "w": { "type": "number", "minimum": 0, "maximum": 1 },
+              "h": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        },
+        "text_quote": {
+          "type": "object",
+          "properties": {
+            "exact": { "type": "string" },
+            "prefix": { "type": "string" },
+            "suffix": { "type": "string" }
+          }
+        }
+      }
+    },
+    "note_body": { "type": "string" },
+    "created_by": { "type": "string" },
+    "updated_at": { "type": "string", "format": "date-time" }
+  }
+}
