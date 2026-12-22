@@ -1,0 +1,86 @@
+[
+  {
+    "question_id": "a02-gold-001",
+    "question": "Which message broker and queue type does DocumentAssistant use for async ingestion jobs?",
+    "answer": "Page 1 overview: DocumentAssistant processes asynchronous ingestion jobs using RabbitMQ quorum queues and PostgreSQL 16 transactional outbox tables. [a02-doc-01#p1|page=1]",
+    "open_page_link": {
+      "doc_id": "a02-doc-01",
+      "page": 1,
+      "offset_start": 0,
+      "offset_end": 148,
+      "excerpt": "Page 1 overview: DocumentAssistant processes asynchronous ingestion jobs using RabbitMQ quorum queues and PostgreSQL 16 transactional outbox tables.",
+      "valid_ref": true,
+      "grounded_in_chunk": true
+    }
+  },
+  {
+    "question_id": "a02-gold-002",
+    "question": "What database version stores the transactional outbox tables?",
+    "answer": "Page 1 overview: DocumentAssistant processes asynchronous ingestion jobs using RabbitMQ quorum queues and PostgreSQL 16 transactional outbox tables. [a02-doc-01#p1|page=1]",
+    "open_page_link": {
+      "doc_id": "a02-doc-01",
+      "page": 1,
+      "offset_start": 0,
+      "offset_end": 148,
+      "excerpt": "Page 1 overview: DocumentAssistant processes asynchronous ingestion jobs using RabbitMQ quorum queues and PostgreSQL 16 transactional outbox tables.",
+      "valid_ref": true,
+      "grounded_in_chunk": true
+    }
+  },
+  {
+    "question_id": "a02-gold-003",
+    "question": "What is the default value of CONTENTION_MAX_RETRIES?",
+    "answer": "The default contention policy sets CONTENTION_MAX_RETRIES to 3 with a base retry delay of 1000 milliseconds and a maximum backoff cap of 10000 milliseconds. [a02-doc-01#p1|page=1]",
+    "open_page_link": {
+      "doc_id": "a02-doc-01",
+      "page": 1,
+      "offset_start": 149,
+      "offset_end": 305,
+      "excerpt": "The default contention policy sets CONTENTION_MAX_RETRIES to 3 with a base retry delay of 1000 milliseconds and a maximum backoff cap of 10000 milliseconds.",
+      "valid_ref": true,
+      "grounded_in_chunk": true
+    }
+  },
+  {
+    "question_id": "a02-gold-004",
+    "question": "What is the base retry delay and maximum backoff cap in milliseconds?",
+    "answer": "The default contention policy sets CONTENTION_MAX_RETRIES to 3 with a base retry delay of 1000 milliseconds and a maximum backoff cap of 10000 milliseconds. [a02-doc-01#p1|page=1]",
+    "open_page_link": {
+      "doc_id": "a02-doc-01",
+      "page": 1,
+      "offset_start": 149,
+      "offset_end": 305,
+      "excerpt": "The default contention policy sets CONTENTION_MAX_RETRIES to 3 with a base retry delay of 1000 milliseconds and a maximum backoff cap of 10000 milliseconds.",
+      "valid_ref": true,
+      "grounded_in_chunk": true
+    }
+  },
+  {
+    "question_id": "a02-gold-005",
+    "question": "What locking mechanism prevents duplicate processing by concurrent workers?",
+    "answer": "Advisory locks prevent duplicate processing by concurrent workers. [a02-doc-01#p1|page=1]",
+    "open_page_link": {
+      "doc_id": "a02-doc-01",
+      "page": 1,
+      "offset_start": 306,
+      "offset_end": 372,
+      "excerpt": "Advisory locks prevent duplicate processing by concurrent workers.",
+      "valid_ref": true,
+      "grounded_in_chunk": true
+    }
+  },
+  {
+    "question_id": "a02-gold-006",
+    "question": "How many broker redeliveries occurred under the C01 bounded lock-contention fix?",
+    "answer": "Page 2 recovery findings: Under the bounded lock-contention fix tested in C01, broker redeliveries dropped to 0 while total conflict deliveries totaled 4 (1 initial plus 3 delayed retries). [a02-doc-01#p2|page=2]",
+    "open_page_link": {
+      "doc_id": "a02-doc-01",
+      "page": 2,
+      "offset_start": 373,
+      "offset_end": 562,
+      "excerpt": "Page 2 recovery findings: Under the bounded lock-contention fix tested in C01, broker redeliveries dropped to 0 while total conflict deliveries totaled 4 (1 initial plus 3 delayed retries).",
+      "valid_ref": true,
+      "grounded_in_chunk": true
+    }
+  }
+]

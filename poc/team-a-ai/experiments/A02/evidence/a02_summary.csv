@@ -1,0 +1,15 @@
+metric,value,threshold,status
+Recall@5 (A02 20-page corpus),0.99,>= 0.90,PASS
+MRR (A02 20-page corpus),0.9567,>= 0.80,PASS
+QA match (extractive proxy if no API key),0.7,>= 0.90,FAIL
+Citation accuracy,0.95,>= 0.95,PASS
+Groundedness,0.95,>= 0.95,PASS
+Out-of-scope refusal rate (30 OOS),1.0,>= 0.95,PASS
+False refusal count (100 in-domain),5,minimize,INFO
+Retrieval latency p50 (ms),35.63,info,INFO
+Retrieval latency p95 (ms),55.44,<= 2000 ms,PASS
+Live LLM TTFT p95 (ms),N/A,<= 4000 ms,NOT VERIFIED (no LLM_API_KEY)
+Long-context total tokens (all 5 docs),1790,fits 128k/1M window,INFO
+Total estimated prompt tokens (130 queries),86274,info,INFO
+Total estimated completion tokens (130 queries),4252,info,INFO
+Estimated API cost USD (gemini-2.0-flash rates),0.010328,indicative,INFO

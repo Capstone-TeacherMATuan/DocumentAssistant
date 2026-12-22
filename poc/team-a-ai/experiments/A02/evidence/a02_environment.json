@@ -1,0 +1,27 @@
+{
+  "run_timestamp_utc": "2026-12-22T19:08:01.583340+00:00",
+  "mode": "extractive_local_baseline",
+  "live_llm_status": "NOT VERIFIED (no LLM_API_KEY provided)",
+  "os": "Windows-10-10.0.19045-SP0",
+  "python": "3.14.11 (tags/v3.14.11:28de0e3, Dec  8 2026, 12:52:58) [MSC v.1944 64 bit (AMD64)]",
+  "postgres_version": "PostgreSQL 16.16 (Debian 16.16-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "docs": 5,
+  "chunks": 20,
+  "in_domain_questions": 100,
+  "out_of_scope_questions": 30,
+  "metrics": {
+    "recall_at_5": 0.99,
+    "mrr": 0.9567,
+    "qa_match": 0.7,
+    "citation_accuracy": 0.95,
+    "groundedness": 0.95,
+    "refusal_rate": 1.0,
+    "false_refusals": 5,
+    "retrieval_p50_ms": 35.63,
+    "retrieval_p95_ms": 55.44,
+    "ttft_p95_ms": null,
+    "long_context_tokens": 1790,
+    "est_cost_usd_130_queries": 0.010328
+  }
+}
