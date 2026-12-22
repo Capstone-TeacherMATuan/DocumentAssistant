@@ -1,0 +1,9 @@
+port: 7880
+rtc:
+  use_external_ip: false
+  tcp_port: 17881
+  udp_port: 17882
+keys:
+  c04-local-key: c04-local-only-sfu-secret-at-least-32
+turn:
+  enabled: false

@@ -1,0 +1,42 @@
+[
+  {
+    "scenario": "direct-p2p-video",
+    "window_seconds": 5.297,
+    "measured_payload_tx_kbps": 174.46,
+    "measured_payload_rx_kbps": 179.43,
+    "max_rtt_ms": 1.0,
+    "loss_packets": 0
+  },
+  {
+    "scenario": "mesh-voice-three",
+    "window_seconds": 1.29,
+    "measured_payload_tx_kbps": 39.94,
+    "measured_payload_rx_kbps": 45.47,
+    "max_rtt_ms": 1.0,
+    "loss_packets": 0
+  },
+  {
+    "scenario": "mesh-video-three",
+    "window_seconds": 1.497,
+    "measured_payload_tx_kbps": 398.36,
+    "measured_payload_rx_kbps": 419.63,
+    "max_rtt_ms": 1.0,
+    "loss_packets": 0
+  },
+  {
+    "scenario": "forced-turn-video",
+    "window_seconds": 5.301,
+    "measured_payload_tx_kbps": 173.64,
+    "measured_payload_rx_kbps": 176.66,
+    "max_rtt_ms": 6.0,
+    "loss_packets": 0
+  },
+  {
+    "scenario": "sfu-video-three",
+    "window_seconds": 5.374,
+    "measured_payload_tx_kbps": 363.6,
+    "measured_payload_rx_kbps": 380.87,
+    "max_rtt_ms": 3.0,
+    "loss_packets": 0
+  }
+]

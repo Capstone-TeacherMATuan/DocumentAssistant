@@ -1,0 +1,19 @@
+# Use -p c03-sandbox to isolate the database from destructive legacy test fixtures.
+services:
+  api:
+    ports: ["127.0.0.1:18083:8000"]
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz',timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  pull:
+    build: ../../src/c03
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://c03:c03_local_only@db:5432/c03
+    depends_on:
+      api: {condition: service_healthy}
+    command: ["python","-m","c03.mailbox_client"]
+    restart: unless-stopped
+    profiles: ["pull"]

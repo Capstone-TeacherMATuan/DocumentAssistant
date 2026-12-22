@@ -1,0 +1,15 @@
+{
+	email {$C04_TLS_EMAIL}
+}
+
+{$C04_WEB_DOMAIN} {
+	header {
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+	}
+	reverse_proxy api:8080
+}
+
+{$C04_SFU_DOMAIN} {
+	reverse_proxy host.docker.internal:7880
+}

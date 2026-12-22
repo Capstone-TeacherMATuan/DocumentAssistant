@@ -1,0 +1,39 @@
+{
+  "status": "STRETCH PASS",
+  "endpoint": "127.0.0.1:18084",
+  "room": "group",
+  "peak": 50,
+  "uniqueSent": 500,
+  "expectedRecipientDeliveries": 24500,
+  "recipientDeliveries": 24500,
+  "designatedRecipientAcks": 500,
+  "stored": 500,
+  "duplicates": 0,
+  "missing": 0,
+  "errors": 0,
+  "errorRate": 0,
+  "sendRateTarget": 50,
+  "durationSeconds": 10.011867899999999,
+  "throughput": 49.94073084004635,
+  "senderToDesignatedRecipientMs": {
+    "p50": 4.2619000000004235,
+    "p95": 6.0077000000001135,
+    "p99": 6.664200000000051,
+    "max": 11.77800000000002
+  },
+  "senderReceiptRoundtripMs": {
+    "p50": 6.066600000000108,
+    "p95": 9.367700000000013,
+    "p99": 13.052400000000034,
+    "max": 17.55860000000007
+  },
+  "measurement": "single process monotonic clock at send and designated recipient onmessage; recipient sends receipt; no DOM",
+  "workload": "one 50-member room, 49 remote deliveries per message, round-robin sender and designated recipient",
+  "host": {
+    "platform": "win32",
+    "cpu": "11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz",
+    "logicalCpus": 12,
+    "ramBytes": 16931676160,
+    "node": "v24.0.2"
+  }
+}

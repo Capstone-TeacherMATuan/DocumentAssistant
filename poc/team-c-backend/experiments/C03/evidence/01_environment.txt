@@ -1,0 +1,17 @@
+captured_utc: 2026-12-21T20:55:38Z
+git_head: 7f2db44
+branch: poc-team-c
+docker_engine: 29.6.1
+docker_compose: 5.3.0
+postgres_image: postgres (PostgreSQL) 16.16
+tests_image: sha256:f8c6dbf13e68032e39bc56d3236bdbd1c6fad64654d8ea2226f721e2ff29653e
+ Container c03-poc-tests-run-6143f7bc670d Creating 
+ Container c03-poc-tests-run-6143f7bc670d Created 
+python: 3.12.16
+platform: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41
+fastapi: 0.115.6
+starlette: 0.41.3
+pydantic: 2.14.4
+psycopg2: 2.9.10 (dt dec pq3 ext lo64)
+pytest: 8.3.4
+httpx: 0.28.1

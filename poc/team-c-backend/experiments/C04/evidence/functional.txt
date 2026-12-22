@@ -1,0 +1,10 @@
+environment endpoint: 127.0.0.1:18084
+✔ C04 HTTP and WebSocket: isolation, signaling, idempotency, receipts and replay (2007.4324ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2673.749

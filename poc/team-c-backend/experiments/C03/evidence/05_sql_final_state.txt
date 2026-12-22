@@ -1,0 +1,68 @@
+       tbl       |     status      | count 
+-----------------+-----------------+-------
+ payments        | confirmed       |     9
+ payments        | pending         |     3
+ provider_events | applied         |     9
+ provider_events | rejected        |     8
+ subscriptions   | active          |     9
+ subscriptions   | pending_payment |     2
+(6 rows)
+
+        org_id         |   plan_code   | seat_limit | seats_used | storage_limit_bytes | storage_used_bytes 
+-----------------------+---------------+------------+------------+---------------------+--------------------
+ q_ai_4812f14cf0       | base_standard |          3 |          0 |           524288000 |                  0
+ q_ai_idem_aefade8e22  | base_standard |          3 |          0 |           524288000 |                  0
+ q_seats_e056a9ebc2    | base_standard |          3 |          3 |           524288000 |                  0
+ q_storage_3b9b7d6251  | base_standard |          3 |          0 |                1000 |               1000
+ q_tenant_a_21bbf15288 | base_standard |          3 |          3 |           524288000 |                  0
+ q_tenant_b_6733f3c1ce | base_plus     |          5 |          5 |          2147483648 |                  0
+ w_dual_630d9a9914     | base_standard |          3 |          0 |           524288000 |                  0
+ w_dup_11619057f9      | base_standard |          3 |          0 |           524288000 |                  0
+ w_multi_76779abade    | base_standard |          3 |          0 |           524288000 |                  0
+(9 rows)
+
+        org_id        |  feature  | used_units | limit_units | ledger_units 
+----------------------+-----------+------------+-------------+--------------
+ q_ai_4812f14cf0      | summarize |         20 |          20 |           20
+ q_ai_idem_aefade8e22 | summarize |          3 |          20 |            3
+(2 rows)
+
+ active_subs_per_org_violations 
+--------------------------------
+                              0
+(1 row)
+
+ seat_counter_mismatch 
+-----------------------
+                     0
+(1 row)
+
+ storage_counter_mismatch 
+--------------------------
+                        0
+(1 row)
+
+ ai_window_mismatch 
+--------------------
+                  0
+(1 row)
+
+ confirmed_payments_without_revenue 
+------------------------------------
+                                  0
+(1 row)
+
+ duplicate_confirmed_revenue_rows 
+----------------------------------
+                                0
+(1 row)
+
+           metric            | value 
+-----------------------------+-------
+ revenue_entries_total       | 9
+ payments_total              | 12
+ subscriptions_total         | 11
+ org_entitlements_over_limit | 0
+ ai_windows_over_limit       | 0
+(5 rows)
+

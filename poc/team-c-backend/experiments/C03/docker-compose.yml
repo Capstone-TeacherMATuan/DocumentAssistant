@@ -1,0 +1,63 @@
+# C03-only stack. Project name is pinned to `c03-poc` so every container,
+# network and volume is namespaced `c03-poc_*`. No host ports are published.
+# Never run this file with another project name or against other volumes.
+name: c03-poc
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: c03
+      POSTGRES_PASSWORD: c03_local_only
+      POSTGRES_DB: c03
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U c03 -d c03"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    volumes:
+      - c03_pgdata:/var/lib/postgresql/data
+    # intentionally no `ports:` mapping
+
+  api:
+    env_file:
+      - path: .env
+        required: false
+    build:
+      context: ../../src/c03
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://c03:c03_local_only@db:5432/c03
+      C03_MOCK_SECRET: ${C03_MOCK_SECRET:-c03-local-mock-secret-not-for-production}
+      C03_PAYMENT_TTL_MINUTES: ${C03_PAYMENT_TTL_MINUTES:-15}
+      C03_REPLAY_WINDOW_SECONDS: ${C03_REPLAY_WINDOW_SECONDS:-300}
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "-c", "python -m c03.migrate && uvicorn c03.api:app --host 0.0.0.0 --port 8000"]
+    expose:
+      - "8000"
+
+  tests:
+    profiles: ["test"]
+    build:
+      context: ../../src/c03
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://c03:c03_local_only@db:5432/c03
+      C03_MOCK_SECRET: ${C03_MOCK_SECRET:-c03-local-mock-secret-not-for-production}
+      C03_PAYMENT_TTL_MINUTES: ${C03_PAYMENT_TTL_MINUTES:-15}
+      C03_REPLAY_WINDOW_SECONDS: ${C03_REPLAY_WINDOW_SECONDS:-300}
+      PYTHONPATH: /app/src
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ../../src/c03:/app/src/c03:ro
+      - ../../tests/c03:/app/tests/c03:ro
+      - ../../experiments/C03/scripts:/app/scripts:ro
+    working_dir: /app
+    command: ["pytest", "-q", "-p", "no:cacheprovider", "tests/c03"]
+
+volumes:
+  c03_pgdata:

@@ -1,0 +1,24 @@
+# Nghiệm thu và truy vết C04
+
+Mã FR và SLO lấy theo prompt cung cấp. Không lấy được nội dung Google Sheets và Trello bằng truy cập công khai trong phiên này. [PoC](https://docs.google.com/spreadsheets/d/1rtvsjj_k8ekjWstwIjf0qhVaCZObr4yuQ2Nk1dvpr9Q/edit#gid=1031283956) · [FR](https://docs.google.com/spreadsheets/d/1rtvsjj_k8ekjWstwIjf0qhVaCZObr4yuQ2Nk1dvpr9Q/edit#gid=1998676259) · [SLO](https://docs.google.com/spreadsheets/d/1rtvsjj_k8ekjWstwIjf0qhVaCZObr4yuQ2Nk1dvpr9Q/edit#gid=1823510753) · [Trello](https://trello.com/c/XqJKXhZt)
+
+| ID | Yêu cầu | Nền tảng / runtime | Môi trường / topology | Thao tác và kỳ vọng | Kết quả | Trạng thái / bằng chứng |
+| --- | --- | --- | --- | --- | --- | --- |
+| C04-01 | FR2-D07-18 | Backend / Node | Local DB | Alice/Bob đọc document room theo membership. Carol và tenant B bị từ chối. | Backend áp ACL fixture ở HTTP/WS. | PASS [functional](evidence/functional.txt) |
+| C04-02 | FR2-D08-01 | Node / Web / Windows Electron | Local | Nhắn riêng và nhóm, ACK đã ghi và đã nhận, retry cùng khóa, reconnect cursor. | Test Node và truyền tin Electron→Chrome. | PASS [functional](evidence/functional.txt) · [media](evidence/media.txt) |
+| C04-03 | FR2-D08-02 | Mobile Android/iOS | App + camera | Chụp rồi tải ảnh, chỉ thành viên tải lại. | Có đường chụp ảnh tích hợp. Xác minh camera thiết bị thật còn thiếu. | NOT RUN [cách thử](deploy-vps.md) |
+| C04-04 | FR2-D08-03 | Backend / Node | Local | Upload/download file, người ngoài bị từ chối, reject file quá 5 MiB. | API test xác nhận. | PASS [functional](evidence/functional.txt) |
+| C04-05 | FR2-D08-04, FR2-D08-05 | Web Chrome | Local host ICE, P2P | Hai client gọi video, có frame từ đầu kia, mute và tắt camera. | Cặp host/host được chọn. | PASS [media](evidence/media.txt) |
+| C04-06 | FR2-D08-04 | Web Chrome ×3 | Local host ICE, Mesh | Ba người nhận track audio. | Ba client nhận audio synthetic. Chưa đo nghe/nói thiết bị thật. | PASS [media](evidence/media.txt) |
+| C04-07 | FR2-D08-05 | Web Chrome ×2 + Windows Electron | Local host ICE, Mesh | Ba người gửi và nhận video, mute và tắt camera. | Frames synthetic trên ba client. | PASS [media](evidence/media.txt) |
+| C04-08 | FR2-D08-04, FR2-D08-05 | Web Chrome | Local coturn, relay-only | Phát video khi ICE chỉ chấp nhận relay. | Cặp đã chọn gồm relay ở phía đo và video phát. | PASS [media](evidence/media.txt) |
+| C04-09 | FR2-D08-04, FR2-D08-05 | Web Chrome | Local coturn, STUN probe | Thu candidate relay hợp lệ, từ chối credential sai/hết hạn; probe STUN public thu srflx. | Có relay hợp lệ, không có relay với fixture sai/hết hạn. Probe thu srflx. | PASS [media](evidence/media.txt) |
+| C04-10 | FR2-D08-04, FR2-D08-05 | Web Chrome ×2 + Windows Electron | Local LiveKit SFU | Ba người publish/subscribe video, token giả/hết hạn bị loại. | Video ba client và từ chối hai token. | PASS [media](evidence/media.txt) |
+| C04-11 | FR2-D08-01 | Android Flutter app | Pixel 8 AVD, Android 14, ADB reverse | Cài APK, kết nối WS và gửi chat tới Chrome. | App đã cài thành công và tin tới Chrome được quan sát. | PASS [build](evidence/android-build.txt) · [runtime](evidence/android-emulator.txt) |
+| C04-12 | FR2-D08-01, FR2-D08-02, FR2-D08-03, FR2-D08-04, FR2-D08-05 | iOS Flutter/WKWebView | Cần macOS/Xcode | Build, cấp quyền, gọi và thử attachment. | Không có macOS/Xcode tại máy Windows. | BLOCKED [hướng dẫn build](README.md) |
+| C04-13 | FR2-D08-04, FR2-D08-05 | Chrome + Electron + Android Flutter | SFU local, ADB reverse và thử lại với ICE bind trên interface LAN | Ba nền tảng cùng publish/subscribe audio hoặc video. | Chrome/Electron nhận media của nhau. Android mất kết nối SFU và không nhận frame/track ở cả hai cấu hình thử. | FAIL [loopback](evidence/android-recheck.txt) · [LAN bind](evidence/android-lan.txt) |
+| C04-14 | FR2-D08-04, FR2-D08-05 | Thiết bị khác nhau | LAN, Wi‑Fi ↔ mobile data, VPS | STUN-assisted direct, fallback và TURN TCP/TLS/mạng thật. | Chỉ thử host ICE trên cùng máy, local relay và thu srflx. Chủ VPS cần triển khai để thử. | NOT RUN [runbook](deploy-vps.md) |
+| C04-15 | SLO-09 | 50 Node clients | Local WS/DB, một room | Gửi 500 tin, đo đến callback nhận của recipient qua đồng hồ monotonic cùng process, kiểm ACK người nhận. | Không mất hoặc trùng tin. p95 5,78 ms lúc máy rảnh, 2.133,17 ms lúc chạy cùng Android build. | STRETCH PASS local rảnh, FAIL khi tranh tài nguyên [lượt cuối](evidence/benchmark.txt) · [lượt tranh CPU](evidence/benchmark-contended.txt) |
+| C04-16 | C07 dependency | Linux VPS | Compose/Caddy | Kiểm tra file cấu hình, TLS và public endpoint trên VPS. | Compose và Caddy validate local. Chưa chạy nghiệm thu trên VPS. | NOT RUN trên VPS [runbook](deploy-vps.md) |
+
+Quyền ACL còn phụ thuộc C02 và dữ liệu thật về membership/document. Kết quả media động chỉ xác nhận những runtime ghi trong từng hàng. Chưa xác nhận gọi ba người trên thiết bị mobile thật.

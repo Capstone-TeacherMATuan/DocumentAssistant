@@ -1,0 +1,12 @@
+ Container c03-poc-db-1 Running 
+ Container c03-poc-db-1 Waiting 
+ Container c03-poc-db-1 Healthy 
+ Container c03-poc-tests-run-7cd88c798a2c Creating 
+ Container c03-poc-tests-run-7cd88c798a2c Created 
+{"elapsed_seconds": 0.0237, "outcomes": {"applied": 1, "duplicate": 7}, "pass": true, "scenario": "webhook_same_event", "sql_final": {"active_subscriptions": 1, "confirmed_revenue_rows": 1, "payment_confirmations": 1, "provider_event_rows": 1}, "threads": 8}
+{"applied": 1, "elapsed_seconds": 0.0361, "pass": true, "reject_reasons": ["duplicate_payment"], "rejected": 7, "scenario": "webhook_distinct_events_same_payment", "sql_final": {"active_subscriptions": 1, "confirmed_revenue_rows": 1, "payment_confirmations": 1}, "threads": 8}
+{"applied": 1, "elapsed_seconds": 0.0272, "pass": true, "reject_reasons": ["invalid_subscription_state"], "rejected": 1, "scenario": "webhook_dual_payment_single_activation", "sql_final": {"active_subscriptions": 1, "confirmed_revenue_rows": 1, "payment_confirmations": 1, "still_pending_payments": 1}, "threads": 2}
+{"distinct_payment_ids": 1, "elapsed_seconds": 0.0332, "pass": true, "scenario": "checkout_same_idempotency_key", "sql_final": {"payment_rows": 1, "subscription_rows": 1}, "succeeded": 8, "threads": 8}
+{"elapsed_seconds": 0.0333, "failure_codes": ["checkout_in_progress"], "pass": true, "scenario": "checkout_distinct_keys", "sql_final": {"payment_rows": 1, "pending_subscription_rows": 1}, "succeeded": 1, "threads": 8}
+{"checks": {"active_subscriptions_without_matching_entitlement": 0, "ai_window_mismatch": 0, "ai_windows_over_limit": 0, "confirmed_payments_without_confirmation": 0, "confirmed_payments_without_revenue": 0, "duplicate_confirmed_revenue_rows": 0, "orgs_with_multiple_active_subscriptions": 0, "orgs_with_multiple_pending_subscriptions": 0, "purchase_payments_activated_more_than_once": 0, "seat_counter_mismatch": 0, "seat_over_limit": 0, "storage_counter_mismatch": 0, "storage_over_limit": 0}, "pass": true, "scenario": "sql_invariants", "violations": {}}
+{"pass": true, "scenario": "summary"}

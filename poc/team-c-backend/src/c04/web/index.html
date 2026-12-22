@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DocumentAssistant C04</title>
+<link rel="stylesheet" href="/style.css">
+<main>
+  <h1>DocumentAssistant C04</h1>
+  <form id="login"><label>Test account token <input id="token" type="password" required></label><button>Connect</button></form>
+  <p id="status" role="status">Disconnected</p>
+  <section id="workspace" hidden>
+    <label>Conversation <select id="room"></select></label>
+    <ol id="messages" aria-label="Messages"></ol>
+    <form id="composer">
+      <label>Message <input id="body" maxlength="2000"></label>
+      <label>Attachment <input id="file" type="file"></label>
+      <label>Camera <input id="cameraFile" type="file" accept="image/*" capture="environment"></label>
+      <button>Send</button>
+    </form>
+    <h2>Call</h2>
+    <label>Mode <select id="mode"><option value="mesh">Mesh</option><option value="sfu">SFU</option></select></label>
+    <label><input type="checkbox" id="relay">Force TURN for Mesh</label>
+    <button id="voice">Join voice</button><button id="video">Join video</button>
+    <button id="mute" disabled>Mute</button><button id="camera" disabled>Disable camera</button>
+    <button id="leave" disabled>Leave</button>
+    <div id="media"></div>
+    <button id="stats" disabled>Collect diagnostics</button>
+    <pre id="diagnostics"></pre>
+  </section>
+</main>
+<script src="/vendor/livekit.js" defer></script>
+<script type="module" src="/app.js"></script>
+</html>

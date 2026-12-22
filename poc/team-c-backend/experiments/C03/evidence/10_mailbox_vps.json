@@ -1,0 +1,31 @@
+{
+  "environment": "VPS public HTTPS with certificate verification",
+  "health_count": 12,
+  "health_ms_p50": 253.1,
+  "health_ms_p95": 361.1,
+  "callback_negative_probes": [
+    [
+      "/vnpay/ipn",
+      200,
+      "97"
+    ],
+    [
+      "/webhooks/vnpay",
+      200,
+      "97"
+    ],
+    [
+      "momo",
+      400,
+      null
+    ],
+    [
+      "zalopay",
+      200,
+      -1
+    ]
+  ],
+  "unauthorized_events": 401,
+  "public_admin": 404,
+  "authenticated_routes": 3
+}

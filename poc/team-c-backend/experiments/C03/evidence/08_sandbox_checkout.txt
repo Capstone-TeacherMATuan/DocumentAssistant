@@ -1,0 +1,29 @@
+{
+  "orders": [
+    {
+      "provider": "vnpay",
+      "result": "PASS",
+      "host": "sandbox.vnpayment.vn",
+      "checkout_ms": 406.0,
+      "query_provider_status": "unknown",
+      "payment_id": "cd084f70-b2e2-4187-bea5-7640ad726ad4"
+    },
+    {
+      "provider": "momo",
+      "result": "PASS",
+      "host": "test-payment.momo.vn",
+      "checkout_ms": 360.0,
+      "query_provider_status": "pending",
+      "payment_id": "c0746b93-c1e6-40f0-a0ca-847c3ed1fefd"
+    },
+    {
+      "provider": "zalopay",
+      "result": "PASS",
+      "host": "qcgateway.zalopay.vn",
+      "checkout_ms": 453.0,
+      "query_provider_status": "pending",
+      "payment_id": "f91da724-4a0e-4a50-be9b-0e0e723a8bf2"
+    }
+  ],
+  "private_checkout_file": "C:\\Users\\ACER\\AppData\\Local\\Temp\\c03-sandbox\\checkout.html"
+}

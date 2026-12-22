@@ -1,0 +1,21 @@
+name: c04_mobile
+description: DocumentAssistant C04 mobile shell with native permission and file integration.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.10.4
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.13.0
+  webview_flutter_android: ^4.10.0
+  webview_flutter_wkwebview: ^3.23.0
+  file_picker: ^10.3.0
+  image_picker: ^1.2.0
+  permission_handler: ^12.0.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true

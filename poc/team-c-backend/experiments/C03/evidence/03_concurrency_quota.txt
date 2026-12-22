@@ -1,0 +1,12 @@
+ Container c03-poc-db-1 Running 
+ Container c03-poc-db-1 Waiting 
+ Container c03-poc-db-1 Healthy 
+ Container c03-poc-tests-run-31e255463af2 Creating 
+ Container c03-poc-tests-run-31e255463af2 Created 
+{"elapsed_seconds": 0.0705, "failure_codes": ["seat_limit_exceeded"], "limit": 3, "pass": true, "rejected": 9, "scenario": "seats", "sql_final": {"active_seat_rows": 3, "seat_limit": 3, "seats_used": 3}, "succeeded": 3, "threads": 12}
+{"elapsed_seconds": 0.1121, "failure_codes": ["storage_limit_exceeded"], "limit_bytes": 1000, "pass": true, "rejected": 2, "scenario": "storage", "size_bytes": 100, "sql_final": {"active_object_rows": 10, "storage_limit_bytes": 1000, "storage_used_bytes": 1000}, "succeeded": 10, "threads": 12}
+{"elapsed_seconds": 0.27, "failure_codes": ["ai_limit_exceeded"], "limit": 20, "pass": true, "rejected": 10, "scenario": "ai", "sql_final": {"charge_ledger_units": 20, "limit_units": 20, "used_units": 20}, "succeeded": 20, "threads": 30}
+{"distinct_charge_ids": 1, "elapsed_seconds": 0.0606, "non_replayed": 1, "pass": true, "scenario": "ai_idempotent_replay", "sql_final": {"charge_rows": 1, "used_units": 3}, "succeeded": 8, "threads": 8, "units": 3}
+{"elapsed_seconds": 0.0574, "org_a_limit": 3, "org_a_used": 3, "org_b_limit": 5, "org_b_used": 5, "pass": true, "scenario": "cross_tenant_seats", "sql_final": {"org_a_members": 3, "org_b_members": 5}, "threads": 12}
+{"checks": {"active_subscriptions_without_matching_entitlement": 0, "ai_window_mismatch": 0, "ai_windows_over_limit": 0, "confirmed_payments_without_confirmation": 0, "confirmed_payments_without_revenue": 0, "duplicate_confirmed_revenue_rows": 0, "orgs_with_multiple_active_subscriptions": 0, "orgs_with_multiple_pending_subscriptions": 0, "purchase_payments_activated_more_than_once": 0, "seat_counter_mismatch": 0, "seat_over_limit": 0, "storage_counter_mismatch": 0, "storage_over_limit": 0}, "pass": true, "scenario": "sql_invariants", "violations": {}}
+{"pass": true, "scenario": "summary"}

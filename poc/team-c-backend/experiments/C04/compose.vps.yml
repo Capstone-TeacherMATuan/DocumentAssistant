@@ -1,0 +1,88 @@
+name: c04-vps
+services:
+  db:
+    image: postgres:16.16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: c04
+      POSTGRES_DB: c04
+      POSTGRES_PASSWORD: ${C04_DB_PASSWORD:?set C04_DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U c04 -d c04"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes: [data:/var/lib/postgresql/data]
+  api:
+    build: ../../src/c04
+    restart: unless-stopped
+    environment:
+      DATABASE_URL: postgres://c04:${C04_DB_PASSWORD:?set C04_DB_PASSWORD}@db/c04
+      C04_ALICE: ${C04_ALICE:?set C04_ALICE}
+      C04_BOB: ${C04_BOB:?set C04_BOB}
+      C04_CAROL: ${C04_CAROL:?set C04_CAROL}
+      C04_OUTSIDER: ${C04_OUTSIDER:?set C04_OUTSIDER}
+      C04_WEB_DOMAIN: ${C04_WEB_DOMAIN:?set C04_WEB_DOMAIN}
+      C04_BENCH_TOKENS: ${C04_BENCH_TOKENS:-}
+      C04_STUN_URLS: stun:${C04_TURN_DOMAIN:?set C04_TURN_DOMAIN}:3478
+      C04_TURN_URLS: turn:${C04_TURN_DOMAIN}:3478?transport=udp,turn:${C04_TURN_DOMAIN}:3478?transport=tcp,turns:${C04_TURN_DOMAIN}:5349?transport=tcp
+      C04_TURN_SECRET: ${C04_TURN_SECRET:?set C04_TURN_SECRET}
+      C04_SFU_URL: wss://${C04_SFU_DOMAIN:?set C04_SFU_DOMAIN}
+      C04_SFU_KEY: ${C04_SFU_KEY:?set C04_SFU_KEY}
+      C04_SFU_SECRET: ${C04_SFU_SECRET:?set C04_SFU_SECRET}
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:8080/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  proxy:
+    image: caddy:2.10.2-alpine
+    restart: unless-stopped
+    depends_on:
+      api: {condition: service_healthy}
+    environment:
+      C04_WEB_DOMAIN: ${C04_WEB_DOMAIN:?set C04_WEB_DOMAIN}
+      C04_SFU_DOMAIN: ${C04_SFU_DOMAIN:?set C04_SFU_DOMAIN}
+      C04_TLS_EMAIL: ${C04_TLS_EMAIL:?set C04_TLS_EMAIL}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["80:80","443:443"]
+    volumes: ["./Caddyfile:/etc/caddy/Caddyfile:ro","caddy:/data"]
+  sfu:
+    image: livekit/livekit-server:v1.9.6
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      LIVEKIT_CONFIG: |
+        port: 7880
+        rtc:
+          node_ip: "${C04_PUBLIC_IP:?set C04_PUBLIC_IP}"
+          use_external_ip: false
+          tcp_port: 17881
+          udp_port: 17882
+        keys:
+          "${C04_SFU_KEY}": "${C04_SFU_SECRET}"
+        turn:
+          enabled: false
+    healthcheck:
+      test: ["CMD","wget","-q","-O","/dev/null","http://127.0.0.1:7880/"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+  turn:
+    image: coturn/coturn:4.7.0
+    network_mode: host
+    restart: unless-stopped
+    command: ["-c","/etc/c04-turn.conf","--realm=${C04_TURN_DOMAIN}","--static-auth-secret=${C04_TURN_SECRET}",
+      "--external-ip=${C04_TURN_EXTERNAL_IP:?set C04_TURN_EXTERNAL_IP}","--relay-ip=${C04_TURN_RELAY_IP:?set C04_TURN_RELAY_IP}",
+      "--listening-ip=${C04_TURN_RELAY_IP}","--min-port=${C04_TURN_PORT_MIN:-49180}","--max-port=${C04_TURN_PORT_MAX:-49260}"]
+    volumes: ["./turn.vps.conf:/etc/c04-turn.conf:ro","${C04_TLS_DIR:-./tls}:/certs:ro"]
+    healthcheck:
+      test: ["CMD","turnutils_stunclient","${C04_TURN_RELAY_IP}"]
+      interval: 10s
+      timeout: 4s
+      retries: 10
+volumes:
+  data:
+  caddy:

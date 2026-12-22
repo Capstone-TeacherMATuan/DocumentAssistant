@@ -1,0 +1,8 @@
+body { font: 1rem system-ui, sans-serif; color: #132637; background: #f7fafb; margin: 1rem; }
+main { max-width: 52rem; margin: auto; }
+input, select, button { font: inherit; margin: .25rem; max-width: 100%; }
+button { padding: .3rem .55rem; }
+ol { max-height: 32vh; min-height: 5rem; overflow: auto; border: 1px solid #92a5aa; background: white; overflow-wrap: anywhere; }
+#media { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .5rem; }
+video { width: 100%; background: #112; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }

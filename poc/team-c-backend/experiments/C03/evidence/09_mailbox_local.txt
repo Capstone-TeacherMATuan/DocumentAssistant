@@ -1,0 +1,7 @@
+test_inbox_routing_restart_lease_replay_and_ssrf (test_mailbox.MailboxTest.test_inbox_routing_restart_lease_replay_and_ssrf) ... ok
+test_push_retry_backoff_and_dead_letter (test_mailbox.MailboxTest.test_push_retry_backoff_and_dead_letter) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.368s
+
+OK

@@ -1,0 +1,34 @@
+Performing Streamed Install
+Success
+Starting: Intent { cmp=edu.documentassistant.c04_mobile/.MainActivity }
+19224
+(node:37080) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{
+  "browser": "159.0.8154.112",
+  "media": "synthetic Chromium camera/microphone, 640×360 ideal, 15 fps",
+  "endpoint": "127.0.0.1:18084",
+  "results": [
+    {
+      "name": "windows-electron-chat",
+      "status": "PASS",
+      "electron": "39.2.7",
+      "browser": "159.0.8154.112"
+    },
+    {
+      "name": "android-webview-chat",
+      "status": "PASS",
+      "userAgent": "Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64 Build/UE1A.230829.036.A4; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/159.0.8154.107 Mobile Safari/537.36"
+    },
+    {
+      "name": "mixed-web-desktop-android-sfu",
+      "status": "FAIL",
+      "reason": "{\"error\":\"page.waitForFunction: Timeout 15000ms exceeded.\",\"ui\":[{\"status\":\"SFU connected\",\"videos\":[[640,360],[640,360]],\"audio\":1},{\"status\":\"SFU connected\",\"videos\":[[320,180],[640,360]],\"audio\":1},{\"status\":\"SFU disconnected\",\"videos\":[],\"audio\":0}]}"
+    },
+    {
+      "name": "mixed-web-desktop-android-voice",
+      "status": "FAIL",
+      "reason": "{\"error\":\"page.waitForFunction: Timeout 15000ms exceeded.\",\"ui\":[{\"status\":\"SFU connected\",\"videos\":[],\"audio\":1},{\"status\":\"SFU connected\",\"videos\":[],\"audio\":1},{\"status\":\"SFU disconnected\",\"videos\":[],\"audio\":0}]}"
+    }
+  ]
+}

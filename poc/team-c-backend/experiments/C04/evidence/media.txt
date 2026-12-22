@@ -1,0 +1,1166 @@
+{
+  "browser": "159.0.8154.112",
+  "media": "synthetic Chromium camera/microphone, 640×360 ideal, 15 fps",
+  "endpoint": "127.0.0.1:18084",
+  "results": [
+    {
+      "name": "windows-electron-chat",
+      "status": "PASS",
+      "electron": "39.2.7",
+      "browser": "159.0.8154.112"
+    },
+    {
+      "name": "direct-p2p-video",
+      "status": "PASS",
+      "mode": "mesh",
+      "video": true,
+      "clients": 2,
+      "desktopLast": false,
+      "mixed": false,
+      "relay": false,
+      "windowMs": 5260.8922999999995,
+      "first": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "ccd3fa01-b287-4881-8364-8d1b84a239da",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 155.29999995231628,
+            "connectMs": 197.10000002384186,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928158896.934,
+                "bytesReceived": 869,
+                "packetsLost": 0,
+                "packetsReceived": 20,
+                "jitter": 0.002
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928158896.934,
+                "bytesReceived": 5033,
+                "packetsLost": 0,
+                "packetsReceived": 11,
+                "jitter": 0,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928158896.934,
+                "bytesSent": 1007
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928158896.934,
+                "bytesSent": 10092,
+                "framesPerSecond": 8,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0.001,
+                "bytesSent": 16720,
+                "bytesReceived": 10729
+              }
+            ]
+          }
+        ]
+      },
+      "second": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "ccd3fa01-b287-4881-8364-8d1b84a239da",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 155.29999995231628,
+            "connectMs": 197.10000002384186,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928164194.173,
+                "bytesReceived": 15735,
+                "packetsLost": 0,
+                "packetsReceived": 285,
+                "jitter": 0
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928164194.173,
+                "bytesReceived": 108978,
+                "packetsLost": 0,
+                "packetsReceived": 155,
+                "jitter": 0.002,
+                "framesPerSecond": 14,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928164194.173,
+                "bytesSent": 17189
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928164194.173,
+                "bytesSent": 109431,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928163638.238,
+                "packetsLost": 0,
+                "jitter": 0.00045799999999999997,
+                "roundTripTime": 0.001
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928164124.074,
+                "packetsLost": 0,
+                "jitter": 0.002466,
+                "roundTripTime": 0.001
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0.001,
+                "bytesSent": 152336,
+                "bytesReceived": 150728
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "mesh-voice-three",
+      "status": "PASS",
+      "mode": "mesh",
+      "video": false,
+      "clients": 3,
+      "desktopLast": false,
+      "mixed": false,
+      "relay": false,
+      "windowMs": 5260.626799999998,
+      "first": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "e489a2b3-ea85-4aa4-90a9-a27140558883",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 63.90000009536743,
+            "connectMs": 281.90000009536743,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928174626.48,
+                "bytesReceived": 6912,
+                "packetsLost": 0,
+                "packetsReceived": 124,
+                "jitter": 0.003
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928174626.48,
+                "bytesSent": 6185
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0,
+                "bytesSent": 11745,
+                "bytesReceived": 12375
+              }
+            ]
+          },
+          {
+            "id": "324bb7a7-836d-4186-8f62-e0db819e1751",
+            "state": "new",
+            "gathered": [
+              "host"
+            ],
+            "rows": [
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928174627.495,
+                "bytesSent": 0
+              }
+            ]
+          }
+        ]
+      },
+      "second": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "e489a2b3-ea85-4aa4-90a9-a27140558883",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 63.90000009536743,
+            "connectMs": 281.90000009536743,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928175917.746,
+                "bytesReceived": 10811,
+                "packetsLost": 0,
+                "packetsReceived": 189,
+                "jitter": 0.001
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928175917.746,
+                "bytesSent": 9581
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928174658.809,
+                "packetsLost": 0,
+                "jitter": 0.0032289999999999997,
+                "roundTripTime": 0.0044399999999999995
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0,
+                "bytesSent": 18493,
+                "bytesReceived": 19624
+              }
+            ]
+          },
+          {
+            "id": "324bb7a7-836d-4186-8f62-e0db819e1751",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 318.5,
+            "connectMs": 318.59999990463257,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928175917.793,
+                "bytesReceived": 3435,
+                "packetsLost": 0,
+                "packetsReceived": 63,
+                "jitter": 0.001
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928175917.793,
+                "bytesSent": 3046
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0.001,
+                "bytesSent": 8154,
+                "bytesReceived": 8376
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "mesh-video-three",
+      "status": "PASS",
+      "mode": "mesh",
+      "video": true,
+      "clients": 3,
+      "desktopLast": true,
+      "mixed": false,
+      "relay": false,
+      "windowMs": 5278.578499999996,
+      "first": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "5316b75e-e6e8-4097-a730-ce672e61c2b0",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 161.39999997615814,
+            "connectMs": 198.29999995231628,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928193776.301,
+                "bytesReceived": 30935,
+                "packetsLost": 0,
+                "packetsReceived": 515,
+                "jitter": 0.001
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928193776.301,
+                "bytesReceived": 205519,
+                "packetsLost": 0,
+                "packetsReceived": 298,
+                "jitter": 0.003,
+                "framesPerSecond": 13,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928193776.301,
+                "bytesSent": 31216
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928193776.301,
+                "bytesSent": 205628,
+                "framesPerSecond": 13,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928189622.685,
+                "packetsLost": 0,
+                "jitter": 0.0005,
+                "roundTripTime": 0.001312
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928193279.445,
+                "packetsLost": 0,
+                "jitter": 0.0046,
+                "roundTripTime": 0.001343
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0,
+                "bytesSent": 280879,
+                "bytesReceived": 280525
+              }
+            ]
+          },
+          {
+            "id": "56b6ec25-7806-4655-870d-4aa1a4d5905e",
+            "state": "connected",
+            "gathered": [
+              "host",
+              "relay"
+            ],
+            "gatherMs": 463.8000000715256,
+            "connectMs": 572.1000000238419,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928193795.518,
+                "bytesReceived": 1386,
+                "packetsLost": 0,
+                "packetsReceived": 24,
+                "jitter": 0.005
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928193795.518,
+                "bytesReceived": 20741,
+                "packetsLost": 0,
+                "packetsReceived": 37,
+                "jitter": 0.008,
+                "framesPerSecond": 13,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928193795.518,
+                "bytesSent": 1324
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928193795.518,
+                "bytesSent": 21878,
+                "framesPerSecond": 12,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928193794.332,
+                "packetsLost": 0,
+                "jitter": 0.005555,
+                "roundTripTime": 0.001144
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.016,
+                "bytesSent": 582,
+                "bytesReceived": 7069
+              }
+            ]
+          }
+        ]
+      },
+      "second": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "5316b75e-e6e8-4097-a730-ce672e61c2b0",
+            "state": "connected",
+            "gathered": [
+              "host"
+            ],
+            "gatherMs": 161.39999997615814,
+            "connectMs": 198.29999995231628,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928195292.867,
+                "bytesReceived": 35457,
+                "packetsLost": 0,
+                "packetsReceived": 590,
+                "jitter": 0.001
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928195292.867,
+                "bytesReceived": 234925,
+                "packetsLost": 0,
+                "packetsReceived": 341,
+                "jitter": 0.005,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928195292.867,
+                "bytesSent": 35928
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928195292.867,
+                "bytesSent": 234140,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928194436.104,
+                "packetsLost": 0,
+                "jitter": 0.0023539999999999998,
+                "roundTripTime": 0.001144
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928194763.545,
+                "packetsLost": 0,
+                "jitter": 0.007555,
+                "roundTripTime": 0.001251
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "host",
+                "protocol": "udp",
+                "rttSeconds": 0,
+                "bytesSent": 319833,
+                "bytesReceived": 319995
+              }
+            ]
+          },
+          {
+            "id": "56b6ec25-7806-4655-870d-4aa1a4d5905e",
+            "state": "connected",
+            "gathered": [
+              "host",
+              "relay"
+            ],
+            "gatherMs": 463.8000000715256,
+            "connectMs": 572.1000000238419,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928195292.958,
+                "bytesReceived": 6561,
+                "packetsLost": 0,
+                "packetsReceived": 99,
+                "jitter": 0.001
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928195292.958,
+                "bytesReceived": 60184,
+                "packetsLost": 0,
+                "packetsReceived": 92,
+                "jitter": 0.006,
+                "framesPerSecond": 16,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928195292.958,
+                "bytesSent": 5699
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928195292.958,
+                "bytesSent": 58844,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928194701.075,
+                "packetsLost": 0,
+                "jitter": 0.009387999999999999,
+                "roundTripTime": 0.001251
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.001,
+                "bytesSent": 49459,
+                "bytesReceived": 58454
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "forced-turn-video",
+      "status": "PASS",
+      "mode": "mesh",
+      "video": true,
+      "clients": 2,
+      "desktopLast": false,
+      "mixed": false,
+      "relay": true,
+      "windowMs": 5280.652199999997,
+      "first": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "a2f8b8e3-9df8-4794-ab77-7acfe4c4a47c",
+            "state": "connected",
+            "gathered": [
+              "relay"
+            ],
+            "gatherMs": 181.60000002384186,
+            "connectMs": 191.5,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928203652.463,
+                "bytesReceived": 1058,
+                "packetsLost": 0,
+                "packetsReceived": 22,
+                "jitter": 0.003
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928203652.463,
+                "bytesReceived": 28786,
+                "packetsLost": 0,
+                "packetsReceived": 53,
+                "jitter": 0.001,
+                "framesPerSecond": 16,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928203652.463,
+                "bytesSent": 1095
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928203652.463,
+                "bytesSent": 25516,
+                "framesPerSecond": 18,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "selected-pair",
+                "local": "relay",
+                "remote": "relay",
+                "protocol": "udp",
+                "rttSeconds": 0.005,
+                "bytesSent": 18557,
+                "bytesReceived": 23821
+              }
+            ]
+          }
+        ]
+      },
+      "second": {
+        "mode": "mesh",
+        "peers": [
+          {
+            "id": "a2f8b8e3-9df8-4794-ab77-7acfe4c4a47c",
+            "state": "connected",
+            "gathered": [
+              "relay"
+            ],
+            "gatherMs": 181.60000002384186,
+            "connectMs": 191.5,
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928208953.813,
+                "bytesReceived": 16619,
+                "packetsLost": 0,
+                "packetsReceived": 287,
+                "jitter": 0.002
+              },
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928208953.813,
+                "bytesReceived": 130289,
+                "packetsLost": 0,
+                "packetsReceived": 194,
+                "jitter": 0.002,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928208953.813,
+                "bytesSent": 16447
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928208953.813,
+                "bytesSent": 125231,
+                "framesPerSecond": 14,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928205594.212,
+                "packetsLost": 0,
+                "jitter": 0.0012699999999999999,
+                "roundTripTime": 0.004913
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928208469.245,
+                "packetsLost": 0,
+                "jitter": 0.004,
+                "roundTripTime": 0.010055999999999999
+              },
+              {
+                "type": "selected-pair",
+                "local": "relay",
+                "remote": "relay",
+                "protocol": "udp",
+                "rttSeconds": 0.006,
+                "bytesSent": 152986,
+                "bytesReceived": 160545
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "sfu-video-three",
+      "status": "PASS",
+      "mode": "sfu",
+      "video": true,
+      "clients": 3,
+      "desktopLast": true,
+      "mixed": false,
+      "relay": false,
+      "windowMs": 5393.948499999999,
+      "first": {
+        "mode": "sfu",
+        "state": "connected",
+        "elapsedMs": 5940.699999928474,
+        "participants": 3,
+        "tracks": [
+          {
+            "kind": "audio",
+            "rows": [
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928220226.01,
+                "bytesSent": 36491
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928219855.257,
+                "packetsLost": 0,
+                "jitter": 0.00375,
+                "roundTripTime": 0.20277399999999998
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 225773,
+                "bytesReceived": 0
+              }
+            ],
+            "bitrate": 73909.9049800462
+          },
+          {
+            "kind": "video",
+            "rows": [
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928220226.01,
+                "bytesSent": 62161,
+                "framesPerSecond": 15,
+                "frameWidth": 320,
+                "frameHeight": 180
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928220226.01,
+                "bytesSent": 89902,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928220213.592,
+                "packetsLost": 0,
+                "jitter": 0.0031439999999999997,
+                "roundTripTime": 0.20352199999999998
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928220213.554,
+                "packetsLost": 0,
+                "jitter": 0.0029,
+                "roundTripTime": 0.203918
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 225773,
+                "bytesReceived": 0
+              }
+            ],
+            "bitrate": 301876.26963993127
+          },
+          {
+            "kind": "audio",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928220226.074,
+                "bytesReceived": 31151,
+                "packetsLost": 0,
+                "packetsReceived": 181,
+                "jitter": 0.005
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 230,
+                "bytesReceived": 117379
+              }
+            ],
+            "bitrate": 0
+          },
+          {
+            "kind": "video",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928220226.074,
+                "bytesReceived": 77107,
+                "packetsLost": 0,
+                "packetsReceived": 90,
+                "jitter": 0.003,
+                "framesPerSecond": 15,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 230,
+                "bytesReceived": 117379
+              }
+            ],
+            "bitrate": 0
+          },
+          {
+            "kind": "audio",
+            "rows": [],
+            "bitrate": 0
+          },
+          {
+            "kind": "video",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928220226.074,
+                "bytesReceived": 758,
+                "packetsLost": 0,
+                "packetsReceived": 2,
+                "jitter": 0,
+                "framesPerSecond": 34,
+                "frameWidth": 320,
+                "frameHeight": 180
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 230,
+                "bytesReceived": 117379
+              }
+            ],
+            "bitrate": 0
+          }
+        ]
+      },
+      "second": {
+        "mode": "sfu",
+        "state": "connected",
+        "elapsedMs": 11314.5,
+        "participants": 3,
+        "tracks": [
+          {
+            "kind": "audio",
+            "rows": [
+              {
+                "type": "outbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928225599.627,
+                "bytesSent": 89130
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928224908.31,
+                "packetsLost": 0,
+                "jitter": 0.001354,
+                "roundTripTime": 0.203751
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 510195,
+                "bytesReceived": 0
+              }
+            ],
+            "bitrate": 77226.76934787251
+          },
+          {
+            "kind": "video",
+            "rows": [
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928225599.627,
+                "bytesSent": 126132,
+                "framesPerSecond": 14,
+                "frameWidth": 320,
+                "frameHeight": 180
+              },
+              {
+                "type": "outbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928225599.627,
+                "bytesSent": 217539,
+                "framesPerSecond": 14,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928225351.123,
+                "packetsLost": 0,
+                "jitter": 0.003411,
+                "roundTripTime": 0.214966
+              },
+              {
+                "type": "remote-inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928225351.076,
+                "packetsLost": 0,
+                "jitter": 0.002655,
+                "roundTripTime": 0.20996099999999998
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.003,
+                "bytesSent": 510195,
+                "bytesReceived": 0
+              }
+            ],
+            "bitrate": 294167.59010313166
+          },
+          {
+            "kind": "audio",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928225599.979,
+                "bytesReceived": 81501,
+                "packetsLost": 0,
+                "packetsReceived": 442,
+                "jitter": 0.006
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.002,
+                "bytesSent": 1856,
+                "bytesReceived": 391358
+              }
+            ],
+            "bitrate": 76186.55583059574
+          },
+          {
+            "kind": "video",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928225599.979,
+                "bytesReceived": 200857,
+                "packetsLost": 0,
+                "packetsReceived": 244,
+                "jitter": 0.003,
+                "framesPerSecond": 12,
+                "frameWidth": 640,
+                "frameHeight": 360
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.002,
+                "bytesSent": 1856,
+                "bytesReceived": 391358
+              }
+            ],
+            "bitrate": 193932.35269561448
+          },
+          {
+            "kind": "audio",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "audio",
+                "timestamp": 1797928225599.979,
+                "bytesReceived": 29900,
+                "packetsLost": 0,
+                "packetsReceived": 221,
+                "jitter": 0.005
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.002,
+                "bytesSent": 1856,
+                "bytesReceived": 391358
+              }
+            ],
+            "bitrate": 44755.197969441484
+          },
+          {
+            "kind": "video",
+            "rows": [
+              {
+                "type": "inbound-rtp",
+                "kind": "video",
+                "timestamp": 1797928225599.979,
+                "bytesReceived": 52603,
+                "packetsLost": 0,
+                "packetsReceived": 81,
+                "jitter": 0.008,
+                "framesPerSecond": 13,
+                "frameWidth": 320,
+                "frameHeight": 180
+              },
+              {
+                "type": "selected-pair",
+                "local": "host",
+                "remote": "prflx",
+                "protocol": "udp",
+                "rttSeconds": 0.002,
+                "bytesSent": 1856,
+                "bytesReceived": 391358
+              }
+            ],
+            "bitrate": 84168.35143631407
+          }
+        ]
+      }
+    },
+    {
+      "name": "turn-candidate-and-credential-rejection",
+      "status": "PASS",
+      "valid": {
+        "types": [
+          "relay",
+          "relay",
+          "relay",
+          "relay",
+          "relay"
+        ],
+        "errors": []
+      },
+      "invalid": {
+        "types": [],
+        "errors": []
+      },
+      "expired": {
+        "types": [],
+        "errors": []
+      },
+      "stun": {
+        "types": [
+          "host",
+          "host",
+          "host",
+          "host",
+          "host",
+          "srflx",
+          "host",
+          "host",
+          "host",
+          "host",
+          "host"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "name": "invalid-and-expired-sfu-token",
+      "status": "PASS",
+      "invalidRejected": true,
+      "expiredRejected": true
+    }
+  ]
+}
