@@ -1,0 +1,16 @@
+{
+  "run_timestamp_utc": "2026-12-22T18:57:01.673741+00:00",
+  "corpus_size": 20000,
+  "chunks": 20000,
+  "curated_gold_docs": 100,
+  "synthetic_bg_docs": 19900,
+  "languages": {
+    "vi": 9990,
+    "en": 10010
+  },
+  "queries_total": 50,
+  "queries_vi": 25,
+  "queries_en": 25,
+  "recommendation_seeds": 20,
+  "seed": 42
+}

@@ -1,0 +1,7 @@
+phase,method,queries,recall_at_10_mean,mrr_mean,latency_p50_ms,latency_p95_ms,latency_max_ms,slo_recall_pass,slo_mrr_pass,slo_latency_p95_pass,slo_latency_limit_ms
+cold,fulltext,50,0.788,1.0,174.58,287.08,310.66,False,True,True,1000.0
+cold,vector,50,0.028,0.04,3.94,5.05,15.77,False,False,True,2000.0
+cold,hybrid_rrf,50,0.748,0.97,179.42,285.71,293.19,False,True,True,2000.0
+warm,fulltext,50,0.788,1.0,170.63,292.13,464.41,False,True,True,1000.0
+warm,vector,50,0.028,0.04,8.01,10.76,13.5,False,False,True,2000.0
+warm,hybrid_rrf,50,0.748,0.97,193.67,319.2,359.0,False,True,True,2000.0
