@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-12-22T11:01:22.890Z",
+  "origin": "Fresh target-only C01 regression while integrating C02",
+  "automated": {
+    "unitPassed": 8,
+    "unitFailed": 0,
+    "integrationPassed": 19,
+    "integrationFailed": 0
+  },
+  "independentPassed": 14,
+  "independentFailed": 0,
+  "boundedContention": {
+    "status": "PASS",
+    "criterion": "Bounded application contention scheduling and durable recovery",
+    "unresolved": false,
+    "jobId": "e1c85070-7c66-4e88-8f27-e6eb5b23202c",
+    "contentionDeliveries": 4,
+    "scheduledRetries": 3,
+    "brokerRedeliveries": 0,
+    "processingAttempts": 0,
+    "parkedRetries": 3,
+    "resultCountWhileLocked": 0,
+    "resultCountAfterUnlock": 1
+  },
+  "protectedHashesUnchanged": true,
+  "baselineVolumesRetained": true,
+  "rawEvidence": "../../C01/evidence/target-20261222-c02-regression-104837",
+  "note": "Completed with additive schema 003 and new dependencies. Subsequent C02-only lock-scope/test correction is reverified in its own final C02 run; C01 default profile, original migrations and processing modules remained unchanged."
+}

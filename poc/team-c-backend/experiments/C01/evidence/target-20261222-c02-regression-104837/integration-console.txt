@@ -1,0 +1,33 @@
+
+> c01-backend-reliability-poc@0.1.0 test:integration
+> vitest run tests/integration.test.ts tests/contention.integration.test.ts --reporter=verbose --reporter=json --outputFile=experiments/C01/evidence/target-20261222-c02-regression-104837/integration.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC01/TC08 normal processing, gateway routing and end-to-end trace 406ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 concurrent idempotency and conflicting reuse 324ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 duplicate broker delivery suppresses business side effects 306ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02 crash before result commit redelivers and recovers 2334ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC03 crash after commit before ACK suppresses redelivery 2135ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC04 timeout cancels processing and retries only to the limit 7328ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC05/TC06 repeated failures stop at limit and reach actual DLQ 2551ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC07 external SIGKILL during processing recovers after worker restart 6984ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 durable queued job survives RabbitMQ and Document Service restart 27298ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 PostgreSQL restart retains pending job and outbox 13054ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > validates API errors and serves OpenAPI 36ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R01 verifies real containers and durable database/broker state 24759ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R02 verifies real containers and durable database/broker state 23964ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R03 verifies real containers and durable database/broker state 24456ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R04 verifies real containers and durable database/broker state 28546ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R05 verifies real containers and durable database/broker state 34831ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R06 verifies real containers and durable database/broker state 24740ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R07 verifies real containers and durable database/broker state 10759ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R08 verifies real containers and durable database/broker state 24037ms
+
+ Test Files  2 passed (2)
+      Tests  19 passed (19)
+   Start at  17:52:57
+   Duration  263.30s (transform 103ms, setup 0ms, import 306ms, tests 262.11s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/evidence/target-20261222-c02-regression-104837/integration.json

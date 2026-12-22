@@ -1,0 +1,1448 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "C02 Identity and Multi-tenant ACL PoC",
+    "version": "0.1.0",
+    "description": "Isolated authenticated profile; provisional ACL and debt policy. Sessions require Bearer authorization; raw credentials are never logged. OIDC uses browser-bound cookies for state transactions. Legacy anonymous C01 endpoints are not exposed."
+  },
+  "servers": [
+    {
+      "url": "/"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "paths": {
+    "/api/auth/register": {
+      "post": {
+        "summary": "Register local account",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "email",
+                  "password"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "password": {
+                    "type": "string",
+                    "format": "password"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/login": {
+      "post": {
+        "summary": "Issue one-hour opaque session",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "email",
+                  "password"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "password": {
+                    "type": "string",
+                    "format": "password"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/auth/logout": {
+      "post": {
+        "summary": "Revoke current session",
+        "parameters": [],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/auth/me": {
+      "get": {
+        "summary": "Read identity and memberships",
+        "parameters": [],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/documents": {
+      "get": {
+        "summary": "List tenant documents",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/documents/process": {
+      "post": {
+        "summary": "Atomic tenant-owned C01 processing",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "maxLength": 128
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name",
+                  "text"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/documents/{documentId}": {
+      "get": {
+        "summary": "Read scoped document",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "documentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      },
+      "patch": {
+        "summary": "Rename own document or admin manage",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "documentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Soft-delete own document or admin manage",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "documentId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/jobs/{jobId}": {
+      "get": {
+        "summary": "Read scoped processing status",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/jobs/{jobId}/result": {
+      "get": {
+        "summary": "Read scoped result",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "jobId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/members": {
+      "get": {
+        "summary": "Admin list memberships",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/members/{userId}": {
+      "patch": {
+        "summary": "Admin change role; preserve final administrator",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "role"
+                ],
+                "properties": {
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "admin",
+                      "member",
+                      "viewer"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Admin revoke membership",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/members/{userId}/lock": {
+      "post": {
+        "summary": "Admin lock single-tenant non-admin account",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "locked"
+                ],
+                "properties": {
+                  "locked": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/invitations": {
+      "post": {
+        "summary": "Admin create invitation",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "email",
+                  "role"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "role": {
+                    "type": "string",
+                    "enum": [
+                      "member",
+                      "viewer"
+                    ]
+                  },
+                  "expiresInSeconds": {
+                    "type": "integer",
+                    "minimum": 60,
+                    "maximum": 604800,
+                    "default": 86400
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/invitations/{invitationId}": {
+      "delete": {
+        "summary": "Admin revoke invitation",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "invitationId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/invitations/accept": {
+      "post": {
+        "summary": "Accept expiring single-use invitation",
+        "parameters": [],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "token"
+                ],
+                "properties": {
+                  "token": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/tenants/{tenantId}/audit": {
+      "get": {
+        "summary": "Admin read scoped security audit",
+        "parameters": [
+          {
+            "name": "tenantId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/oidc/login": {
+      "post": {
+        "summary": "Start provider login; sets HttpOnly transaction cookie",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/oidc/link": {
+      "post": {
+        "summary": "Start explicit authenticated provider link",
+        "parameters": [],
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    },
+    "/api/oidc/callback": {
+      "get": {
+        "summary": "Validate code, PKCE, state, nonce, signature and claims",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "201": {
+            "description": "Success"
+          },
+          "202": {
+            "description": "Success"
+          },
+          "204": {
+            "description": "Success"
+          },
+          "400": {
+            "description": "Invalid input or OAuth/invitation response"
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "402": {
+            "description": "Provisional subscription debt restriction"
+          },
+          "403": {
+            "description": "Permission denied"
+          },
+          "404": {
+            "description": "Scoped resource missing"
+          },
+          "409": {
+            "description": "Conflict or replay"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        }
+      }
+    }
+  }
+}

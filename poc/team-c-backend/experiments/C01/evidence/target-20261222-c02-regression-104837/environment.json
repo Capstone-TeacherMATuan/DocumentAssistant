@@ -1,0 +1,124 @@
+{
+  "gateway": {
+    "oneoff": false,
+    "id": "982c78391918be07833cb9d3689c977f17f202ec9609af4413c9615bf486fdda",
+    "name": "/documentassistant-c01-verify-20261222-c02-regression-104837-gateway-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T10:59:51.445453967Z",
+    "finishedAt": "2026-12-22T10:59:51.008899638Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "982c78391918",
+    "image": "sha256:9b19781b1b8de0c490041fcb77867d174e6eeb84ab082cff7030ecd820382c95",
+    "mounts": [],
+    "configuration": []
+  },
+  "document": {
+    "oneoff": false,
+    "id": "8fac353f54213815f0610e37e0ee126c2108d332d57e93f325c3a8fd0d90e605",
+    "name": "/documentassistant-c01-verify-20261222-c02-regression-104837-document-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T10:59:51.530165082Z",
+    "finishedAt": "2026-12-22T10:59:51.011508471Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "8fac353f5421",
+    "image": "sha256:79254ae238e550f2f57067259f8b1dedd45a5ac7d727a3b4248ef7811213fb00",
+    "mounts": [],
+    "configuration": [
+      "RETRY_BASE_MS=300",
+      "TEST_HOOKS=true",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "MAX_ATTEMPTS=3"
+    ]
+  },
+  "worker": {
+    "oneoff": false,
+    "id": "31e7caa424e1de5220e9ab47a011c573b965407ce860ea192c21e2315dd90b8f",
+    "name": "/documentassistant-c01-verify-20261222-c02-regression-104837-worker-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T10:59:48.791188567Z",
+    "finishedAt": "2026-12-22T10:59:37.659325309Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "31e7caa424e1",
+    "image": "sha256:6c7ffed46004d7dd11d82a47ac012ea8dd87a2ba3118570fd24783ac0f546063",
+    "mounts": [],
+    "configuration": [
+      "TEST_HOOKS=true",
+      "MAX_ATTEMPTS=3",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "RETRY_BASE_MS=300"
+    ]
+  },
+  "postgres": {
+    "oneoff": false,
+    "id": "0f4782ed28666850536d2269b2f7567c1e42c86de076943ee0763cab858afe29",
+    "name": "/documentassistant-c01-verify-20261222-c02-regression-104837-postgres-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T10:59:40.542344274Z",
+    "finishedAt": "2026-12-22T10:59:39.893344048Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "0f4782ed2866",
+    "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "mounts": [
+      {
+        "name": "documentassistant-c01-verify-20261222-c02-regression-104837_postgres-data",
+        "destination": "/var/lib/postgresql/data",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "rabbitmq": {
+    "oneoff": false,
+    "id": "7cf2de2d92d1b81a76ec060aa8e430da8cf775ec91b2f5b02d2190f99a666e37",
+    "name": "/documentassistant-c01-verify-20261222-c02-regression-104837-rabbitmq-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T10:59:41.357899676Z",
+    "finishedAt": "2026-12-22T10:59:39.006642072Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "rabbitmq",
+    "image": "sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20",
+    "mounts": [
+      {
+        "name": "documentassistant-c01-verify-20261222-c02-regression-104837_rabbit-data",
+        "destination": "/var/lib/rabbitmq",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "runtimeVersions": {
+    "node": "v24.24.0",
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "rabbitmq": "4.2.9"
+  }
+}

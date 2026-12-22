@@ -1,0 +1,29 @@
+{
+  "recordedAt": "2026-12-22T11:01:57.293Z",
+  "project": "documentassistant-20261222-c02-lockscope-110037",
+  "profile": "C02 with controlled local OIDC provider",
+  "realGoogleVerified": false,
+  "negativeCases": 72,
+  "unauthorizedSuccesses": 0,
+  "integrationPassed": 66,
+  "integrationFailed": 0,
+  "positiveGroups": [
+    "P01",
+    "P02",
+    "P03 lock/unlock/new login",
+    "P04 registration",
+    "P05 viewer read",
+    "P06 reinvitation",
+    "P07 invitation acceptance",
+    "P08 one concurrent acceptance",
+    "P09 debt read remains allowed",
+    "P10 explicit OIDC link and provider login",
+    "P11 multi tenant membership/revocation",
+    "P12 Swagger/audit"
+  ],
+  "fixtures": {
+    "tenants": 2,
+    "primaryUsers": 3
+  },
+  "productionCompliance": "NOT VERIFIED"
+}

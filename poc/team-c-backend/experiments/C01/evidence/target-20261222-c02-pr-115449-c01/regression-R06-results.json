@@ -1,0 +1,732 @@
+{
+  "recordedAt": "2026-12-22T11:59:09.994Z",
+  "project": "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+  "records": [
+    {
+      "name": "R06 Worker crash after durable retry before ACK coalesces redelivery",
+      "startedAt": "2026-12-22T11:58:55.867Z",
+      "status": "PASS",
+      "data": {
+        "submission": {
+          "id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+          "trace": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+          "key": "9b00ed0a-075f-443a-a001-e37fc0fa8b46",
+          "document": {
+            "name": "reverify.txt",
+            "text": "Independent reliability verification\nDocument Assistant",
+            "testHook": "crash-after-contention-schedule"
+          },
+          "response": {
+            "status": 202,
+            "headers": {
+              "connection": "keep-alive",
+              "content-length": "131",
+              "content-type": "application/json; charset=utf-8",
+              "date": "Tue, 22 Dec 2026 11:58:56 GMT",
+              "etag": "W/\"83-/QoJu17PjOvhUrYkS3sBYZuwzhU\"",
+              "keep-alive": "timeout=5",
+              "location": "/api/jobs/7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "x-correlation-id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0"
+            },
+            "body": {
+              "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "status": "pending",
+              "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0"
+            }
+          }
+        },
+        "crashedWorker": {
+          "oneoff": false,
+          "id": "9265aaf285297c105f74a738538a7398e561f6b8a73aa39080a0b885cd736c8e",
+          "name": "/documentassistant-c01-verify-20261222-c02-pr-115449-c01-worker-1",
+          "state": "exited",
+          "running": false,
+          "exitCode": 87,
+          "startedAt": "2026-12-22T11:58:58.688859488Z",
+          "finishedAt": "2026-12-22T11:58:59.637633901Z",
+          "restartCount": 0,
+          "restartPolicy": {
+            "Name": "no",
+            "MaximumRetryCount": 0
+          },
+          "hostname": "9265aaf28529",
+          "image": "sha256:0f79e889ca4bc8929215c153bf329d8bef50860e2a15517e547f833cb7f75d27",
+          "mounts": [],
+          "configuration": [
+            "PROCESSING_TIMEOUT_MS=2000",
+            "TEST_HOOKS=true",
+            "MAX_ATTEMPTS=3",
+            "RETRY_BASE_MS=300"
+          ]
+        },
+        "afterCommitBeforeAck": {
+          "at": "2026-12-22T11:58:59.917Z",
+          "job": {
+            "id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+            "idempotency_key": "9b00ed0a-075f-443a-a001-e37fc0fa8b46",
+            "payload_hash": "ee57bd241bf4559cbd2d5020b19ed9c3e2ca2c68372ac5033a604e17a12ffc85",
+            "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+            "document": {
+              "name": "reverify.txt",
+              "text": "Independent reliability verification\nDocument Assistant",
+              "testHook": "crash-after-contention-schedule"
+            },
+            "status": "pending",
+            "attempts": 0,
+            "max_attempts": 3,
+            "hook_fired": false,
+            "last_error": null,
+            "created_at": "2026-12-22T11:58:56.595Z",
+            "updated_at": "2026-12-22T11:58:56.595Z"
+          },
+          "attempts": [],
+          "results": [],
+          "resultCount": 0,
+          "outbox": [
+            {
+              "id": "36",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:0",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0"
+              },
+              "available_at": "2026-12-22T11:58:56.595Z",
+              "published_at": "2026-12-22T11:58:56.655Z"
+            },
+            {
+              "id": "37",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:1",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 1
+              },
+              "available_at": "2026-12-22T11:58:59.903Z",
+              "published_at": null
+            }
+          ],
+          "events": [
+            {
+              "id": "122",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "accepted",
+              "details": {},
+              "created_at": "2026-12-22T11:58:56.595Z"
+            },
+            {
+              "id": "123",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 0,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:58:59.603Z"
+            },
+            {
+              "id": "124",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 1,
+                "backoff": 300,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:58:59.603Z"
+            }
+          ],
+          "contention": [
+            {
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "generation": 0,
+              "retries": 1,
+              "max_retries": 3,
+              "state": "scheduled",
+              "releases": 0,
+              "available_at": "2026-12-22T11:58:59.603Z",
+              "created_at": "2026-12-22T11:58:59.603Z",
+              "updated_at": "2026-12-22T11:58:59.603Z"
+            }
+          ]
+        },
+        "queuesAtCrash": [
+          {
+            "name": "c01.dlq",
+            "type": "quorum",
+            "arguments": [
+              [
+                "x-queue-type",
+                "longstr",
+                "quorum"
+              ]
+            ],
+            "messages_unacknowledged": 0,
+            "consumers": 0,
+            "durable": true,
+            "messages_ready": 2
+          },
+          {
+            "name": "c01.work",
+            "type": "quorum",
+            "arguments": [
+              [
+                "x-queue-type",
+                "longstr",
+                "quorum"
+              ],
+              [
+                "x-delivery-limit",
+                "byte",
+                -1
+              ]
+            ],
+            "messages_unacknowledged": 0,
+            "consumers": 0,
+            "durable": true,
+            "messages_ready": 1
+          }
+        ],
+        "afterRecovery": {
+          "at": "2026-12-22T11:59:05.357Z",
+          "job": {
+            "id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+            "idempotency_key": "9b00ed0a-075f-443a-a001-e37fc0fa8b46",
+            "payload_hash": "ee57bd241bf4559cbd2d5020b19ed9c3e2ca2c68372ac5033a604e17a12ffc85",
+            "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+            "document": {
+              "name": "reverify.txt",
+              "text": "Independent reliability verification\nDocument Assistant",
+              "testHook": "crash-after-contention-schedule"
+            },
+            "status": "pending",
+            "attempts": 0,
+            "max_attempts": 3,
+            "hook_fired": false,
+            "last_error": null,
+            "created_at": "2026-12-22T11:58:56.595Z",
+            "updated_at": "2026-12-22T11:58:56.595Z"
+          },
+          "attempts": [],
+          "results": [],
+          "resultCount": 0,
+          "outbox": [
+            {
+              "id": "36",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:0",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0"
+              },
+              "available_at": "2026-12-22T11:58:56.595Z",
+              "published_at": "2026-12-22T11:58:56.655Z"
+            },
+            {
+              "id": "37",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:1",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 1
+              },
+              "available_at": "2026-12-22T11:58:59.903Z",
+              "published_at": "2026-12-22T11:58:59.956Z"
+            },
+            {
+              "id": "38",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:2",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 2
+              },
+              "available_at": "2026-12-22T11:59:04.065Z",
+              "published_at": "2026-12-22T11:59:04.066Z"
+            },
+            {
+              "id": "39",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:3",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 3
+              },
+              "available_at": "2026-12-22T11:59:05.271Z",
+              "published_at": "2026-12-22T11:59:05.294Z"
+            }
+          ],
+          "events": [
+            {
+              "id": "122",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "accepted",
+              "details": {},
+              "created_at": "2026-12-22T11:58:56.595Z"
+            },
+            {
+              "id": "123",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 0,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:58:59.603Z"
+            },
+            {
+              "id": "124",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 1,
+                "backoff": 300,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:58:59.603Z"
+            },
+            {
+              "id": "125",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 0,
+                "generation": 0,
+                "redelivered": true
+              },
+              "created_at": "2026-12-22T11:59:03.454Z"
+            },
+            {
+              "id": "126",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_coalesced",
+              "details": {
+                "state": "scheduled",
+                "retries": 1
+              },
+              "created_at": "2026-12-22T11:59:03.454Z"
+            },
+            {
+              "id": "127",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 1,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:03.465Z"
+            },
+            {
+              "id": "128",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 2,
+                "backoff": 600,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:03.465Z"
+            },
+            {
+              "id": "129",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 2,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:04.071Z"
+            },
+            {
+              "id": "130",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 3,
+                "backoff": 1200,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:04.071Z"
+            },
+            {
+              "id": "131",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 3,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:05.311Z"
+            },
+            {
+              "id": "132",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_parked",
+              "details": {
+                "retries": 3,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:05.311Z"
+            }
+          ],
+          "contention": [
+            {
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "generation": 0,
+              "retries": 3,
+              "max_retries": 3,
+              "state": "parked",
+              "releases": 0,
+              "available_at": "2026-12-22T11:59:05.611Z",
+              "created_at": "2026-12-22T11:58:59.603Z",
+              "updated_at": "2026-12-22T11:59:05.311Z"
+            }
+          ]
+        },
+        "counts": {
+          "deliveries": 5,
+          "brokerRedeliveries": 1,
+          "scheduled": 3,
+          "processingAttempts": 0,
+          "resultCount": 0,
+          "retries": 3,
+          "parkingState": "parked"
+        },
+        "final": {
+          "at": "2026-12-22T11:59:05.906Z",
+          "job": {
+            "id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+            "idempotency_key": "9b00ed0a-075f-443a-a001-e37fc0fa8b46",
+            "payload_hash": "ee57bd241bf4559cbd2d5020b19ed9c3e2ca2c68372ac5033a604e17a12ffc85",
+            "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+            "document": {
+              "name": "reverify.txt",
+              "text": "Independent reliability verification\nDocument Assistant",
+              "testHook": "crash-after-contention-schedule"
+            },
+            "status": "completed",
+            "attempts": 1,
+            "max_attempts": 3,
+            "hook_fired": false,
+            "last_error": null,
+            "created_at": "2026-12-22T11:58:56.595Z",
+            "updated_at": "2026-12-22T11:59:05.841Z"
+          },
+          "attempts": [
+            {
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "number": 1,
+              "error": null,
+              "started_at": "2026-12-22T11:59:05.836Z",
+              "finished_at": "2026-12-22T11:59:05.841Z"
+            }
+          ],
+          "results": [
+            {
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "data": {
+                "name": "reverify.txt",
+                "bytes": 55,
+                "lines": 2,
+                "words": 5,
+                "sha256": "3b9d5002a7a7459b94468a976db639943089944a133d402431239b4308088d27",
+                "characters": 55
+              },
+              "created_at": "2026-12-22T11:59:05.841Z"
+            }
+          ],
+          "resultCount": 1,
+          "outbox": [
+            {
+              "id": "36",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:0",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0"
+              },
+              "available_at": "2026-12-22T11:58:56.595Z",
+              "published_at": "2026-12-22T11:58:56.655Z"
+            },
+            {
+              "id": "37",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:1",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 1
+              },
+              "available_at": "2026-12-22T11:58:59.903Z",
+              "published_at": "2026-12-22T11:58:59.956Z"
+            },
+            {
+              "id": "38",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:2",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 2
+              },
+              "available_at": "2026-12-22T11:59:04.065Z",
+              "published_at": "2026-12-22T11:59:04.066Z"
+            },
+            {
+              "id": "39",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:3",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 3
+              },
+              "available_at": "2026-12-22T11:59:05.271Z",
+              "published_at": "2026-12-22T11:59:05.294Z"
+            },
+            {
+              "id": "40",
+              "event_key": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df:contention:0:release:1",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "destination": "c01.work",
+              "payload": {
+                "jobId": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+                "generation": 0,
+                "correlationId": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+                "contentionVersion": 3
+              },
+              "available_at": "2026-12-22T11:59:05.819Z",
+              "published_at": "2026-12-22T11:59:05.825Z"
+            }
+          ],
+          "events": [
+            {
+              "id": "122",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "accepted",
+              "details": {},
+              "created_at": "2026-12-22T11:58:56.595Z"
+            },
+            {
+              "id": "123",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 0,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:58:59.603Z"
+            },
+            {
+              "id": "124",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 1,
+                "backoff": 300,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:58:59.603Z"
+            },
+            {
+              "id": "125",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 0,
+                "generation": 0,
+                "redelivered": true
+              },
+              "created_at": "2026-12-22T11:59:03.454Z"
+            },
+            {
+              "id": "126",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_coalesced",
+              "details": {
+                "state": "scheduled",
+                "retries": 1
+              },
+              "created_at": "2026-12-22T11:59:03.454Z"
+            },
+            {
+              "id": "127",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 1,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:03.465Z"
+            },
+            {
+              "id": "128",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 2,
+                "backoff": 600,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:03.465Z"
+            },
+            {
+              "id": "129",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 2,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:04.071Z"
+            },
+            {
+              "id": "130",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_scheduled",
+              "details": {
+                "retry": 3,
+                "backoff": 1200,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:04.071Z"
+            },
+            {
+              "id": "131",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_delivery",
+              "details": {
+                "version": 3,
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:05.311Z"
+            },
+            {
+              "id": "132",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_parked",
+              "details": {
+                "retries": 3,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:05.311Z"
+            },
+            {
+              "id": "133",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "contention_released",
+              "details": {
+                "retries": 3,
+                "sequence": 1,
+                "generation": 0
+              },
+              "created_at": "2026-12-22T11:59:05.819Z"
+            },
+            {
+              "id": "134",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "delivery",
+              "details": {
+                "generation": 0,
+                "redelivered": false
+              },
+              "created_at": "2026-12-22T11:59:05.833Z"
+            },
+            {
+              "id": "135",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "processing_started",
+              "details": {
+                "attempt": 1
+              },
+              "created_at": "2026-12-22T11:59:05.839Z"
+            },
+            {
+              "id": "136",
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "correlation_id": "reverify-1f5332f9-aed7-4ad4-a644-b65a8aa00af0",
+              "kind": "result_committed",
+              "details": {},
+              "created_at": "2026-12-22T11:59:05.841Z"
+            }
+          ],
+          "contention": [
+            {
+              "job_id": "7bb3f01a-9d85-4c36-89b9-918f18f6a7df",
+              "generation": 0,
+              "retries": 3,
+              "max_retries": 3,
+              "state": "released",
+              "releases": 1,
+              "available_at": "2026-12-22T11:59:05.611Z",
+              "created_at": "2026-12-22T11:58:59.603Z",
+              "updated_at": "2026-12-22T11:59:05.819Z"
+            }
+          ]
+        }
+      },
+      "finishedAt": "2026-12-22T11:59:05.907Z"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+
+> c01-backend-reliability-poc@0.1.0 test:c02:unit
+> vitest run tests/c02.unit.test.ts --reporter=default --reporter=json --outputFile=experiments/C02/evidence/20261222-c02-lockscope-110037/unit.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/c02.unit.test.ts (3 tests) 1144ms
+     ✓ uses independent scrypt salts and verifies only the correct password  1140ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  18:01:00
+   Duration  1.46s (transform 69ms, setup 0ms, import 97ms, tests 1.14s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C02/evidence/20261222-c02-lockscope-110037/unit.json

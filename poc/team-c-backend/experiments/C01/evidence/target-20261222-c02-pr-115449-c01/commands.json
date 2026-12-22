@@ -1,0 +1,231 @@
+[
+  {
+    "startedAt": "2026-12-22T11:56:03.248Z",
+    "command": [
+      "npm",
+      "ci",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "log": "npm-ci.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:08.970Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:08.970Z",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "log": "typecheck-build.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:11.071Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:11.071Z",
+    "command": [
+      "npm",
+      "test",
+      "--",
+      "--reporter=default",
+      "--reporter=json",
+      "--outputFile=experiments/C01/evidence/target-20261222-c02-pr-115449-c01/unit.json"
+    ],
+    "log": "unit-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:12.769Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:12.770Z",
+    "command": [
+      "docker",
+      "compose",
+      "config",
+      "--quiet"
+    ],
+    "log": "compose-base-config.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:12.882Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:12.882Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-c02-pr-115449-c01/compose.override.yaml",
+      "config",
+      "--quiet"
+    ],
+    "log": "compose-test-config.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:13.006Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:13.006Z",
+    "command": [
+      "docker",
+      "version"
+    ],
+    "log": "docker-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:13.068Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:13.068Z",
+    "command": [
+      "docker",
+      "compose",
+      "version"
+    ],
+    "log": "compose-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:13.159Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:13.160Z",
+    "command": [
+      "node",
+      "--version"
+    ],
+    "log": "node-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:13.193Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:13.194Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-c02-pr-115449-c01/compose.override.yaml",
+      "build"
+    ],
+    "log": "docker-build.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:15.963Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:15.963Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-c02-pr-115449-c01/compose.override.yaml",
+      "up",
+      "-d",
+      "--wait"
+    ],
+    "log": "startup.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:56:34.330Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:56:34.330Z",
+    "command": [
+      "npm",
+      "run",
+      "test:integration",
+      "--",
+      "--reporter=json",
+      "--outputFile=experiments/C01/evidence/target-20261222-c02-pr-115449-c01/integration.json"
+    ],
+    "log": "integration-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:59:32.956Z"
+  },
+  {
+    "startedAt": "2026-12-22T11:59:32.957Z",
+    "command": [
+      "node",
+      "experiments/C01/verification/independent-probes.mjs"
+    ],
+    "log": "independent-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T12:01:45.973Z"
+  },
+  {
+    "startedAt": "2026-12-22T12:01:45.974Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-c02-pr-115449-c01/compose.override.yaml",
+      "ps",
+      "--format",
+      "json"
+    ],
+    "log": "health.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T12:01:46.165Z"
+  },
+  {
+    "startedAt": "2026-12-22T12:01:46.166Z",
+    "command": [
+      "node",
+      "experiments/C01/verification/finalize.mjs"
+    ],
+    "log": "finalize.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T12:01:52.455Z"
+  },
+  {
+    "startedAt": "2026-12-22T12:01:52.455Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-c02-pr-115449-c01/compose.override.yaml",
+      "stop"
+    ],
+    "log": "stop.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T12:01:54.609Z"
+  }
+]

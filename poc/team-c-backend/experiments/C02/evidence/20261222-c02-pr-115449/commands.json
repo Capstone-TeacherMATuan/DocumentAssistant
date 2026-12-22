@@ -1,0 +1,228 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "startedAt": "2026-12-22T11:55:00.775Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:09.223Z"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "startedAt": "2026-12-22T11:55:09.224Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:11.713Z"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "test:c02:unit",
+      "--",
+      "--reporter=default",
+      "--reporter=json",
+      "--outputFile=experiments/C02/evidence/20261222-c02-pr-115449/unit.json"
+    ],
+    "startedAt": "2026-12-22T11:55:11.713Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:14.123Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "config",
+      "--quiet"
+    ],
+    "startedAt": "2026-12-22T11:55:14.124Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:14.317Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-20261222-c02-pr-115449",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "experiments/C02/compose.c02.yaml",
+      "-f",
+      "experiments/C02/compose.oidc-test.yaml",
+      "config",
+      "--quiet"
+    ],
+    "startedAt": "2026-12-22T11:55:14.318Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:14.442Z"
+  },
+  {
+    "command": [
+      "docker",
+      "version"
+    ],
+    "startedAt": "2026-12-22T11:55:14.443Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:14.522Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "version"
+    ],
+    "startedAt": "2026-12-22T11:55:14.523Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:14.611Z"
+  },
+  {
+    "command": [
+      "node",
+      "--version"
+    ],
+    "startedAt": "2026-12-22T11:55:14.611Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:14.630Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-20261222-c02-pr-115449",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "experiments/C02/compose.c02.yaml",
+      "-f",
+      "experiments/C02/compose.oidc-test.yaml",
+      "build"
+    ],
+    "startedAt": "2026-12-22T11:55:14.630Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:20.683Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-20261222-c02-pr-115449",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "experiments/C02/compose.c02.yaml",
+      "-f",
+      "experiments/C02/compose.oidc-test.yaml",
+      "up",
+      "-d",
+      "--wait"
+    ],
+    "startedAt": "2026-12-22T11:55:20.684Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:44.704Z"
+  },
+  {
+    "command": [
+      "node",
+      "dist/src/c02/fixtures.js"
+    ],
+    "startedAt": "2026-12-22T11:55:44.704Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:46.197Z"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "test:c02",
+      "--",
+      "--reporter=json",
+      "--outputFile=experiments/C02/evidence/20261222-c02-pr-115449/integration.json"
+    ],
+    "startedAt": "2026-12-22T11:55:46.198Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:54.560Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-20261222-c02-pr-115449",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "experiments/C02/compose.c02.yaml",
+      "-f",
+      "experiments/C02/compose.oidc-test.yaml",
+      "ps",
+      "--format",
+      "json"
+    ],
+    "startedAt": "2026-12-22T11:55:54.560Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:54.744Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-20261222-c02-pr-115449",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "experiments/C02/compose.c02.yaml",
+      "-f",
+      "experiments/C02/compose.oidc-test.yaml",
+      "logs",
+      "--no-color",
+      "--timestamps"
+    ],
+    "startedAt": "2026-12-22T11:55:54.748Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:54.944Z"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-20261222-c02-pr-115449",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "experiments/C02/compose.c02.yaml",
+      "-f",
+      "experiments/C02/compose.oidc-test.yaml",
+      "stop"
+    ],
+    "startedAt": "2026-12-22T11:55:54.945Z",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T11:55:57.243Z"
+  }
+]

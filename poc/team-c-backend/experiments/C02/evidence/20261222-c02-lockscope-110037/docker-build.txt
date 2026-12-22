@@ -1,0 +1,151 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.85kB done
+#1 DONE 0.0s
+
+#2 [gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 566B 0.0s done
+#2 DONE 0.0s
+
+#3 [document internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 3.6s
+
+#4 [migrate internal] load .dockerignore
+#4 transferring context: 115B 0.0s done
+#4 DONE 0.0s
+
+#5 [oidc internal] load build context
+#5 transferring context: 16.80kB 0.0s done
+#5 DONE 0.0s
+
+#6 [gateway build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#6 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#6 DONE 0.0s
+
+#7 [migrate build 2/8] WORKDIR /app
+#7 CACHED
+
+#8 [migrate build 4/8] RUN npm ci
+#8 CACHED
+
+#9 [migrate build 3/8] COPY package*.json ./
+#9 CACHED
+
+#10 [oidc build 5/8] COPY tsconfig.json ./
+#10 CACHED
+
+#11 [document build 6/8] COPY src ./src
+#11 DONE 0.0s
+
+#12 [migrate build 7/8] COPY migrations ./migrations
+#12 DONE 0.1s
+
+#13 [gateway build 8/8] RUN npm run build && npm prune --omit=dev
+#13 0.409 
+#13 0.409 > c01-backend-reliability-poc@0.1.0 build
+#13 0.409 > tsc -p tsconfig.json
+#13 0.409 
+#13 6.939 
+#13 6.939 removed 61 packages, and audited 108 packages in 4s
+#13 6.939 
+#13 6.939 36 packages are looking for funding
+#13 6.939   run `npm fund` for details
+#13 6.941 
+#13 6.941 found 0 vulnerabilities
+#13 6.942 npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+#13 6.942 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#13 6.942 npm warn install-scripts
+#13 6.942 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#13 DONE 7.0s
+
+#14 [worker stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#14 CACHED
+
+#15 [worker stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#15 DONE 0.0s
+
+#16 [worker stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#16 DONE 0.1s
+
+#17 [document stage-1 6/6] COPY --chown=node:node package.json ./
+#17 DONE 0.1s
+
+#18 [migrate] exporting to image
+#18 exporting layers
+#18 exporting layers 0.2s done
+#18 exporting manifest sha256:9d58780055b83d45fa6c8bd8399faf1fb581c49c8d2486324f51ae880f7abd41
+#18 exporting manifest sha256:9d58780055b83d45fa6c8bd8399faf1fb581c49c8d2486324f51ae880f7abd41 0.1s done
+#18 exporting config sha256:efc0594c3e447ad5d8d008a7f7eb58de5f8a162c63dfad62483d1b71abd0e376
+#18 exporting config sha256:efc0594c3e447ad5d8d008a7f7eb58de5f8a162c63dfad62483d1b71abd0e376 0.1s done
+#18 exporting attestation manifest sha256:eea9f1f6b51c2d933d8ad307cdf3a0a9a1e23317197c30c0a246c9d1fb6f0bc6
+#18 exporting attestation manifest sha256:eea9f1f6b51c2d933d8ad307cdf3a0a9a1e23317197c30c0a246c9d1fb6f0bc6 0.1s done
+#18 exporting manifest list sha256:c412e869ab11a74395094c87e1232eb0bd6575328c9c3e041b5f0fbcc6804801 0.1s done
+#18 naming to docker.io/library/documentassistant-20261222-c02-lockscope-110037-migrate:latest
+#18 naming to docker.io/library/documentassistant-20261222-c02-lockscope-110037-migrate:latest 0.0s done
+#18 unpacking to docker.io/library/documentassistant-20261222-c02-lockscope-110037-migrate:latest
+#18 unpacking to docker.io/library/documentassistant-20261222-c02-lockscope-110037-migrate:latest 0.2s done
+#18 DONE 1.0s
+
+#19 [gateway] exporting to image
+#19 exporting layers 0.2s done
+#19 exporting manifest sha256:d8633e5cf0b1762e68dd6bcba2e36f14683c0d53e15890208f14fba4e6ded2a9 0.1s done
+#19 exporting config sha256:08c724d6d1207a7854af234e83c8efa90a1c31864e5cde2f00392c37d047e6aa 0.1s done
+#19 exporting attestation manifest sha256:64cbefda85d606dc2306d786f5ca74d8927962ebf4859ec7db9fad2bbba67cc1 0.1s done
+#19 exporting manifest list sha256:cd3e43eac50cacc5a70e66d23b36b23c95ddb5d02a641157aa156be8d3c769da 0.1s done
+#19 naming to docker.io/library/documentassistant-20261222-c02-lockscope-110037-gateway:latest 0.0s done
+#19 unpacking to docker.io/library/documentassistant-20261222-c02-lockscope-110037-gateway:latest 0.2s done
+#19 DONE 1.0s
+
+#20 [worker] exporting to image
+#20 exporting layers 0.2s done
+#20 exporting manifest sha256:e40e4528ee493ebdd90392ee070138f1f806c58c7c207846991b25d8bb72f7ea 0.1s done
+#20 exporting config sha256:2efd667b1fe6687c1a7a012b01208d82ff106b94a4701ab221e32051f8ed1674 0.1s done
+#20 exporting attestation manifest sha256:8dd2e7e8a4cef082743c5888abe5ebc0017c0724d479df78ce24da1fb15cad47 0.1s done
+#20 exporting manifest list sha256:f5497e8631f09d5f663109a2dc67348a80ab37550bb37f947db8d535515784e5 0.1s done
+#20 naming to docker.io/library/documentassistant-20261222-c02-lockscope-110037-worker:latest 0.0s done
+#20 unpacking to docker.io/library/documentassistant-20261222-c02-lockscope-110037-worker:latest 0.2s done
+#20 DONE 1.0s
+
+#21 [oidc] exporting to image
+#21 exporting layers 0.2s done
+#21 exporting manifest sha256:96c01c4b7cfee05796388aa0971feea1d4a9506e40afacd3dfe0a284ec62f489 0.1s done
+#21 exporting config sha256:87076512df811aef04e300cfefde67a7fe5060f211048c433ecbb4d0595dd52e 0.1s done
+#21 exporting attestation manifest sha256:42b83207d97566242b7295399060f30d0203b120bfdfe97e3c5557f29738bd12 0.1s done
+#21 exporting manifest list sha256:14ffdb10c33aa7509d6d00b60b5d90790ce21a2788563755aa3df617f3303eae 0.1s done
+#21 naming to docker.io/library/documentassistant-20261222-c02-lockscope-110037-oidc:latest 0.0s done
+#21 unpacking to docker.io/library/documentassistant-20261222-c02-lockscope-110037-oidc:latest 0.2s done
+#21 DONE 1.0s
+
+#22 [document] exporting to image
+#22 exporting layers 0.2s done
+#22 exporting manifest sha256:40250aa8a4a4b8c0da69c1c7f90176987d2b2cfc24f5ab737b54a5edff1c76c9 0.1s done
+#22 exporting config sha256:99bc430bbba32d24fdf488e23b34cce1e0967da0af69e7a72a668cd318235b75 0.1s done
+#22 exporting attestation manifest sha256:e393fb3fef9ad9bfe7cd43c0710e0eb5cf5c9e77167d67ce62a140a250b23f55 0.1s done
+#22 exporting manifest list sha256:7c4f3ce5864a0d240be3e941b8594d589197f80e05c847be11827b6d2ae9b80c 0.1s done
+#22 naming to docker.io/library/documentassistant-20261222-c02-lockscope-110037-document:latest 0.0s done
+#22 unpacking to docker.io/library/documentassistant-20261222-c02-lockscope-110037-document:latest 0.2s done
+#22 DONE 1.0s
+
+#23 [gateway] resolving provenance for metadata file
+#23 DONE 0.2s
+
+#24 [migrate] resolving provenance for metadata file
+#24 DONE 0.2s
+
+#25 [document] resolving provenance for metadata file
+#25 DONE 0.1s
+
+#26 [oidc] resolving provenance for metadata file
+#26 DONE 0.2s
+
+#27 [worker] resolving provenance for metadata file
+#27 DONE 0.0s
+ Image documentassistant-20261222-c02-lockscope-110037-oidc Building 
+ Image documentassistant-20261222-c02-lockscope-110037-migrate Building 
+ Image documentassistant-20261222-c02-lockscope-110037-document Building 
+ Image documentassistant-20261222-c02-lockscope-110037-worker Building 
+ Image documentassistant-20261222-c02-lockscope-110037-gateway Building 
+ Image documentassistant-20261222-c02-lockscope-110037-worker Built 
+ Image documentassistant-20261222-c02-lockscope-110037-document Built 
+ Image documentassistant-20261222-c02-lockscope-110037-gateway Built 
+ Image documentassistant-20261222-c02-lockscope-110037-migrate Built 
+ Image documentassistant-20261222-c02-lockscope-110037-oidc Built 

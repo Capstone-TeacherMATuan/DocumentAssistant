@@ -13,12 +13,16 @@
     "migrate": "tsx src/migrate.ts",
     "gateway": "tsx src/gateway.ts",
     "document": "tsx src/document.ts",
-    "worker": "tsx src/worker.ts"
+    "worker": "tsx src/worker.ts",
+    "test:c02:unit": "vitest run tests/c02.unit.test.ts",
+    "test:c02": "vitest run tests/c02.integration.test.ts --reporter=verbose"
   },
   "dependencies": {
     "amqplib": "^0.10.9",
     "drizzle-orm": "^0.45.1",
     "express": "^5.1.0",
+    "jose": "^6.3.1",
+    "openid-client": "^6.9.1",
     "pg": "^8.16.3",
     "pino": "^10.1.0",
     "swagger-ui-express": "^5.0.1",

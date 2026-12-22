@@ -1,0 +1,11 @@
+{
+  "fixtures": {
+    "tenantA": "1969ae0c-b64a-408f-8b6f-230ab92b9ab8",
+    "tenantB": "bca33f4a-6f6b-498b-8d6a-dfb57d9bd95f",
+    "adminA": "55f71552-f8af-41a5-9442-26112cc6ab7a",
+    "memberA": "34bcd426-da75-476c-afff-026eda4370f1",
+    "adminB": "0837f6c2-d3f1-496f-ad8d-c71c488b32eb"
+  },
+  "tenants": 2,
+  "primaryUsers": 3
+}

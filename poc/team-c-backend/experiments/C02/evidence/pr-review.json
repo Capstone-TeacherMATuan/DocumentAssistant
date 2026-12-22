@@ -1,0 +1,35 @@
+{
+  "recordedAt": "2026-12-22T11:56:04.251Z",
+  "branch": "poc-team-c-c02",
+  "base": "poc",
+  "baseCommit": "228c939",
+  "remoteSharedBranchCommit": "540762c539b473213d841c993da6956d6546b3fc",
+  "decision": "User explicitly approved separate C02 head branch to exclude unmerged C03/C04 on origin/poc-team-c.",
+  "c01HistoricalFilesChecked": 295,
+  "c01HistoricalOrRuntimeChanged": [],
+  "freshC02Run": "20261222-c02-pr-115449",
+  "freshC01Run": "20261222-c02-pr-115449-c01",
+  "reviewedInitialTrackedModifications": 9,
+  "reviewedInitialNewFiles": 163,
+  "preliminarySecretScanFindings": [],
+  "remoteSharedBranchUnchanged": true,
+  "freshC02": {
+    "unitPassed": 3,
+    "integrationGroupsPassed": 66,
+    "negativeCases": 72,
+    "unauthorizedSuccesses": 0,
+    "positiveGroups": 12
+  },
+  "freshC01": {
+    "unitPassed": 8,
+    "unitFailed": 0,
+    "integrationPassed": 19,
+    "integrationFailed": 0,
+    "independentPassed": 14,
+    "independentFailed": 0
+  },
+  "protectedRuntimeHashes": 37,
+  "protectedRuntimeChanged": [],
+  "baselineVolumesRetained": true,
+  "verifiedAt": "2026-12-22T12:02:31.068Z"
+}

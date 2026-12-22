@@ -1,0 +1,1181 @@
+[
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "login",
+    "target": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "allow",
+    "correlation_id": "40ad9c67-0845-4153-a865-33d24b730ef1",
+    "created_at": "2026-12-22T11:55:47.486Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "login",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "23d3f88a-9cbc-4491-9ef8-acbd4f2687de",
+    "created_at": "2026-12-22T11:55:47.819Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": null,
+    "action": "login",
+    "target": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "outcome": "allow",
+    "correlation_id": "d47ed475-7d1d-4c9b-a245-c48748ba9f5f",
+    "created_at": "2026-12-22T11:55:48.138Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "document.create",
+    "target": "04a39111-cab1-4dd5-82d3-b0b3ec0f1c2c",
+    "outcome": "allow",
+    "correlation_id": "d1346517-9289-4f86-888b-c1c68a736dcf",
+    "created_at": "2026-12-22T11:55:48.161Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "document.create",
+    "target": "9f4ee443-63f8-4dcd-84fa-6740347caccf",
+    "outcome": "allow",
+    "correlation_id": "8994b63a-2cbc-4631-8a27-55fc2afd3818",
+    "created_at": "2026-12-22T11:55:48.175Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": "1ff0b452-7b63-4b4a-a91d-824b8de8104c",
+    "action": "document.create",
+    "target": "9c405c60-c0a3-490c-8182-0a2058fef076",
+    "outcome": "allow",
+    "correlation_id": "c2bc2b60-4786-494b-8e70-24e36746d8b6",
+    "created_at": "2026-12-22T11:55:48.186Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "document.create",
+    "target": "43173ffd-0b94-4b74-9108-856aa32eb462",
+    "outcome": "allow",
+    "correlation_id": "df33e1bf-96c3-4331-9f02-d573d855735a",
+    "created_at": "2026-12-22T11:55:48.339Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": "1ff0b452-7b63-4b4a-a91d-824b8de8104c",
+    "action": "document.create",
+    "target": "c23d5f8f-ebbb-4b7e-9a40-9ab7752845f2",
+    "outcome": "allow",
+    "correlation_id": "1f750cb7-9d29-4290-a21b-9dcfa85ff039",
+    "created_at": "2026-12-22T11:55:48.347Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/me",
+    "outcome": "deny",
+    "correlation_id": "4e203b7f-5a4e-450c-985b-662b66899e74",
+    "created_at": "2026-12-22T11:55:48.361Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/me",
+    "outcome": "deny",
+    "correlation_id": "11062ae9-bf65-4530-85d4-1a0e1df69bc0",
+    "created_at": "2026-12-22T11:55:48.366Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/me",
+    "outcome": "deny",
+    "correlation_id": "7da4f259-3d59-4436-a09b-dfc25674c412",
+    "created_at": "2026-12-22T11:55:48.370Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "login",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "a5650fa5-601e-41b8-8574-a152c5b6dd1b",
+    "created_at": "2026-12-22T11:55:48.655Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/me",
+    "outcome": "deny",
+    "correlation_id": "4b4074d7-0e61-4e3e-90ee-ae6578b45bb4",
+    "created_at": "2026-12-22T11:55:48.690Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "login",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "968f3f81-3fa5-4a64-8108-cc6241c438ac",
+    "created_at": "2026-12-22T11:55:48.983Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "logout",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "716cc34d-9ef5-4dc0-9b43-93553122614a",
+    "created_at": "2026-12-22T11:55:49.002Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/me",
+    "outcome": "deny",
+    "correlation_id": "b966eaee-fcf1-42cb-82d9-056fef6669d2",
+    "created_at": "2026-12-22T11:55:49.007Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "account.lock",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "5a139d99-3450-4c5f-bc40-1ccfe5977ec3",
+    "created_at": "2026-12-22T11:55:49.012Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents",
+    "outcome": "deny",
+    "correlation_id": "ff410eb0-458e-49af-897b-f49cfb4f7fa9",
+    "created_at": "2026-12-22T11:55:49.019Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "login",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "1a99288c-beff-4022-a164-6ea00ba90393",
+    "created_at": "2026-12-22T11:55:49.297Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/login",
+    "outcome": "deny",
+    "correlation_id": "1a99288c-beff-4022-a164-6ea00ba90393",
+    "created_at": "2026-12-22T11:55:49.299Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "account.unlock",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "7cda8378-1b43-4def-b4b6-20977cc5e1a3",
+    "created_at": "2026-12-22T11:55:49.304Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/me",
+    "outcome": "deny",
+    "correlation_id": "dddaa1bb-4559-4fa0-ab4b-4be7e9b80593",
+    "created_at": "2026-12-22T11:55:49.312Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "login",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "5bcd581b-ebac-4f73-8389-e7afe3b59c5e",
+    "created_at": "2026-12-22T11:55:49.600Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "login",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "8b689400-5439-42e0-89e2-f5101915b840",
+    "created_at": "2026-12-22T11:55:49.907Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/login",
+    "outcome": "deny",
+    "correlation_id": "8b689400-5439-42e0-89e2-f5101915b840",
+    "created_at": "2026-12-22T11:55:49.909Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "login",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "c714cef9-65c3-443b-9c96-32db5bbff26b",
+    "created_at": "2026-12-22T11:55:50.199Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/auth/login",
+    "outcome": "deny",
+    "correlation_id": "c714cef9-65c3-443b-9c96-32db5bbff26b",
+    "created_at": "2026-12-22T11:55:50.216Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/auth/register",
+    "outcome": "deny",
+    "correlation_id": "adf86633-4a44-4dc6-b1a4-04c747a15c0f",
+    "created_at": "2026-12-22T11:55:50.222Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/auth/register",
+    "outcome": "deny",
+    "correlation_id": "c46a68ea-39ca-47a0-b7b2-3149be4e014c",
+    "created_at": "2026-12-22T11:55:50.512Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/auth/register",
+    "outcome": "deny",
+    "correlation_id": "501a0834-4852-4d82-a801-4c577dbba914",
+    "created_at": "2026-12-22T11:55:50.532Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/04a39111-cab1-4dd5-82d3-b0b3ec0f1c2c",
+    "outcome": "deny",
+    "correlation_id": "9109c828-242a-4256-b56c-e7ac83fe9cc9",
+    "created_at": "2026-12-22T11:55:50.538Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "1ff0b452-7b63-4b4a-a91d-824b8de8104c",
+    "action": "permission.denied",
+    "target": "/api/tenants/1ff0b452-7b63-4b4a-a91d-824b8de8104c/documents",
+    "outcome": "deny",
+    "correlation_id": "949189ed-633c-4d11-8994-277faa289cfd",
+    "created_at": "2026-12-22T11:55:50.544Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/9c405c60-c0a3-490c-8182-0a2058fef076",
+    "outcome": "deny",
+    "correlation_id": "630edef7-7bc2-49b3-bfc4-edaa51bb437f",
+    "created_at": "2026-12-22T11:55:50.551Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/jobs/6d11d656-36f4-44db-ac3b-ee30a568b085",
+    "outcome": "deny",
+    "correlation_id": "c450341a-6430-4037-ad30-c00aa2b45d7f",
+    "created_at": "2026-12-22T11:55:50.558Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/jobs/6d11d656-36f4-44db-ac3b-ee30a568b085/result",
+    "outcome": "deny",
+    "correlation_id": "2fc570fd-9b97-4c9b-b69a-bf3a8b3333eb",
+    "created_at": "2026-12-22T11:55:50.566Z"
+  },
+  {
+    "actor_id": "b1919382-9b6d-4b80-9fb9-0ef91d840396",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "b1919382-9b6d-4b80-9fb9-0ef91d840396",
+    "outcome": "allow",
+    "correlation_id": "94f6f33f-902b-4286-9583-611c19710be0",
+    "created_at": "2026-12-22T11:55:50.895Z"
+  },
+  {
+    "actor_id": "b1919382-9b6d-4b80-9fb9-0ef91d840396",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents",
+    "outcome": "deny",
+    "correlation_id": "2b50528a-2a8e-4017-a917-51e1e826c7c5",
+    "created_at": "2026-12-22T11:55:50.913Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members",
+    "outcome": "deny",
+    "correlation_id": "0174c7a2-2eb5-4632-a14f-f27e5f425fc6",
+    "created_at": "2026-12-22T11:55:50.922Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/invitations",
+    "outcome": "deny",
+    "correlation_id": "81680760-4633-40d2-a4d8-d9f0c8e1e992",
+    "created_at": "2026-12-22T11:55:50.929Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/invitations/086147a9-9e7e-4081-aae5-8b898bb07c88",
+    "outcome": "deny",
+    "correlation_id": "43eab560-49ae-4f5e-ac47-c701f0f90fd6",
+    "created_at": "2026-12-22T11:55:50.938Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "deny",
+    "correlation_id": "c589980a-0ac1-495c-ad40-1016a314cc2d",
+    "created_at": "2026-12-22T11:55:50.947Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "deny",
+    "correlation_id": "ac51072e-6a69-46e1-8701-4ae99e713d1c",
+    "created_at": "2026-12-22T11:55:50.954Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e/lock",
+    "outcome": "deny",
+    "correlation_id": "69f600be-0aa0-4e8b-ac42-e785c9e87431",
+    "created_at": "2026-12-22T11:55:50.965Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/04a39111-cab1-4dd5-82d3-b0b3ec0f1c2c",
+    "outcome": "deny",
+    "correlation_id": "139a2054-c951-4203-83e9-fc45937b1204",
+    "created_at": "2026-12-22T11:55:50.978Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/04a39111-cab1-4dd5-82d3-b0b3ec0f1c2c",
+    "outcome": "deny",
+    "correlation_id": "8259c1a4-a9f5-496d-aa24-202e464f9521",
+    "created_at": "2026-12-22T11:55:50.987Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "deny",
+    "correlation_id": "b7ff80eb-f0f4-42bf-9fa5-aaa352bc392f",
+    "created_at": "2026-12-22T11:55:50.996Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/process",
+    "outcome": "deny",
+    "correlation_id": "cf9c7f04-7857-4737-b145-0c6f7af8777e",
+    "created_at": "2026-12-22T11:55:51.006Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "membership.role",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "c781a39b-47b1-42be-81dc-c25eaafc87c2",
+    "created_at": "2026-12-22T11:55:51.013Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/process",
+    "outcome": "deny",
+    "correlation_id": "b9439c81-6af6-43a1-8bfc-5ae6b78f1846",
+    "created_at": "2026-12-22T11:55:51.024Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/9f4ee443-63f8-4dcd-84fa-6740347caccf",
+    "outcome": "deny",
+    "correlation_id": "b2f30c0e-5a2a-4367-9d7a-e746e98abb2e",
+    "created_at": "2026-12-22T11:55:51.032Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/9f4ee443-63f8-4dcd-84fa-6740347caccf",
+    "outcome": "deny",
+    "correlation_id": "f08047c3-2f79-4b5f-a9f4-073686875d2f",
+    "created_at": "2026-12-22T11:55:51.038Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "membership.role",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "87d5feeb-0844-4a04-936a-ea648a6ffe80",
+    "created_at": "2026-12-22T11:55:51.051Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "membership.revoke",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "f3ca8904-ff54-4451-bcd7-95dc45c49700",
+    "created_at": "2026-12-22T11:55:51.060Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents",
+    "outcome": "deny",
+    "correlation_id": "dc655064-92c2-494f-af7a-504b46b6ef14",
+    "created_at": "2026-12-22T11:55:51.071Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "eb8f4eac-7c40-4ec5-8a10-4ab2a2435c52",
+    "outcome": "allow",
+    "correlation_id": "8c656d11-03ec-4213-bf30-18e0f7b66c96",
+    "created_at": "2026-12-22T11:55:51.076Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.accept",
+    "target": "eb8f4eac-7c40-4ec5-8a10-4ab2a2435c52",
+    "outcome": "allow",
+    "correlation_id": "968b6c93-5045-4ede-9a43-5e636a3751aa",
+    "created_at": "2026-12-22T11:55:51.089Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "deny",
+    "correlation_id": "eac6dc81-b63d-435a-a0bf-d80f93599523",
+    "created_at": "2026-12-22T11:55:51.104Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "deny",
+    "correlation_id": "b8661542-38ec-491e-9e8a-40f56c94db07",
+    "created_at": "2026-12-22T11:55:51.113Z"
+  },
+  {
+    "actor_id": "2beaf341-8e8d-4c19-87a3-f4824e8f1619",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "2beaf341-8e8d-4c19-87a3-f4824e8f1619",
+    "outcome": "allow",
+    "correlation_id": "4d07b8df-7574-4dc2-ac36-be03e70f69db",
+    "created_at": "2026-12-22T11:55:51.422Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "8e93a638-06e1-46b7-b962-cf38b3334020",
+    "outcome": "allow",
+    "correlation_id": "936e7ce4-1a9b-4a00-bf4a-71ccecba05c2",
+    "created_at": "2026-12-22T11:55:51.508Z"
+  },
+  {
+    "actor_id": "2beaf341-8e8d-4c19-87a3-f4824e8f1619",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "ba243aa8-60c9-445a-91c5-44c8c83e4e86",
+    "created_at": "2026-12-22T11:55:51.520Z"
+  },
+  {
+    "actor_id": "c3b2fef4-85d4-4ea5-b064-88e15c80f1dc",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "c3b2fef4-85d4-4ea5-b064-88e15c80f1dc",
+    "outcome": "allow",
+    "correlation_id": "5c78c48b-9c88-463f-8c6b-ba594c7efa92",
+    "created_at": "2026-12-22T11:55:51.816Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "26a3dbc2-044c-4830-971d-55fc4d74ab0c",
+    "outcome": "allow",
+    "correlation_id": "ab0ba32a-a027-4045-8614-b91770d4227f",
+    "created_at": "2026-12-22T11:55:51.831Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.revoke",
+    "target": "26a3dbc2-044c-4830-971d-55fc4d74ab0c",
+    "outcome": "allow",
+    "correlation_id": "66fac7a6-1a08-433c-b98d-ae8ba607d091",
+    "created_at": "2026-12-22T11:55:51.837Z"
+  },
+  {
+    "actor_id": "c3b2fef4-85d4-4ea5-b064-88e15c80f1dc",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "9865b62e-ab46-41a3-912a-5b6ba295b9aa",
+    "created_at": "2026-12-22T11:55:51.844Z"
+  },
+  {
+    "actor_id": "8478752c-113e-4759-85c3-278218e99284",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "8478752c-113e-4759-85c3-278218e99284",
+    "outcome": "allow",
+    "correlation_id": "929b85b6-8a50-482a-99bf-bc9047e8fdf4",
+    "created_at": "2026-12-22T11:55:52.140Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "a20611ba-a3d6-4a13-983d-05d158d4cbd4",
+    "outcome": "allow",
+    "correlation_id": "0e67fa6c-9f1b-40c8-aad4-928b772340b2",
+    "created_at": "2026-12-22T11:55:52.145Z"
+  },
+  {
+    "actor_id": "8478752c-113e-4759-85c3-278218e99284",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.accept",
+    "target": "a20611ba-a3d6-4a13-983d-05d158d4cbd4",
+    "outcome": "allow",
+    "correlation_id": "f975bb1c-3fab-42b7-b06b-ca9233abeb2c",
+    "created_at": "2026-12-22T11:55:52.153Z"
+  },
+  {
+    "actor_id": "8478752c-113e-4759-85c3-278218e99284",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "86fe5611-8791-4ef6-a001-2ec08bb5b4c8",
+    "created_at": "2026-12-22T11:55:52.161Z"
+  },
+  {
+    "actor_id": "bfbb1353-a9cc-4305-94ad-0cd44e1e181c",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "bfbb1353-a9cc-4305-94ad-0cd44e1e181c",
+    "outcome": "allow",
+    "correlation_id": "ecb388bd-119c-4cfd-a99b-e11fe5d39510",
+    "created_at": "2026-12-22T11:55:52.449Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "c3ef8232-c6c9-4e9c-9695-d1e6cad99cd4",
+    "outcome": "allow",
+    "correlation_id": "0c169e81-12d5-43a3-890e-498d27a43caf",
+    "created_at": "2026-12-22T11:55:52.456Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "acb4efc8-d848-4113-8a91-6d051d07d149",
+    "created_at": "2026-12-22T11:55:52.464Z"
+  },
+  {
+    "actor_id": "83694f11-289d-4aa6-85a2-09127adff953",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "83694f11-289d-4aa6-85a2-09127adff953",
+    "outcome": "allow",
+    "correlation_id": "b6d411db-6b2d-406f-905c-f15d3bedc9fb",
+    "created_at": "2026-12-22T11:55:52.757Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "b4e3d4cb-bf8b-42df-a609-dce21e201624",
+    "outcome": "allow",
+    "correlation_id": "5d799923-3251-4703-a1c3-9a27a36d6e5e",
+    "created_at": "2026-12-22T11:55:52.767Z"
+  },
+  {
+    "actor_id": "83694f11-289d-4aa6-85a2-09127adff953",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.accept",
+    "target": "b4e3d4cb-bf8b-42df-a609-dce21e201624",
+    "outcome": "allow",
+    "correlation_id": "c119de1e-1bbb-41dc-b5f0-43c2ee595e36",
+    "created_at": "2026-12-22T11:55:52.774Z"
+  },
+  {
+    "actor_id": "83694f11-289d-4aa6-85a2-09127adff953",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "4b7789e3-aa5e-4152-927d-85be0d939bcf",
+    "created_at": "2026-12-22T11:55:52.779Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/invitations",
+    "outcome": "deny",
+    "correlation_id": "4a8d95ab-ab9e-4eee-aec5-5e810d144ca7",
+    "created_at": "2026-12-22T11:55:52.787Z"
+  },
+  {
+    "actor_id": "d0546fea-6363-4421-b32e-6651cac904c4",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "d0546fea-6363-4421-b32e-6651cac904c4",
+    "outcome": "allow",
+    "correlation_id": "c292676c-1f94-4695-8b26-c3729be7ba4b",
+    "created_at": "2026-12-22T11:55:53.092Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "01a59682-4035-42b2-a159-1df51dd8a187",
+    "outcome": "allow",
+    "correlation_id": "61f45c70-0515-4f5a-9078-26746635383c",
+    "created_at": "2026-12-22T11:55:53.099Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": "1ff0b452-7b63-4b4a-a91d-824b8de8104c",
+    "action": "permission.denied",
+    "target": "/api/tenants/1ff0b452-7b63-4b4a-a91d-824b8de8104c/invitations/01a59682-4035-42b2-a159-1df51dd8a187",
+    "outcome": "deny",
+    "correlation_id": "d8363f6c-cc27-4f0c-a045-eee5abbaeb9a",
+    "created_at": "2026-12-22T11:55:53.107Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/process",
+    "outcome": "deny",
+    "correlation_id": "b238ea84-c53d-4d0c-8daf-ac9ebb5dc3cf",
+    "created_at": "2026-12-22T11:55:53.115Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/invitations",
+    "outcome": "deny",
+    "correlation_id": "4532b28f-04e6-4180-a54e-24a7e6200763",
+    "created_at": "2026-12-22T11:55:53.120Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "deny",
+    "correlation_id": "098404f3-0482-424b-b1ba-f3ad6848f002",
+    "created_at": "2026-12-22T11:55:53.127Z"
+  },
+  {
+    "actor_id": "c22605fc-dbe8-4e7d-8eab-37e66247ca78",
+    "tenant_id": null,
+    "action": "registration",
+    "target": "c22605fc-dbe8-4e7d-8eab-37e66247ca78",
+    "outcome": "allow",
+    "correlation_id": "a694c828-56e9-475c-9f4b-e16b8ffe2c9c",
+    "created_at": "2026-12-22T11:55:53.448Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "55ebd4db-16d8-42cb-b925-450bf386b8f7",
+    "outcome": "allow",
+    "correlation_id": "1051a77c-f7c4-43c2-ad00-1ff9d76daed3",
+    "created_at": "2026-12-22T11:55:53.454Z"
+  },
+  {
+    "actor_id": "c22605fc-dbe8-4e7d-8eab-37e66247ca78",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "56afaf69-6e43-4512-b9f2-144b7bee6c01",
+    "created_at": "2026-12-22T11:55:53.464Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "document.create",
+    "target": "2ea33c47-2bf5-40a6-ae82-cfc9b00edc62",
+    "outcome": "allow",
+    "correlation_id": "a4a60068-d5eb-41f2-8cc1-7341beb01dfd",
+    "created_at": "2026-12-22T11:55:53.471Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents/process",
+    "outcome": "deny",
+    "correlation_id": "7b393a06-9333-4814-9e92-e295f3cdbef5",
+    "created_at": "2026-12-22T11:55:53.482Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/jobs/6d11d656-36f4-44db-ac3b-ee30a568b085",
+    "outcome": "deny",
+    "correlation_id": "ff5a1a39-0d64-4297-b86e-ebe66e4311f0",
+    "created_at": "2026-12-22T11:55:53.486Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/jobs/6d11d656-36f4-44db-ac3b-ee30a568b085/result",
+    "outcome": "deny",
+    "correlation_id": "ecda60f8-cd70-4406-bb91-4e7259f88547",
+    "created_at": "2026-12-22T11:55:53.490Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/documents/process",
+    "outcome": "deny",
+    "correlation_id": "974c8a0d-9414-4a4f-b68c-2f67f797ff39",
+    "created_at": "2026-12-22T11:55:53.493Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/oidc/link",
+    "outcome": "deny",
+    "correlation_id": "e0676d9f-3d39-4ba8-9ff6-822ba2f9e490",
+    "created_at": "2026-12-22T11:55:53.497Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "ee839ee3-1ea5-4821-a87f-928dd800dc6b",
+    "created_at": "2026-12-22T11:55:53.520Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "2f1848c0-7a54-46b0-96f0-0ead78a9b26f",
+    "created_at": "2026-12-22T11:55:53.531Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "1905f277-d4d5-4727-8b81-ec711ac87cb6",
+    "created_at": "2026-12-22T11:55:53.543Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "oauth.validation",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "d5c1b2f1-c8a9-4aee-9f9e-f33abe054ea1",
+    "created_at": "2026-12-22T11:55:53.568Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "d5c1b2f1-c8a9-4aee-9f9e-f33abe054ea1",
+    "created_at": "2026-12-22T11:55:53.570Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "oauth.validation",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "10d15f3a-ff6a-4b05-93c7-80a595438a4a",
+    "created_at": "2026-12-22T11:55:53.586Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "10d15f3a-ff6a-4b05-93c7-80a595438a4a",
+    "created_at": "2026-12-22T11:55:53.588Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "oauth.validation",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "fd862bd3-c766-4b76-b389-1b604a59ea71",
+    "created_at": "2026-12-22T11:55:53.602Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "fd862bd3-c766-4b76-b389-1b604a59ea71",
+    "created_at": "2026-12-22T11:55:53.603Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "oauth.validation",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "6fca7fa7-611a-4928-b0f7-1a22173d3313",
+    "created_at": "2026-12-22T11:55:53.617Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "6fca7fa7-611a-4928-b0f7-1a22173d3313",
+    "created_at": "2026-12-22T11:55:53.618Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "oauth.validation",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "97b074a8-0417-436c-a15b-76e88902335d",
+    "created_at": "2026-12-22T11:55:53.635Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "97b074a8-0417-436c-a15b-76e88902335d",
+    "created_at": "2026-12-22T11:55:53.637Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "oauth.validation",
+    "target": null,
+    "outcome": "deny",
+    "correlation_id": "3a294579-19f9-4a58-bc76-b84844ab9251",
+    "created_at": "2026-12-22T11:55:53.652Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "3a294579-19f9-4a58-bc76-b84844ab9251",
+    "created_at": "2026-12-22T11:55:53.653Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "2b0d8bcb-fe1a-4b11-ada6-42a4edf3e756",
+    "created_at": "2026-12-22T11:55:53.669Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "518f1aae-27f0-446a-9459-a3595eb665de",
+    "created_at": "2026-12-22T11:55:53.685Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "login",
+    "target": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "allow",
+    "correlation_id": "59f28bd3-dec8-4e41-89b1-dc5a85a01f56",
+    "created_at": "2026-12-22T11:55:53.993Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "logout",
+    "target": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "allow",
+    "correlation_id": "6d7d4187-5fe2-4fb0-8e92-0532c1572990",
+    "created_at": "2026-12-22T11:55:54.009Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "95e550a2-2e95-4f9a-b7e5-e6e0ef9f1737",
+    "created_at": "2026-12-22T11:55:54.019Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "oauth.link",
+    "target": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "allow",
+    "correlation_id": "13224064-9442-4eb9-93a9-b41bb1fee64e",
+    "created_at": "2026-12-22T11:55:54.036Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "login",
+    "target": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "allow",
+    "correlation_id": "f8b891e8-c020-43a1-9ea1-a6233bada20c",
+    "created_at": "2026-12-22T11:55:54.050Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "cfd3d196-b284-4565-b804-c5d46c3cd857",
+    "created_at": "2026-12-22T11:55:54.065Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "login",
+    "target": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "outcome": "allow",
+    "correlation_id": "8a710b6e-2085-4651-978e-1aea2faf10bd",
+    "created_at": "2026-12-22T11:55:54.077Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "a8a59c75-a6a2-412c-ae2a-a290550d4e13",
+    "created_at": "2026-12-22T11:55:54.081Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "oauth.link",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "ef1ee2c2-4039-4dc3-8cee-78e4daa40ec1",
+    "created_at": "2026-12-22T11:55:54.094Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "account.lock",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "ca551bbe-0da2-4cb2-ab8e-d8d9e87aefca",
+    "created_at": "2026-12-22T11:55:54.100Z"
+  },
+  {
+    "actor_id": null,
+    "tenant_id": null,
+    "action": "authentication.denied",
+    "target": "/api/oidc/callback",
+    "outcome": "deny",
+    "correlation_id": "494aa223-3668-4696-91aa-e8553bbd74f5",
+    "created_at": "2026-12-22T11:55:54.115Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "account.unlock",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "9e3c5e01-88de-4aa5-aa89-4d37de67bc10",
+    "created_at": "2026-12-22T11:55:54.119Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "login",
+    "target": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "outcome": "allow",
+    "correlation_id": "392c7d43-23cc-4c2a-83f6-f34fe5b18a99",
+    "created_at": "2026-12-22T11:55:54.427Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/tenants/810ea7a7-d8cd-46ad-8c85-e0ec576272b0/documents",
+    "outcome": "deny",
+    "correlation_id": "f62a6813-d64a-47bf-9681-9b9d43862ab9",
+    "created_at": "2026-12-22T11:55:54.452Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/tenants/not-uuid/documents",
+    "outcome": "deny",
+    "correlation_id": "404f44b5-951b-402b-8811-36185826feac",
+    "created_at": "2026-12-22T11:55:54.457Z"
+  },
+  {
+    "actor_id": "d6f4c6e1-d016-414d-92e5-bdd8c8d7cf94",
+    "tenant_id": null,
+    "action": "permission.denied",
+    "target": "/api/invitations/accept",
+    "outcome": "deny",
+    "correlation_id": "c21563cb-346a-4afb-93bd-b7695e33c1d8",
+    "created_at": "2026-12-22T11:55:54.462Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.create",
+    "target": "8a20ada2-2692-45b2-9215-59d57e9e3f7d",
+    "outcome": "allow",
+    "correlation_id": "f39dc8a6-0feb-4dd3-81ce-afa6aa59116c",
+    "created_at": "2026-12-22T11:55:54.467Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "invitation.accept",
+    "target": "8a20ada2-2692-45b2-9215-59d57e9e3f7d",
+    "outcome": "allow",
+    "correlation_id": "43c04a7b-e194-443d-abf9-6eef03b7a85b",
+    "created_at": "2026-12-22T11:55:54.474Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/ac992193-8563-4ac4-88fc-105c8621fa03/lock",
+    "outcome": "deny",
+    "correlation_id": "fcc481eb-33bc-4948-b5b0-13c73daaacef",
+    "created_at": "2026-12-22T11:55:54.497Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "membership.revoke",
+    "target": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "outcome": "allow",
+    "correlation_id": "0b5a49ca-7fba-46a2-8a37-914cbbd8807f",
+    "created_at": "2026-12-22T11:55:54.501Z"
+  },
+  {
+    "actor_id": "ac992193-8563-4ac4-88fc-105c8621fa03",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/documents",
+    "outcome": "deny",
+    "correlation_id": "c53c07da-b4b2-4656-97cf-acf89ca0f15b",
+    "created_at": "2026-12-22T11:55:54.508Z"
+  },
+  {
+    "actor_id": "1d41e7a4-c2e4-4280-bb5f-e6c5a92f263e",
+    "tenant_id": "09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f",
+    "action": "permission.denied",
+    "target": "/api/tenants/09eb8d67-a4ea-4f3b-bb98-11309d1cfb0f/members/ac992193-8563-4ac4-88fc-105c8621fa03/lock",
+    "outcome": "deny",
+    "correlation_id": "1011404f-bff1-4503-b289-f295d776e1a4",
+    "created_at": "2026-12-22T11:55:54.513Z"
+  }
+]

@@ -1,0 +1,22 @@
+// Controlled test provider only. Never include this service in a deployed profile.
+import express from 'express';
+import {generateKeyPair,exportJWK,SignJWT} from 'jose';
+import {createHash} from 'node:crypto';
+import {secret} from './security.js';
+const app=express();app.use(express.urlencoded({extended:false}));
+const issuer='http://oidc:3000',clientId='c02-local-client',redirect='http://localhost:48080/api/oidc/callback';
+const pair=await generateKeyPair('RS256');const other=await generateKeyPair('RS256');
+const jwk={...await exportJWK(pair.publicKey),kid:'test-key',alg:'RS256',use:'sig'};
+const codes=new Map<string,{nonce:string;challenge:string;mode:string;sub:string}>();
+app.get('/health',(_q,r)=>r.json({ok:true}));
+app.get('/.well-known/openid-configuration',(_q,r)=>r.json({issuer,authorization_endpoint:issuer+'/authorize',token_endpoint:issuer+'/token',jwks_uri:issuer+'/jwks',response_types_supported:['code'],subject_types_supported:['public'],id_token_signing_alg_values_supported:['RS256'],token_endpoint_auth_methods_supported:['none'],code_challenge_methods_supported:['S256']}));
+app.get('/jwks',(_q,r)=>r.json({keys:[jwk]}));
+app.get('/authorize',(q,r)=>{if(q.query.client_id!==clientId||q.query.redirect_uri!==redirect||q.query.response_type!=='code'||q.query.code_challenge_method!=='S256')return r.sendStatus(400);
+ const code=secret();codes.set(code,{nonce:String(q.query.nonce),challenge:String(q.query.code_challenge),mode:String(q.query.case??'normal'),sub:String(q.query.subject??'google-subject-a')});
+ const u=new URL(redirect);u.searchParams.set('state',String(q.query.state));u.searchParams.set('code',code);r.redirect(u.href);
+});
+app.post('/token',async(q,r)=>{const c=codes.get(q.body.code);codes.delete(q.body.code);if(!c||q.body.client_id!==clientId||q.body.redirect_uri!==redirect||q.body.grant_type!=='authorization_code'||createHash('sha256').update(String(q.body.code_verifier)).digest('base64url')!==c.challenge||c.mode==='bad-pkce')return r.status(400).json({error:'invalid_grant'});
+ const jwt=await new SignJWT({nonce:c.mode==='bad-nonce'?'wrong':c.nonce,email:'admin-a@example.test',email_verified:true}).setProtectedHeader({alg:'RS256',kid:'test-key'}).setIssuer(c.mode==='bad-issuer'?'https://wrong.example':issuer).setAudience(c.mode==='bad-audience'?'wrong-client':clientId).setSubject(c.sub).setIssuedAt().setExpirationTime(c.mode==='expired'?Math.floor(Date.now()/1000)-3600:'5m').sign(c.mode==='bad-signature'?other.privateKey:pair.privateKey);
+ r.json({access_token:secret(),token_type:'Bearer',expires_in:300,id_token:jwt});
+});
+app.listen(3000,()=>console.log('Controlled local OIDC fixture ready; no real provider credentials'));
