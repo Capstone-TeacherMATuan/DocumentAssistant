@@ -1,0 +1,311 @@
+{
+  "capturedAt": "2026-12-22T07:14:16.110Z",
+  "sourceBranch": "poc/c01-backend-reliability",
+  "sourceCommit": null,
+  "targetBase": "7f2db44",
+  "note": "Source has no commits. SHA-256 identifies source files at copy time. Historical evidence paths sanitized to <SOURCE_ROOT>; results unchanged. Source runtime files and all source Git metadata left untouched. Docker Compose JSON-lines container inventory normalized to a JSON array.",
+  "files": [
+    {
+      "source": "src/broker.ts",
+      "destination": "src/broker.ts",
+      "sourceSha256": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+      "integratedSha256": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a"
+    },
+    {
+      "source": "src/config.ts",
+      "destination": "src/config.ts",
+      "sourceSha256": "9137a7e9b811c42ecd68a8c915a03a195f16ed4bca8ea7bbdfaf1ef3f1b67825",
+      "integratedSha256": "a8d769e8df3bbb8b7afe9c6d12a31adcc38b851bdb35661a556176f30a74a18d"
+    },
+    {
+      "source": "src/db.ts",
+      "destination": "src/db.ts",
+      "sourceSha256": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+      "integratedSha256": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31"
+    },
+    {
+      "source": "src/document.ts",
+      "destination": "src/document.ts",
+      "sourceSha256": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+      "integratedSha256": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677"
+    },
+    {
+      "source": "src/gateway.ts",
+      "destination": "src/gateway.ts",
+      "sourceSha256": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+      "integratedSha256": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b"
+    },
+    {
+      "source": "src/http.ts",
+      "destination": "src/http.ts",
+      "sourceSha256": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+      "integratedSha256": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d"
+    },
+    {
+      "source": "src/migrate.ts",
+      "destination": "src/migrate.ts",
+      "sourceSha256": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+      "integratedSha256": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080"
+    },
+    {
+      "source": "src/openapi.ts",
+      "destination": "src/openapi.ts",
+      "sourceSha256": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+      "integratedSha256": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde"
+    },
+    {
+      "source": "src/outbox.ts",
+      "destination": "src/outbox.ts",
+      "sourceSha256": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+      "integratedSha256": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314"
+    },
+    {
+      "source": "src/processing.ts",
+      "destination": "src/processing.ts",
+      "sourceSha256": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+      "integratedSha256": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5"
+    },
+    {
+      "source": "src/worker.ts",
+      "destination": "src/worker.ts",
+      "sourceSha256": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+      "integratedSha256": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e"
+    },
+    {
+      "source": "tests/integration.test.ts",
+      "destination": "tests/integration.test.ts",
+      "sourceSha256": "86c68946029e15d8938f9e72e908b5573892cae04f88ddb38d3873bb271e7dff",
+      "integratedSha256": "5b18d2ed065a8afda1d545edb26fe818264e3492d282c8ef8c1f63747e5071aa"
+    },
+    {
+      "source": "tests/unit.test.ts",
+      "destination": "tests/unit.test.ts",
+      "sourceSha256": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+      "integratedSha256": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760"
+    },
+    {
+      "source": "migrations/001_initial.sql",
+      "destination": "migrations/001_initial.sql",
+      "sourceSha256": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+      "integratedSha256": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc"
+    },
+    {
+      "source": "scripts/smoke.mjs",
+      "destination": "scripts/smoke.mjs",
+      "sourceSha256": "3dd9c2e371863ec65e6e4c36f9f99c36cae65c47ab209ccf66126ffe0fa42998",
+      "integratedSha256": "3f37c268e2608760d9743733996a2697fb2084b5873acb35e87808e995c33bca"
+    },
+    {
+      "source": "package.json",
+      "destination": "package.json",
+      "sourceSha256": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+      "integratedSha256": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26"
+    },
+    {
+      "source": "package-lock.json",
+      "destination": "package-lock.json",
+      "sourceSha256": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+      "integratedSha256": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f"
+    },
+    {
+      "source": "Dockerfile",
+      "destination": "Dockerfile",
+      "sourceSha256": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+      "integratedSha256": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870"
+    },
+    {
+      "source": "compose.yaml",
+      "destination": "compose.yaml",
+      "sourceSha256": "eedb93ba64e5bcddf394f12e42c6fed84b1837f81927b9ade89dff017f6289d1",
+      "integratedSha256": "45e83ca0f1e0a75ca92fb1c4ece958562208da574b20e136ca54820536984c98"
+    },
+    {
+      "source": "compose.test.yaml",
+      "destination": "compose.test.yaml",
+      "sourceSha256": "b2bc4e23031e545aa44fad504392966c27a7836ffb54f87263c08cceee7bb889",
+      "integratedSha256": "20c8fcaeda5d36ed6776525b6e936574621241584f1bf17faf90c54cb51845d8"
+    },
+    {
+      "source": ".env.example",
+      "destination": ".env.example",
+      "sourceSha256": "39be3321924fc0217b2db8fdc82623b54243d00bd46e548e9faf91360cd41598",
+      "integratedSha256": "41e31fdd93985c218f7500176f806c9193ff78a8dc149772ab751a0c591a857b"
+    },
+    {
+      "source": ".gitignore",
+      "destination": ".gitignore",
+      "sourceSha256": "ba8005b0cb63a3c3ab5fbcc667ec8101a84be87eb435598ce0a83f103d4d406f",
+      "integratedSha256": "af7e2b423d6987142e253f980fc687488e461c67828fd8989e19b0a8ebebee18"
+    },
+    {
+      "source": ".dockerignore",
+      "destination": ".dockerignore",
+      "sourceSha256": "2a2fa57f567bffb2f97543157a009111dc241c05fcb4f3a42aa5113f4146d29d",
+      "integratedSha256": "046d0098bfe89d5070deaf5f7a55b39aed385b71feac3770cc55a5bf049ad2bd"
+    },
+    {
+      "source": "tsconfig.json",
+      "destination": "tsconfig.json",
+      "sourceSha256": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+      "integratedSha256": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7"
+    },
+    {
+      "source": "vitest.config.ts",
+      "destination": "vitest.config.ts",
+      "sourceSha256": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1",
+      "integratedSha256": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1"
+    },
+    {
+      "source": "README.md",
+      "destination": "docs/C01-OPERATIONS.md",
+      "sourceSha256": "670483964c35e668bca57f1c56175d271b1013804e79cab706bab9686dde90cc",
+      "integratedSha256": "02ebdb4704dcd5354b277e70b4f3a2f30f980c9e4242f253f971772fbf72d751"
+    },
+    {
+      "source": "docs/C01-REPORT.md",
+      "destination": "docs/C01-REPORT.md",
+      "sourceSha256": "daf97a3dd6cb43f0c70969b7c4ee90169060b45640f2d7f004078450d1f05262",
+      "integratedSha256": "ed873c6d8ca98180cf1708a9f2774f2392b709cf9f69c4001a9ee553c8b36cd3"
+    },
+    {
+      "source": "docs/ARCHITECTURE.md",
+      "destination": "docs/ARCHITECTURE.md",
+      "sourceSha256": "cc21a856b671d8c91f4f7ec17b9805446d8ba0498ed30994fe22c38dbfa5aa3b",
+      "integratedSha256": "cc21a856b671d8c91f4f7ec17b9805446d8ba0498ed30994fe22c38dbfa5aa3b"
+    },
+    {
+      "source": "docs/IMPLEMENTATION-LOG.md",
+      "destination": "docs/IMPLEMENTATION-LOG.md",
+      "sourceSha256": "b202db415089890323596404761abf448d531f90e938303b1aafce7fed4937ec",
+      "integratedSha256": "15dfa35a4a29cc438fb21aaede491cc1021907832b4e87ea4e6debaaf08fbb80"
+    },
+    {
+      "source": "evidence/build-console.txt",
+      "destination": "experiments/C01/evidence/source/build-console.txt",
+      "sourceSha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946",
+      "integratedSha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946"
+    },
+    {
+      "source": "evidence/default-containers.json",
+      "destination": "experiments/C01/evidence/source/default-containers.json",
+      "sourceSha256": "82ccdea0da7acc99c3405ef081cf808827cd2c49ef3c8aa6f7b2d834d391fc28",
+      "integratedSha256": "4cdbbf7fcf4290e0e503ec7feae1da1a55ff9a8fdd72ab89f5276fcf795aea7e"
+    },
+    {
+      "source": "evidence/default-smoke.json",
+      "destination": "experiments/C01/evidence/source/default-smoke.json",
+      "sourceSha256": "237d268d0c8a6403db5526ebc8b42b8e513d7e98ea5bd1275857cd9d9ed3c856",
+      "integratedSha256": "237d268d0c8a6403db5526ebc8b42b8e513d7e98ea5bd1275857cd9d9ed3c856"
+    },
+    {
+      "source": "evidence/default-startup.txt",
+      "destination": "experiments/C01/evidence/source/default-startup.txt",
+      "sourceSha256": "c2147805e6bc71d001fb4fd1b716f4cc4c745fade2775395049612b84830b33e",
+      "integratedSha256": "c2147805e6bc71d001fb4fd1b716f4cc4c745fade2775395049612b84830b33e"
+    },
+    {
+      "source": "evidence/dependency-audit.json",
+      "destination": "experiments/C01/evidence/source/dependency-audit.json",
+      "sourceSha256": "c283fc39530443c34f727cc087f00b3a639236e35c1d12a1026f59317c7aef31",
+      "integratedSha256": "c283fc39530443c34f727cc087f00b3a639236e35c1d12a1026f59317c7aef31"
+    },
+    {
+      "source": "evidence/integration-console.txt",
+      "destination": "experiments/C01/evidence/source/integration-console.txt",
+      "sourceSha256": "f0a842c94800e15dd749dab2f491f4224d231d2562ede41df0620127f4cbb7cc",
+      "integratedSha256": "d9b3caaf0fe9a0cb4c576d879f1fc199563aa36b6e8e35e3147456fde51ed1d1"
+    },
+    {
+      "source": "evidence/integration-results.json",
+      "destination": "experiments/C01/evidence/source/integration-results.json",
+      "sourceSha256": "3db6c3a2f3224b2b5cd3aed3e12e72b5335c3d9848d93f30f2aa2f4fbd621cb8",
+      "integratedSha256": "3db6c3a2f3224b2b5cd3aed3e12e72b5335c3d9848d93f30f2aa2f4fbd621cb8"
+    },
+    {
+      "source": "evidence/recovery.log",
+      "destination": "experiments/C01/evidence/source/recovery.log",
+      "sourceSha256": "62dad3ca3ff1e93f14e302f6a7de4a0e7e2ff3ade09e86647a538242e1fdf8cf",
+      "integratedSha256": "62dad3ca3ff1e93f14e302f6a7de4a0e7e2ff3ade09e86647a538242e1fdf8cf"
+    },
+    {
+      "source": "evidence/unit-console.txt",
+      "destination": "experiments/C01/evidence/source/unit-console.txt",
+      "sourceSha256": "7134dd3180ec5e4ee7594953e6ff5c533dff9fbd1749217eb8956f1ca1b010fb",
+      "integratedSha256": "ca456e6353047436a97bf8c7f0b9a42b7419d270128d24d3345ef2918a8584ce"
+    },
+    {
+      "source": "evidence/vitest-integration.json",
+      "destination": "experiments/C01/evidence/source/vitest-integration.json",
+      "sourceSha256": "612c605553051775c1c3ab4c4cf233e90de1e7cfefb30f0e830f3ebc1c13944a",
+      "integratedSha256": "c911afd190cf3aa025929a63d097239c8e4145730bfd2e49e9096d171f28626d"
+    },
+    {
+      "source": "evidence/vitest-unit.json",
+      "destination": "experiments/C01/evidence/source/vitest-unit.json",
+      "sourceSha256": "cc7cee82cd2fe279ce4a383e7654cc803be892db375f2d10f4cfac5ea1e82f4f",
+      "integratedSha256": "4e03022074b6b65229ddb2e3a23e35e3d5dbaae097a596dee0ce5274133e0465"
+    },
+    {
+      "source": "evidence/reverification-20261222/adaptations.json",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/adaptations.json",
+      "sourceSha256": "8b114ffd76c697ac20e64d0c5af9e0631ce3ca0601426673cca2f7f5368130d0",
+      "integratedSha256": "8b114ffd76c697ac20e64d0c5af9e0631ce3ca0601426673cca2f7f5368130d0"
+    },
+    {
+      "source": "evidence/reverification-20261222/build.txt",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/build.txt",
+      "sourceSha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946",
+      "integratedSha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946"
+    },
+    {
+      "source": "evidence/reverification-20261222/existing-console.txt",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/existing-console.txt",
+      "sourceSha256": "7ff5be39b3224bef941e060f12fea7eee2b5cfc9368cabbd273a557becbd4ccb",
+      "integratedSha256": "d8ef1be9f6afa0b7810380dd1aa6de1d13b025f3f8dcda4dcac7f777e8784e11"
+    },
+    {
+      "source": "evidence/reverification-20261222/existing-integration-results.json",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/existing-integration-results.json",
+      "sourceSha256": "34ab14c7938bf0a02445de93d3beb299f95d7d73a321b1a6bc5c3f2afc2ea0e7",
+      "integratedSha256": "34ab14c7938bf0a02445de93d3beb299f95d7d73a321b1a6bc5c3f2afc2ea0e7"
+    },
+    {
+      "source": "evidence/reverification-20261222/existing-recovery.log",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/existing-recovery.log",
+      "sourceSha256": "34a78366237c48f8e2c8a767a07571b87ad7380e9db1cece1d138f81bf8a81d2",
+      "integratedSha256": "34a78366237c48f8e2c8a767a07571b87ad7380e9db1cece1d138f81bf8a81d2"
+    },
+    {
+      "source": "evidence/reverification-20261222/existing-vitest.json",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/existing-vitest.json",
+      "sourceSha256": "f4b5ccf7b46e615cde60be95d2585cbd9d236d22781a6da9f76d258d74c00ebe",
+      "integratedSha256": "4980806f34b8d0699c6e8c5bb7890b8b39f28f0900b3ce5d8faf6b21c81a0948"
+    },
+    {
+      "source": "evidence/reverification-20261222/independent-console.txt",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/independent-console.txt",
+      "sourceSha256": "41f2618c02483c271a3ee26b54b15b70a6b8040d5689c86f9f99f0b442ad409d",
+      "integratedSha256": "41f2618c02483c271a3ee26b54b15b70a6b8040d5689c86f9f99f0b442ad409d"
+    },
+    {
+      "source": "evidence/reverification-20261222/independent-results.json",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/independent-results.json",
+      "sourceSha256": "b611fb61a2f7d707ae2affb6e2e455811129bfbf18644498778863db272535e1",
+      "integratedSha256": "b611fb61a2f7d707ae2affb6e2e455811129bfbf18644498778863db272535e1"
+    },
+    {
+      "source": "evidence/reverification-20261222/startup.txt",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/startup.txt",
+      "sourceSha256": "7c6254337480458279bf04cbbd6e8bb69cb2ade4a4297c97479c130eb4fce1c2",
+      "integratedSha256": "7c6254337480458279bf04cbbd6e8bb69cb2ade4a4297c97479c130eb4fce1c2"
+    },
+    {
+      "source": "evidence/reverification-20261222/unit.json",
+      "destination": "experiments/C01/evidence/source/reverification-20261222/unit.json",
+      "sourceSha256": "d37a22177f0a6050a3cb3e9f0815e485c87cd5b1ba73360fafde0663c6ac277a",
+      "integratedSha256": "8b251215f67d2c1c4f3e7513448cde0d13b2cff5d9af038bc183388660f85c1d"
+    }
+  ],
+  "sourceImplementationRecheckedAt": "2026-12-22T07:20:49.691Z",
+  "sourceImplementationUnchangedSinceCopy": true
+}

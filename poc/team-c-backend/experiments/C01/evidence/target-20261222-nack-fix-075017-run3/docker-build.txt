@@ -1,0 +1,118 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.40kB done
+#1 DONE 0.0s
+
+#2 [migrate internal] load build definition from Dockerfile
+#2 transferring dockerfile: 566B 0.0s done
+#2 DONE 0.0s
+
+#3 [worker internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 1.4s
+
+#4 [gateway internal] load .dockerignore
+#4 transferring context: 115B done
+#4 DONE 0.0s
+
+#5 [document internal] load build context
+#5 transferring context: 694B done
+#5 DONE 0.0s
+
+#6 [worker build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#6 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#6 DONE 0.0s
+
+#7 [migrate stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#7 CACHED
+
+#8 [migrate build 6/8] COPY src ./src
+#8 CACHED
+
+#9 [migrate stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#9 CACHED
+
+#10 [migrate build 2/8] WORKDIR /app
+#10 CACHED
+
+#11 [migrate build 7/8] COPY migrations ./migrations
+#11 CACHED
+
+#12 [migrate build 4/8] RUN npm ci
+#12 CACHED
+
+#13 [migrate build 5/8] COPY tsconfig.json ./
+#13 CACHED
+
+#14 [migrate build 8/8] RUN npm run build && npm prune --omit=dev
+#14 CACHED
+
+#15 [migrate build 3/8] COPY package*.json ./
+#15 CACHED
+
+#16 [migrate stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#16 CACHED
+
+#17 [worker stage-1 6/6] COPY --chown=node:node package.json ./
+#17 CACHED
+
+#18 [gateway] exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:ae78ca93120fe32a745dc4fcfebeb68e07d817d51d46e022850564cdf65d731b 0.0s done
+#18 exporting config sha256:1328b8660124ed5d4760cf2a93b99d31e7d4a1823dedf405eb3003adb0f7544e
+#18 exporting config sha256:1328b8660124ed5d4760cf2a93b99d31e7d4a1823dedf405eb3003adb0f7544e 0.1s done
+#18 exporting attestation manifest sha256:19df627ff358fbb00d3d6e26a8e2dec6870a8a4d1737bb5d01a7d9e7ef9410e5
+#18 exporting attestation manifest sha256:19df627ff358fbb00d3d6e26a8e2dec6870a8a4d1737bb5d01a7d9e7ef9410e5 0.1s done
+#18 exporting manifest list sha256:7d0507a2a248d0f24adfdd4b23fea0576d41a70434281f00f50ded6d45ed5853
+#18 exporting manifest list sha256:7d0507a2a248d0f24adfdd4b23fea0576d41a70434281f00f50ded6d45ed5853 0.1s done
+#18 naming to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-gateway:latest 0.0s done
+#18 unpacking to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-gateway:latest 0.0s done
+#18 DONE 0.4s
+
+#19 [worker] exporting to image
+#19 exporting layers done
+#19 exporting manifest sha256:ee0b76d06576a547135bdfc3de97f91f49c6e97850e1020e3e9f7b3fcf0771d7 0.0s done
+#19 exporting config sha256:fdac1e7e88e3347d197c7df2d4a4859ec258a8a728c1aaff26128f903484834f 0.1s done
+#19 exporting attestation manifest sha256:6272343618418130f3673a77e85aea974cd7901067becf314b5e8b47989acc1b 0.1s done
+#19 exporting manifest list sha256:abc923250b09e1e4a58faf9d4661d39fc907e9784eb02d65c81f2f57f191a4e3 0.1s done
+#19 naming to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-worker:latest done
+#19 unpacking to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-worker:latest 0.0s done
+#19 DONE 0.4s
+
+#20 [document] exporting to image
+#20 exporting layers done
+#20 exporting manifest sha256:1139fe0cda1584b09305187946875134a31750a6bed544749c5df78ce28cfa9f 0.0s done
+#20 exporting config sha256:3bf91de67fb95aa91e715785a50dcc8d14e723e278d797cf18c1121a31ee42c8 0.0s done
+#20 exporting attestation manifest sha256:09d2d3b30407a81b9c4ea7cc71c47db5194155351b44ac81ad8af94ddc2bf083 0.1s done
+#20 exporting manifest list sha256:ed8e2f0719b6f403fa2cf0c6370fe1113070ce6413e8ee45b39b6bc0fc18d230 0.1s done
+#20 naming to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-document:latest 0.0s done
+#20 unpacking to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-document:latest 0.0s done
+#20 DONE 0.4s
+
+#21 [migrate] exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:b1831cb62bc299d37d00d514a7624f9f213e2d5dc29f66e934984b769a60723d 0.0s done
+#21 exporting config sha256:55e2e18d6a2113681defb713d27ef6dbc5962628911b5a66f46623008bfb556f 0.1s done
+#21 exporting attestation manifest sha256:d00b425e38796d7dc9d18a31468f8a2b01077649b23989b24742257131cd36a2 0.1s done
+#21 exporting manifest list sha256:e1f89d3d24b6b12c0ed4d55afb32b142656ee484aec0765789dd7d25836d0a33 0.1s done
+#21 naming to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-migrate:latest 0.0s done
+#21 unpacking to docker.io/library/documentassistant-c01-verify-20261222-nack-fix-075017-run3-migrate:latest 0.0s done
+#21 DONE 0.4s
+
+#22 [migrate] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [worker] resolving provenance for metadata file
+#23 DONE 0.1s
+
+#24 [gateway] resolving provenance for metadata file
+#24 DONE 0.1s
+
+#25 [document] resolving provenance for metadata file
+#25 DONE 0.0s
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-migrate Building 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-document Building 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-worker Building 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-gateway Building 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-worker Built 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-document Built 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-gateway Built 
+ Image documentassistant-c01-verify-20261222-nack-fix-075017-run3-migrate Built 

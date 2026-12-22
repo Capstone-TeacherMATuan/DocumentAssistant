@@ -1,0 +1,25 @@
+
+> c01-backend-reliability-poc@0.1.0 test:integration
+> vitest run tests/integration.test.ts --reporter=verbose --reporter=json --outputFile=evidence/vitest-integration.json
+
+
+ RUN  v4.1.12 <SOURCE_ROOT>
+
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC01/TC08 normal processing, gateway routing and end-to-end trace 308ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 concurrent idempotency and conflicting reuse 250ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 duplicate broker delivery suppresses business side effects 488ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02 crash before result commit redelivers and recovers 1692ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC03 crash after commit before ACK suppresses redelivery 1275ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC04 timeout cancels processing and retries only to the limit 7337ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC05/TC06 repeated failures stop at limit and reach actual DLQ 2537ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC07 external SIGKILL during processing recovers after worker restart 4620ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 durable queued job survives RabbitMQ and Document Service restart 15264ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 PostgreSQL restart retains pending job and outbox 9525ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > validates API errors and serves OpenAPI 15ms
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  13:02:11
+   Duration  45.57s (transform 32ms, setup 0ms, import 99ms, tests 45.30s, environment 0ms)
+
+JSON report written to <SOURCE_ROOT>/evidence/vitest-integration.json

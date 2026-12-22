@@ -1,0 +1,21 @@
+
+ RUN  v4.1.12 <SOURCE_ROOT>
+
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC01/TC08 normal processing, gateway routing and end-to-end trace 309ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 concurrent idempotency and conflicting reuse 261ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 duplicate broker delivery suppresses business side effects 271ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02 crash before result commit redelivers and recovers 1674ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC03 crash after commit before ACK suppresses redelivery 1265ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC04 timeout cancels processing and retries only to the limit 7314ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC05/TC06 repeated failures stop at limit and reach actual DLQ 2502ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC07 external SIGKILL during processing recovers after worker restart 4632ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 durable queued job survives RabbitMQ and Document Service restart 14806ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 PostgreSQL restart retains pending job and outbox 9883ms
+ ✓ evidence/reverification-20261222/existing.integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > validates API errors and serves OpenAPI 19ms
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  14:04:30
+   Duration  45.34s (transform 37ms, setup 0ms, import 110ms, tests 45.05s, environment 0ms)
+
+JSON report written to <SOURCE_ROOT>/evidence/reverification-20261222/existing-vitest.json

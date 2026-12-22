@@ -1,0 +1,187 @@
+[
+  {
+    "startedAt": "2026-12-22T07:59:03.065Z",
+    "command": [
+      "npm",
+      "ci",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "log": "npm-ci.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:10.551Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:10.552Z",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "log": "typecheck-build.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:12.759Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:12.760Z",
+    "command": [
+      "npm",
+      "test",
+      "--",
+      "--reporter=default",
+      "--reporter=json",
+      "--outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run2/unit.json"
+    ],
+    "log": "unit-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:14.637Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:14.637Z",
+    "command": [
+      "docker",
+      "compose",
+      "config",
+      "--quiet"
+    ],
+    "log": "compose-base-config.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:14.750Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:14.751Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run2",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose.override.yaml",
+      "config",
+      "--quiet"
+    ],
+    "log": "compose-test-config.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:14.877Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:14.878Z",
+    "command": [
+      "docker",
+      "version"
+    ],
+    "log": "docker-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:14.928Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:14.928Z",
+    "command": [
+      "docker",
+      "compose",
+      "version"
+    ],
+    "log": "compose-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:15.028Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:15.028Z",
+    "command": [
+      "node",
+      "--version"
+    ],
+    "log": "node-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:15.048Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:15.048Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run2",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose.override.yaml",
+      "build"
+    ],
+    "log": "docker-build.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:17.969Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:17.969Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run2",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose.override.yaml",
+      "up",
+      "-d",
+      "--wait"
+    ],
+    "log": "startup.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T07:59:36.140Z"
+  },
+  {
+    "startedAt": "2026-12-22T07:59:36.141Z",
+    "command": [
+      "npm",
+      "run",
+      "test:integration",
+      "--",
+      "--reporter=json",
+      "--outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run2/integration.json"
+    ],
+    "log": "integration-console.txt",
+    "status": "FAIL",
+    "exitCode": 1,
+    "finishedAt": "2026-12-22T08:04:04.219Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:04:04.220Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run2",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose.override.yaml",
+      "stop"
+    ],
+    "log": "stop.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:04:06.298Z"
+  }
+]

@@ -1,0 +1,231 @@
+[
+  {
+    "startedAt": "2026-12-22T08:05:01.030Z",
+    "command": [
+      "npm",
+      "ci",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "log": "npm-ci.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:07.505Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:07.506Z",
+    "command": [
+      "npm",
+      "run",
+      "build"
+    ],
+    "log": "typecheck-build.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:09.510Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:09.510Z",
+    "command": [
+      "npm",
+      "test",
+      "--",
+      "--reporter=default",
+      "--reporter=json",
+      "--outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run3/unit.json"
+    ],
+    "log": "unit-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:11.299Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:11.299Z",
+    "command": [
+      "docker",
+      "compose",
+      "config",
+      "--quiet"
+    ],
+    "log": "compose-base-config.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:11.643Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:11.644Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run3",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose.override.yaml",
+      "config",
+      "--quiet"
+    ],
+    "log": "compose-test-config.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:11.884Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:11.884Z",
+    "command": [
+      "docker",
+      "version"
+    ],
+    "log": "docker-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:11.949Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:11.950Z",
+    "command": [
+      "docker",
+      "compose",
+      "version"
+    ],
+    "log": "compose-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:12.052Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:12.053Z",
+    "command": [
+      "node",
+      "--version"
+    ],
+    "log": "node-version.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:12.072Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:12.072Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run3",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose.override.yaml",
+      "build"
+    ],
+    "log": "docker-build.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:15.558Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:15.558Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run3",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose.override.yaml",
+      "up",
+      "-d",
+      "--wait"
+    ],
+    "log": "startup.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:05:33.976Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:05:33.977Z",
+    "command": [
+      "npm",
+      "run",
+      "test:integration",
+      "--",
+      "--reporter=json",
+      "--outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run3/integration.json"
+    ],
+    "log": "integration-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:08:15.592Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:08:15.593Z",
+    "command": [
+      "node",
+      "experiments/C01/verification/independent-probes.mjs"
+    ],
+    "log": "independent-console.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:10:24.977Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:10:24.978Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run3",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose.override.yaml",
+      "ps",
+      "--format",
+      "json"
+    ],
+    "log": "health.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:10:25.144Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:10:25.145Z",
+    "command": [
+      "node",
+      "experiments/C01/verification/finalize.mjs"
+    ],
+    "log": "finalize.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:10:29.054Z"
+  },
+  {
+    "startedAt": "2026-12-22T08:10:29.055Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run3",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose.override.yaml",
+      "stop"
+    ],
+    "log": "stop.txt",
+    "status": "PASS",
+    "exitCode": 0,
+    "finishedAt": "2026-12-22T08:10:31.171Z"
+  }
+]

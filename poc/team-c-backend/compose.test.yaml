@@ -1,0 +1,17 @@
+# Always use a separate Compose project (-p documentassistant-c01-test).
+services:
+  document:
+    environment:
+      TEST_HOOKS: "true"
+      RETRY_BASE_MS: "300"
+      CONTENTION_MAX_RETRIES: "3"
+      CONTENTION_RETRY_BASE_MS: "300"
+      CONTENTION_POLL_MS: "300"
+  worker:
+    environment:
+      TEST_HOOKS: "true"
+      RETRY_BASE_MS: "300"
+      CONTENTION_MAX_RETRIES: "3"
+      CONTENTION_RETRY_BASE_MS: "300"
+      CONTENTION_POLL_MS: "300"
+      PROCESSING_TIMEOUT_MS: "2000"

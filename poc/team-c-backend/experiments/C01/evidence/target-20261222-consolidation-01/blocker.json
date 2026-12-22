@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-12-22T07:29:38.276Z",
+  "status": "BLOCKED",
+  "stage": "Docker startup",
+  "reason": "Windows excluded TCP port range 58697–58796 includes chosen AMQP port 58772; daemon bind failed with access-permissions error.",
+  "resolution": "Retry in fresh run -02 using verified unused ports 38080/38432/38772/38672. Failed run evidence retained; its containers stopped, volumes retained.",
+  "unitPassed": 7,
+  "integration": "NOT VERIFIED in this run",
+  "independent": "NOT VERIFIED in this run"
+}

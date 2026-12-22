@@ -1,0 +1,25 @@
+PASS: I01 happy path and persisted result
+PASS: I02 concurrent HTTP idempotency and duplicate delivery
+PASS: I03 transient timeout, successful retry, stale duplicate cannot skip backoff
+PASS: I04 permanent failure, bounded attempts, actual persistent DLQ metadata
+PASS: I05 crash before result commit inspected while worker remains stopped
+PASS: I06 crash after commit before ACK inspected while worker remains stopped
+PASS: I07 result insert blocked: broker retains unACKed delivery until commit
+PASS: I08 external SIGKILL at blocked result insert: no loss or duplicate effect
+PASS: I09 retry transaction blocked: failed delivery stays unACKed until durable retry intent
+PASS: I10 NACK lock contention requeues without duplicate work, resumes on lock release
+PASS: I11 three confirmed jobs survive broker restart and container replacement
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+Verification client reconnected after database interruption: terminating connection due to administrator command
+PASS: I12 broker offline, unpublished outbox survives database and service restarts
+PASS: I13 malformed envelope reaches DLQ and does not loop in work queue
+PASS: I14 database and queue consistency after all probes
+{"pass":14,"fail":0}

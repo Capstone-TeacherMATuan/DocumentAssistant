@@ -1,0 +1,15 @@
+
+> c01-backend-reliability-poc@0.1.0 test
+> vitest run tests/unit.test.ts --reporter=default --reporter=json --outputFile=experiments/C01/evidence/target-20261222-consolidation-02/unit.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/unit.test.ts (7 tests) 68ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  14:30:02
+   Duration  784ms (transform 58ms, setup 0ms, import 470ms, tests 68ms, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/evidence/target-20261222-consolidation-02/unit.json

@@ -1,0 +1,32 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+import {root,project,assertWorkspace} from './config.mjs';
+assertWorkspace();
+const read=async p=>JSON.parse(await readFile(root+'/'+p,'utf8'));
+const baseline=await read('baseline.json'), independent=await read('independent-results.json'), unit=await read('unit.json'), integration=await read('integration.json');
+assert.equal(independent.project,project);
+assert.equal(independent.records.length,14,'Incomplete independent probe run');
+const fileChecks=[];
+for(const [p,before] of Object.entries(baseline.protectedFiles)){const after=createHash('sha256').update(await readFile(p)).digest('hex');fileChecks.push({path:p,before,after,unchanged:before===after});}
+assert.ok(fileChecks.every(r=>r.unchanged),'Application/config/test changed during run');
+const lock=independent.records.find(r=>r.name.startsWith('I10 '));
+const nack={status:'PASS',criterion:'Bounded application contention scheduling and durable recovery',unresolved:false,jobId:lock.data.submission.id,...lock.data.measurements,parkedRetries:lock.data.parked.retries,resultCountWhileLocked:lock.data.whileLocked.resultCount,resultCountAfterUnlock:lock.data.afterUnlock.resultCount};
+const docker=args=>execFileSync('docker',args,{encoding:'utf8',maxBuffer:16*1024*1024});
+const preserved=[];
+for(const before of baseline.containers){try{const raw=JSON.parse(docker(['inspect',before.id]))[0];preserved.push({id:before.id,name:before.name,composeProject:before.composeProject,stillExists:true,sameStartedAt:before.startedAt===raw.State.StartedAt,sameRestartCount:before.restartCount===raw.RestartCount,sameRunningState:before.running===raw.State.Running});}catch{preserved.push({id:before.id,name:before.name,stillExists:false});}}
+const protectedProjects=['c01','c01-test','documentassistant-c01','documentassistant-c01-test'];
+assert.ok(preserved.filter(c=>protectedProjects.includes(c.composeProject)).every(c=>c.stillExists&&c.sameStartedAt&&c.sameRestartCount&&c.sameRunningState),'Pre-existing C01 projects changed');
+const volumes=docker(['volume','ls','--format','{{.Name}}']).trim().split(/\r?\n/).filter(Boolean);
+assert.ok(baseline.volumes.every(v=>volumes.includes(v)),'A baseline volume is missing');
+const safety={recordedAt:new Date().toISOString(),protectedFiles:fileChecks,preExistingContainers:preserved,baselineVolumesRetained:true,verificationVolumes:volumes.filter(v=>v.startsWith(project+'_')),noVolumeDeletion:true};
+await writeFile(root+'/safety.json',JSON.stringify(safety,null,2));
+await writeFile(root+'/known-nack-issue.json',JSON.stringify(nack,null,2));
+const logs=await readFile(root+'/independent-recovery.log','utf8');
+const traces=independent.records.flatMap(r=>r.data.submissions??(r.data.submission?[r.data.submission]:[])).map(r=>r.trace);
+await writeFile(root+'/correlated-log-excerpts.txt',logs.split('\n').filter(l=>traces.some(t=>l.includes(t))).join('\n')+'\n');
+const summary={recordedAt:new Date().toISOString(),origin:'target re-verification',project,automated:{unitPassed:unit.numPassedTests,unitFailed:unit.numFailedTests,integrationPassed:integration.numPassedTests,integrationFailed:integration.numFailedTests},independent:independent.records.map(r=>({scenario:r.name,status:r.status})),boundedRequeue:nack,assessment:'Executed contention and crash/recovery scenarios PASS within the documented session-lock/outbox model. Production and all-fault universal guarantees remain unverified.'};
+await writeFile(root+'/summary.json',JSON.stringify(summary,null,2));
+assert.equal(unit.numFailedTests,0);assert.equal(integration.numFailedTests,0);assert.ok(independent.records.every(r=>r.status==='PASS'));
+console.log(JSON.stringify(summary));

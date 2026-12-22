@@ -1,0 +1,175 @@
+ Image documentassistant-c01-test-document Building 
+ Image documentassistant-c01-test-worker Building 
+ Image documentassistant-c01-test-gateway Building 
+ Image documentassistant-c01-test-migrate Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.14kB done
+#1 DONE 0.0s
+
+#2 [gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 566B done
+#2 DONE 0.0s
+
+#3 [gateway internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 0.9s
+
+#4 [gateway internal] load .dockerignore
+#4 transferring context: 115B done
+#4 DONE 0.0s
+
+#5 [gateway internal] load build context
+#5 transferring context: 599B done
+#5 DONE 0.0s
+
+#6 [gateway build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#6 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#6 DONE 0.0s
+
+#7 [migrate build 2/8] WORKDIR /app
+#7 CACHED
+
+#8 [migrate stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#8 CACHED
+
+#9 [migrate build 4/8] RUN npm ci
+#9 CACHED
+
+#10 [migrate stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#10 CACHED
+
+#11 [migrate build 7/8] COPY migrations ./migrations
+#11 CACHED
+
+#12 [migrate build 6/8] COPY src ./src
+#12 CACHED
+
+#13 [migrate stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#13 CACHED
+
+#14 [migrate build 3/8] COPY package*.json ./
+#14 CACHED
+
+#15 [migrate build 5/8] COPY tsconfig.json ./
+#15 CACHED
+
+#16 [migrate build 8/8] RUN npm run build && npm prune --omit=dev
+#16 CACHED
+
+#17 [gateway stage-1 6/6] COPY --chown=node:node package.json ./
+#17 CACHED
+
+#18 [migrate] exporting to image
+#18 exporting layers done
+#18 exporting manifest sha256:516977dde6cf802188a929c06617389f1a91c4588942940d1ca69aef25545a3a 0.0s done
+#18 exporting config sha256:3a639f2ab205bf63edd5e8df7fc8f11d6a0b8a98b61e43363cccf98d3ed40a42
+#18 exporting config sha256:3a639f2ab205bf63edd5e8df7fc8f11d6a0b8a98b61e43363cccf98d3ed40a42 0.1s done
+#18 exporting attestation manifest sha256:e8178224cf1fd858bb2513fdb3df8dfcba72908d61e2995b104b6009893970a3
+#18 exporting attestation manifest sha256:e8178224cf1fd858bb2513fdb3df8dfcba72908d61e2995b104b6009893970a3 0.1s done
+#18 exporting manifest list sha256:1c8f03655e173795188ada87fd4b168ab43c98f4056cb1412c4b1082cbb5ffa9
+#18 ...
+
+#19 [worker] exporting to image
+#19 exporting layers done
+#19 exporting manifest sha256:cc0f10cf5bbbead5bc037d2c794fa3f40ac97199040808583a7ccac9c44a249d 0.0s done
+#19 exporting config sha256:ac6e6f8076a47b46fbe2066e3bb34912cf1ad65519cc6368579e8d2e5aa707e6 0.1s done
+#19 exporting attestation manifest sha256:32536bd144cb7249eb7918c9a360fbd510c5de16006b75e58ee85f720b4accba 0.1s done
+#19 exporting manifest list sha256:251778b7d8484759dc2dd711ffc69bf4c5724f02e2bfae5ba85f4be33bf2f35d 0.1s done
+#19 naming to docker.io/library/documentassistant-c01-test-worker:latest done
+#19 unpacking to docker.io/library/documentassistant-c01-test-worker:latest 0.0s done
+#19 DONE 0.4s
+
+#18 [migrate] exporting to image
+#18 exporting manifest list sha256:1c8f03655e173795188ada87fd4b168ab43c98f4056cb1412c4b1082cbb5ffa9 0.1s done
+#18 naming to docker.io/library/documentassistant-c01-test-migrate:latest 0.0s done
+#18 unpacking to docker.io/library/documentassistant-c01-test-migrate:latest 0.0s done
+#18 DONE 0.4s
+
+#20 [gateway] exporting to image
+#20 exporting layers done
+#20 exporting manifest sha256:fb8c3d3b14f5269e77531d7a67485437fe434cdc87340fec0f7dbfc13612e025 0.0s done
+#20 exporting config sha256:24b00d69dd62f0572eb7e9f813bb3338c85f46eab6ba4d1a59e7293cecfe0eea 0.1s done
+#20 exporting attestation manifest sha256:d56666ba0105cf8f68be5af1cc08ad3f289f5c51358c44de9fca1afe30e59f9b 0.1s done
+#20 exporting manifest list sha256:0261aa7cf90c0992fbb9f54d31c25e1525c2a905ec05c9be23071899cd961229 0.1s done
+#20 naming to docker.io/library/documentassistant-c01-test-gateway:latest 0.0s done
+#20 unpacking to docker.io/library/documentassistant-c01-test-gateway:latest 0.0s done
+#20 DONE 0.4s
+
+#21 [document] exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:9886f6311c776e8762f546458bff44fa23054fd80c2ebb354db5dd1e87806fc2 0.0s done
+#21 exporting config sha256:d0d0b0f1afa1235e8c80901ca705505cc5fe57591f3a2cef0d3360694e3385e1 0.1s done
+#21 exporting attestation manifest sha256:2e387c460bc112a7a68cd8a428d05005cb55489532b2fd61427f0e5a61e6367f 0.1s done
+#21 exporting manifest list sha256:a36b13f06f7fa0601a9e0db579447dd9eb1cc0e5eefa1133daefd61ba858e8ac 0.1s done
+#21 naming to docker.io/library/documentassistant-c01-test-document:latest done
+#21 unpacking to docker.io/library/documentassistant-c01-test-document:latest 0.0s done
+#21 DONE 0.4s
+
+#22 [worker] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [gateway] resolving provenance for metadata file
+#23 DONE 0.1s
+
+#24 [document] resolving provenance for metadata file
+#24 DONE 0.1s
+
+#25 [migrate] resolving provenance for metadata file
+#25 DONE 0.0s
+ Image documentassistant-c01-test-gateway Built 
+ Image documentassistant-c01-test-worker Built 
+ Image documentassistant-c01-test-migrate Built 
+ Image documentassistant-c01-test-document Built 
+ Network documentassistant-c01-test_default Creating 
+ Network documentassistant-c01-test_default Created 
+ Volume documentassistant-c01-test_rabbit-data Creating 
+ Volume documentassistant-c01-test_rabbit-data Created 
+ Volume documentassistant-c01-test_postgres-data Creating 
+ Volume documentassistant-c01-test_postgres-data Created 
+ Container documentassistant-c01-test-rabbitmq-1 Creating 
+ Container documentassistant-c01-test-postgres-1 Creating 
+ Container documentassistant-c01-test-postgres-1 Created 
+ Container documentassistant-c01-test-migrate-1 Creating 
+ Container documentassistant-c01-test-rabbitmq-1 Created 
+ Container documentassistant-c01-test-migrate-1 Created 
+ Container documentassistant-c01-test-worker-1 Creating 
+ Container documentassistant-c01-test-document-1 Creating 
+ Container documentassistant-c01-test-document-1 Created 
+ Container documentassistant-c01-test-gateway-1 Creating 
+ Container documentassistant-c01-test-worker-1 Created 
+ Container documentassistant-c01-test-gateway-1 Created 
+ Container documentassistant-c01-test-rabbitmq-1 Starting 
+ Container documentassistant-c01-test-postgres-1 Starting 
+ Container documentassistant-c01-test-rabbitmq-1 Started 
+ Container documentassistant-c01-test-postgres-1 Started 
+ Container documentassistant-c01-test-postgres-1 Waiting 
+ Container documentassistant-c01-test-postgres-1 Healthy 
+ Container documentassistant-c01-test-migrate-1 Starting 
+ Container documentassistant-c01-test-migrate-1 Started 
+ Container documentassistant-c01-test-migrate-1 Waiting 
+ Container documentassistant-c01-test-rabbitmq-1 Waiting 
+ Container documentassistant-c01-test-migrate-1 Waiting 
+ Container documentassistant-c01-test-rabbitmq-1 Waiting 
+ Container documentassistant-c01-test-migrate-1 Exited 
+ Container documentassistant-c01-test-migrate-1 Exited 
+ Container documentassistant-c01-test-rabbitmq-1 Healthy 
+ Container documentassistant-c01-test-worker-1 Starting 
+ Container documentassistant-c01-test-rabbitmq-1 Healthy 
+ Container documentassistant-c01-test-document-1 Starting 
+ Container documentassistant-c01-test-worker-1 Started 
+ Container documentassistant-c01-test-document-1 Started 
+ Container documentassistant-c01-test-document-1 Waiting 
+ Container documentassistant-c01-test-document-1 Healthy 
+ Container documentassistant-c01-test-gateway-1 Starting 
+ Container documentassistant-c01-test-gateway-1 Started 
+ Container documentassistant-c01-test-postgres-1 Waiting 
+ Container documentassistant-c01-test-rabbitmq-1 Waiting 
+ Container documentassistant-c01-test-migrate-1 Waiting 
+ Container documentassistant-c01-test-document-1 Waiting 
+ Container documentassistant-c01-test-worker-1 Waiting 
+ Container documentassistant-c01-test-gateway-1 Waiting 
+ Container documentassistant-c01-test-document-1 Healthy 
+ Container documentassistant-c01-test-migrate-1 Exited 
+ Container documentassistant-c01-test-postgres-1 Healthy 
+ Container documentassistant-c01-test-rabbitmq-1 Healthy 
+ Container documentassistant-c01-test-worker-1 Healthy 
+ Container documentassistant-c01-test-gateway-1 Healthy 

@@ -1,0 +1,33 @@
+
+> c01-backend-reliability-poc@0.1.0 test:integration
+> vitest run tests/integration.test.ts tests/contention.integration.test.ts --reporter=verbose --reporter=json --outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run3/integration.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC01/TC08 normal processing, gateway routing and end-to-end trace 303ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 concurrent idempotency and conflicting reuse 266ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 duplicate broker delivery suppresses business side effects 454ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02 crash before result commit redelivers and recovers 1443ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC03 crash after commit before ACK suppresses redelivery 1246ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC04 timeout cancels processing and retries only to the limit 7311ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC05/TC06 repeated failures stop at limit and reach actual DLQ 2515ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC07 external SIGKILL during processing recovers after worker restart 5079ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 durable queued job survives RabbitMQ and Document Service restart 15865ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 PostgreSQL restart retains pending job and outbox 9547ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > validates API errors and serves OpenAPI 14ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R01 verifies real containers and durable database/broker state 11749ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R02 verifies real containers and durable database/broker state 15302ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R03 verifies real containers and durable database/broker state 15930ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R04 verifies real containers and durable database/broker state 18341ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R05 verifies real containers and durable database/broker state 17729ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R06 verifies real containers and durable database/broker state 14163ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R07 verifies real containers and durable database/broker state 6508ms
+ ✓ tests/contention.integration.test.ts > independent Docker contention regression > R08 verifies real containers and durable database/broker state 14902ms
+
+ Test Files  2 passed (2)
+      Tests  19 passed (19)
+   Start at  15:05:34
+   Duration  160.88s (transform 38ms, setup 0ms, import 120ms, tests 160.37s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/evidence/target-20261222-nack-fix-075017-run3/integration.json

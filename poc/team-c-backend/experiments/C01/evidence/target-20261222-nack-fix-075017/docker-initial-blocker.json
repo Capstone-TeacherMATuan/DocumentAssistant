@@ -1,0 +1,5 @@
+{
+  "recordedAt": "2026-12-22T07:54:22.387Z",
+  "status": "BLOCKED",
+  "reason": "Docker Desktop Linux engine named pipe not present at first setup attempt; no project was created. Starting installed Docker Desktop before retry."
+}

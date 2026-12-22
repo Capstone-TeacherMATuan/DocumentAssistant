@@ -1,0 +1,4 @@
+
+> c01-backend-reliability-poc@0.1.0 build
+> tsc -p tsconfig.json
+

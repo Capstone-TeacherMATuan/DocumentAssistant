@@ -1,0 +1,15 @@
+
+> c01-backend-reliability-poc@0.1.0 test
+> vitest run tests/unit.test.ts --reporter=default --reporter=json --outputFile=experiments/C01/evidence/integrated/unit.json
+
+
+ RUN  v4.1.12 <TARGET_ROOT>
+
+ ✓ tests/unit.test.ts (7 tests) 74ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  14:15:38
+   Duration  2.97s (transform 79ms, setup 0ms, import 2.33s, tests 74ms, environment 0ms)
+
+JSON report written to <TARGET_ROOT>/experiments/C01/evidence/integrated/unit.json

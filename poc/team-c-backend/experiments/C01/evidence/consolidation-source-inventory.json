@@ -1,0 +1,591 @@
+{
+  "capturedAt": "2026-12-22T07:30:19.283Z",
+  "sourceBranch": "poc/c01-backend-reliability",
+  "sourceCommit": null,
+  "files": [
+    {
+      "file": ".dockerignore",
+      "bytes": 37,
+      "sha256": "2a2fa57f567bffb2f97543157a009111dc241c05fcb4f3a42aa5113f4146d29d",
+      "target": ".dockerignore",
+      "targetSha256": "046d0098bfe89d5070deaf5f7a55b39aed385b71feac3770cc55a5bf049ad2bd",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": ".env.example",
+      "bytes": 307,
+      "sha256": "39be3321924fc0217b2db8fdc82623b54243d00bd46e548e9faf91360cd41598",
+      "target": ".env.example",
+      "targetSha256": "41e31fdd93985c218f7500176f806c9193ff78a8dc149772ab751a0c591a857b",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 81,
+      "sha256": "ba8005b0cb63a3c3ab5fbcc667ec8101a84be87eb435598ce0a83f103d4d406f",
+      "target": ".gitignore",
+      "targetSha256": "6165d395222ccaacec791fefd774fea94342fbd9e9f4e1868e1ecc9077512214",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "compose.test.yaml",
+      "bytes": 261,
+      "sha256": "b2bc4e23031e545aa44fad504392966c27a7836ffb54f87263c08cceee7bb889",
+      "target": "compose.test.yaml",
+      "targetSha256": "20c8fcaeda5d36ed6776525b6e936574621241584f1bf17faf90c54cb51845d8",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "compose.yaml",
+      "bytes": 2248,
+      "sha256": "eedb93ba64e5bcddf394f12e42c6fed84b1837f81927b9ade89dff017f6289d1",
+      "target": "compose.yaml",
+      "targetSha256": "45e83ca0f1e0a75ca92fb1c4ece958562208da574b20e136ca54820536984c98",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "Dockerfile",
+      "bytes": 527,
+      "sha256": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+      "target": "Dockerfile",
+      "targetSha256": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "package-lock.json",
+      "bytes": 107971,
+      "sha256": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+      "target": "package-lock.json",
+      "targetSha256": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "package.json",
+      "bytes": 956,
+      "sha256": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+      "target": "package.json",
+      "targetSha256": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7659,
+      "sha256": "670483964c35e668bca57f1c56175d271b1013804e79cab706bab9686dde90cc",
+      "target": "experiments/C01/evidence/source-final-20261222/README.md",
+      "targetSha256": "670483964c35e668bca57f1c56175d271b1013804e79cab706bab9686dde90cc",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "tsconfig.json",
+      "bytes": 294,
+      "sha256": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+      "target": "tsconfig.json",
+      "targetSha256": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "vitest.config.ts",
+      "bytes": 155,
+      "sha256": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1",
+      "target": "vitest.config.ts",
+      "targetSha256": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "tests/integration.test.ts",
+      "bytes": 11475,
+      "sha256": "86c68946029e15d8938f9e72e908b5573892cae04f88ddb38d3873bb271e7dff",
+      "target": "tests/integration.test.ts",
+      "targetSha256": "15ebd80114a4afadcfa0176271af4e73233e6ceb911bf7c472bc2a9ce7288e9c",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "tests/unit.test.ts",
+      "bytes": 1809,
+      "sha256": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+      "target": "tests/unit.test.ts",
+      "targetSha256": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/broker.ts",
+      "bytes": 2128,
+      "sha256": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+      "target": "src/broker.ts",
+      "targetSha256": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/config.ts",
+      "bytes": 713,
+      "sha256": "9137a7e9b811c42ecd68a8c915a03a195f16ed4bca8ea7bbdfaf1ef3f1b67825",
+      "target": "src/config.ts",
+      "targetSha256": "a8d769e8df3bbb8b7afe9c6d12a31adcc38b851bdb35661a556176f30a74a18d",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/db.ts",
+      "bytes": 619,
+      "sha256": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+      "target": "src/db.ts",
+      "targetSha256": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/document.ts",
+      "bytes": 3222,
+      "sha256": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+      "target": "src/document.ts",
+      "targetSha256": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/gateway.ts",
+      "bytes": 1813,
+      "sha256": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+      "target": "src/gateway.ts",
+      "targetSha256": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/http.ts",
+      "bytes": 1920,
+      "sha256": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+      "target": "src/http.ts",
+      "targetSha256": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/migrate.ts",
+      "bytes": 863,
+      "sha256": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+      "target": "src/migrate.ts",
+      "targetSha256": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/openapi.ts",
+      "bytes": 3881,
+      "sha256": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+      "target": "src/openapi.ts",
+      "targetSha256": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/outbox.ts",
+      "bytes": 1528,
+      "sha256": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+      "target": "src/outbox.ts",
+      "targetSha256": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/processing.ts",
+      "bytes": 1534,
+      "sha256": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+      "target": "src/processing.ts",
+      "targetSha256": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "src/worker.ts",
+      "bytes": 7138,
+      "sha256": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+      "target": "src/worker.ts",
+      "targetSha256": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "scripts/smoke.mjs",
+      "bytes": 1788,
+      "sha256": "3dd9c2e371863ec65e6e4c36f9f99c36cae65c47ab209ccf66126ffe0fa42998",
+      "target": "scripts/smoke.mjs",
+      "targetSha256": "3f37c268e2608760d9743733996a2697fb2084b5873acb35e87808e995c33bca",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "migrations/001_initial.sql",
+      "bytes": 1558,
+      "sha256": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+      "target": "migrations/001_initial.sql",
+      "targetSha256": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+      "transfer": "existing integrated implementation with documented path/configuration adaptations"
+    },
+    {
+      "file": "evidence/build-console.txt",
+      "bytes": 71,
+      "sha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/build-console.txt",
+      "targetSha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/default-containers.json",
+      "bytes": 6383,
+      "sha256": "82ccdea0da7acc99c3405ef081cf808827cd2c49ef3c8aa6f7b2d834d391fc28",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/default-containers.json",
+      "targetSha256": "82ccdea0da7acc99c3405ef081cf808827cd2c49ef3c8aa6f7b2d834d391fc28",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/default-smoke.json",
+      "bytes": 1062,
+      "sha256": "237d268d0c8a6403db5526ebc8b42b8e513d7e98ea5bd1275857cd9d9ed3c856",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/default-smoke.json",
+      "targetSha256": "237d268d0c8a6403db5526ebc8b42b8e513d7e98ea5bd1275857cd9d9ed3c856",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/default-startup.txt",
+      "bytes": 6904,
+      "sha256": "c2147805e6bc71d001fb4fd1b716f4cc4c745fade2775395049612b84830b33e",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/default-startup.txt",
+      "targetSha256": "c2147805e6bc71d001fb4fd1b716f4cc4c745fade2775395049612b84830b33e",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/dependency-audit.json",
+      "bytes": 387,
+      "sha256": "c283fc39530443c34f727cc087f00b3a639236e35c1d12a1026f59317c7aef31",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/dependency-audit.json",
+      "targetSha256": "c283fc39530443c34f727cc087f00b3a639236e35c1d12a1026f59317c7aef31",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/integration-console.txt",
+      "bytes": 2258,
+      "sha256": "f0a842c94800e15dd749dab2f491f4224d231d2562ede41df0620127f4cbb7cc",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/integration-console.txt",
+      "targetSha256": "f0a842c94800e15dd749dab2f491f4224d231d2562ede41df0620127f4cbb7cc",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/integration-results.json",
+      "bytes": 45267,
+      "sha256": "3db6c3a2f3224b2b5cd3aed3e12e72b5335c3d9848d93f30f2aa2f4fbd621cb8",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/integration-results.json",
+      "targetSha256": "3db6c3a2f3224b2b5cd3aed3e12e72b5335c3d9848d93f30f2aa2f4fbd621cb8",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/local-build.txt",
+      "bytes": 8424,
+      "sha256": "81f672351f331147ee069c5e036b67226765cf8f4f0c870d61998a057d687837",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/local-build.txt",
+      "targetSha256": "81f672351f331147ee069c5e036b67226765cf8f4f0c870d61998a057d687837",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/local-stop.txt",
+      "bytes": 490,
+      "sha256": "a6da482bf51ce930050cbf0791e953e5b648693502a899494989393ac5bcf6fa",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/local-stop.txt",
+      "targetSha256": "a6da482bf51ce930050cbf0791e953e5b648693502a899494989393ac5bcf6fa",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/recovery.log",
+      "bytes": 141036,
+      "sha256": "62dad3ca3ff1e93f14e302f6a7de4a0e7e2ff3ade09e86647a538242e1fdf8cf",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/recovery.log",
+      "targetSha256": "62dad3ca3ff1e93f14e302f6a7de4a0e7e2ff3ade09e86647a538242e1fdf8cf",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/unit-console.txt",
+      "bytes": 223,
+      "sha256": "7134dd3180ec5e4ee7594953e6ff5c533dff9fbd1749217eb8956f1ca1b010fb",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/unit-console.txt",
+      "targetSha256": "7134dd3180ec5e4ee7594953e6ff5c533dff9fbd1749217eb8956f1ca1b010fb",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/vitest-integration.json",
+      "bytes": 4692,
+      "sha256": "612c605553051775c1c3ab4c4cf233e90de1e7cfefb30f0e830f3ebc1c13944a",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/vitest-integration.json",
+      "targetSha256": "612c605553051775c1c3ab4c4cf233e90de1e7cfefb30f0e830f3ebc1c13944a",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/vitest-unit.json",
+      "bytes": 2637,
+      "sha256": "cc7cee82cd2fe279ce4a383e7654cc803be892db375f2d10f4cfac5ea1e82f4f",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/vitest-unit.json",
+      "targetSha256": "cc7cee82cd2fe279ce4a383e7654cc803be892db375f2d10f4cfac5ea1e82f4f",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/adaptations.json",
+      "bytes": 410,
+      "sha256": "8b114ffd76c697ac20e64d0c5af9e0631ce3ca0601426673cca2f7f5368130d0",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/adaptations.json",
+      "targetSha256": "8b114ffd76c697ac20e64d0c5af9e0631ce3ca0601426673cca2f7f5368130d0",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/baseline.json",
+      "bytes": 19943,
+      "sha256": "928e3044c5a22257161a34e4bfdfcf5a49b3c5230add04ae4603c8c066e0a8e0",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/baseline.json",
+      "targetSha256": "928e3044c5a22257161a34e4bfdfcf5a49b3c5230add04ae4603c8c066e0a8e0",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/build.txt",
+      "bytes": 71,
+      "sha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/build.txt",
+      "targetSha256": "e4345c9ec8a12070612a3b14b47cb71592d22d887c8fea701a539a77c3e0f946",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/compose.override.yaml",
+      "bytes": 208,
+      "sha256": "e9ac2859a212ca77d491ee97d608c721abdd83eb69dd726e10bc48ca5a7c2871",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/compose.override.yaml",
+      "targetSha256": "e9ac2859a212ca77d491ee97d608c721abdd83eb69dd726e10bc48ca5a7c2871",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/correlated-log-excerpts.txt",
+      "bytes": 34581,
+      "sha256": "af327f1768091b977ca348486d1870c7922cb17a6e419b59c659ed6e055a2575",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/correlated-log-excerpts.txt",
+      "targetSha256": "af327f1768091b977ca348486d1870c7922cb17a6e419b59c659ed6e055a2575",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/environment.json",
+      "bytes": 3562,
+      "sha256": "f6b527c2d9b00074aaaf7ed35ca134ccfceba151ddf594ba25d4abbf875e0e66",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/environment.json",
+      "targetSha256": "f6b527c2d9b00074aaaf7ed35ca134ccfceba151ddf594ba25d4abbf875e0e66",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/existing-console.txt",
+      "bytes": 2497,
+      "sha256": "7ff5be39b3224bef941e060f12fea7eee2b5cfc9368cabbd273a557becbd4ccb",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/existing-console.txt",
+      "targetSha256": "7ff5be39b3224bef941e060f12fea7eee2b5cfc9368cabbd273a557becbd4ccb",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/existing-integration-results.json",
+      "bytes": 45183,
+      "sha256": "34ab14c7938bf0a02445de93d3beb299f95d7d73a321b1a6bc5c3f2afc2ea0e7",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/existing-integration-results.json",
+      "targetSha256": "34ab14c7938bf0a02445de93d3beb299f95d7d73a321b1a6bc5c3f2afc2ea0e7",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/existing-recovery.log",
+      "bytes": 134133,
+      "sha256": "34a78366237c48f8e2c8a767a07571b87ad7380e9db1cece1d138f81bf8a81d2",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/existing-recovery.log",
+      "targetSha256": "34a78366237c48f8e2c8a767a07571b87ad7380e9db1cece1d138f81bf8a81d2",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/existing-vitest.json",
+      "bytes": 4716,
+      "sha256": "f4b5ccf7b46e615cde60be95d2585cbd9d236d22781a6da9f76d258d74c00ebe",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/existing-vitest.json",
+      "targetSha256": "f4b5ccf7b46e615cde60be95d2585cbd9d236d22781a6da9f76d258d74c00ebe",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/existing.integration.test.ts",
+      "bytes": 11618,
+      "sha256": "7e5322929bf22a1c9cf2fa566d8c0b6f2dbfa117f731e19d58afb111e72e546b",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/existing.integration.test.ts",
+      "targetSha256": "7e5322929bf22a1c9cf2fa566d8c0b6f2dbfa117f731e19d58afb111e72e546b",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/finalize.mjs",
+      "bytes": 31390,
+      "sha256": "5ea508d749a10447db46dcd658d25ef263fe3b56001f0b7c59d88809b0a74c08",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/finalize.mjs",
+      "targetSha256": "5ea508d749a10447db46dcd658d25ef263fe3b56001f0b7c59d88809b0a74c08",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/first-probe-commands.json",
+      "bytes": 57372,
+      "sha256": "9646db4ffe9cdddc1c9ad6ef886e2c14ee183d6f115f3e6e645e40512671d2a5",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/first-probe-commands.json",
+      "targetSha256": "9646db4ffe9cdddc1c9ad6ef886e2c14ee183d6f115f3e6e645e40512671d2a5",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/first-probe-observations.json",
+      "bytes": 73064,
+      "sha256": "7e367a90d0210e0806dff2b1bc44fc0428ab953ef4e1c9403f8df1966ad63dd4",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/first-probe-observations.json",
+      "targetSha256": "7e367a90d0210e0806dff2b1bc44fc0428ab953ef4e1c9403f8df1966ad63dd4",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/independent-commands.json",
+      "bytes": 674507,
+      "sha256": "9b534943ecc84ba923dc5cebace80cc47e50f8f7a29aae95d764cd6835e27f6e",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/independent-commands.json",
+      "targetSha256": "9b534943ecc84ba923dc5cebace80cc47e50f8f7a29aae95d764cd6835e27f6e",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/independent-console.txt",
+      "bytes": 2231,
+      "sha256": "176c57e51a45c3e28a6ad7ddc0f5f78d9c39c30d14ae43fdbb0c19a0b48f7ccf",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/independent-console.txt",
+      "targetSha256": "176c57e51a45c3e28a6ad7ddc0f5f78d9c39c30d14ae43fdbb0c19a0b48f7ccf",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/independent-probes.mjs",
+      "bytes": 19353,
+      "sha256": "2829372b360414d5d06ca33a0683b16b2215216042085f5b1ba41c13ce482ffb",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/independent-probes.mjs",
+      "targetSha256": "2829372b360414d5d06ca33a0683b16b2215216042085f5b1ba41c13ce482ffb",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/independent-recovery.log",
+      "bytes": 388726,
+      "sha256": "e7990db70f9c6d8b515abeb557dafcdb5e8b86a9855b52bacaefede937698219",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/independent-recovery.log",
+      "targetSha256": "e7990db70f9c6d8b515abeb557dafcdb5e8b86a9855b52bacaefede937698219",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/independent-results.json",
+      "bytes": 188161,
+      "sha256": "e001a616b57df9206f9909738b9c4b5cf3d6b6abd83671d6ba0dd1b48cdcaf67",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/independent-results.json",
+      "targetSha256": "e001a616b57df9206f9909738b9c4b5cf3d6b6abd83671d6ba0dd1b48cdcaf67",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/interrupted-probe-recovered.json",
+      "bytes": 60,
+      "sha256": "555b83d68e9ad9aa70c485fb90daf6312a688f9bdc59584c37c75f60e0f0754f",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/interrupted-probe-recovered.json",
+      "targetSha256": "555b83d68e9ad9aa70c485fb90daf6312a688f9bdc59584c37c75f60e0f0754f",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/probe-lib.mjs",
+      "bytes": 8423,
+      "sha256": "fb6f9cd23539b706048e1f1e10cd9b5b12a92e0fdf23d3ef36b27103ba3fb130",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/probe-lib.mjs",
+      "targetSha256": "fb6f9cd23539b706048e1f1e10cd9b5b12a92e0fdf23d3ef36b27103ba3fb130",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/recover-interrupted-probe.mjs",
+      "bytes": 603,
+      "sha256": "96f278ae60b4d835fe0c7df636ab531e9666e754bb07c288054c35289a447312",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/recover-interrupted-probe.mjs",
+      "targetSha256": "96f278ae60b4d835fe0c7df636ab531e9666e754bb07c288054c35289a447312",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/safety-and-cleanup.json",
+      "bytes": 19382,
+      "sha256": "b77cca60800638e0c10ddbe46d4563da726206193c1c3ec0ee1d242fbbc50b75",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/safety-and-cleanup.json",
+      "targetSha256": "b77cca60800638e0c10ddbe46d4563da726206193c1c3ec0ee1d242fbbc50b75",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/setup.mjs",
+      "bytes": 3401,
+      "sha256": "90a0edf6e9f4c59dbfc0859837d3aac2fce5101c6afffff4369a655bc89dea22",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/setup.mjs",
+      "targetSha256": "90a0edf6e9f4c59dbfc0859837d3aac2fce5101c6afffff4369a655bc89dea22",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/startup.txt",
+      "bytes": 8161,
+      "sha256": "7c6254337480458279bf04cbbd6e8bb69cb2ade4a4297c97479c130eb4fce1c2",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/startup.txt",
+      "targetSha256": "7c6254337480458279bf04cbbd6e8bb69cb2ade4a4297c97479c130eb4fce1c2",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/summary.json",
+      "bytes": 5946,
+      "sha256": "0243933dd3b6be88ef08a56034fea5966c6bb8ca24cae42838ca8cb9116dab41",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/summary.json",
+      "targetSha256": "0243933dd3b6be88ef08a56034fea5966c6bb8ca24cae42838ca8cb9116dab41",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "evidence/reverification-20261222/unit.json",
+      "bytes": 2637,
+      "sha256": "d37a22177f0a6050a3cb3e9f0815e485c87cd5b1ba73360fafde0663c6ac277a",
+      "target": "experiments/C01/evidence/source-final-20261222/evidence/reverification-20261222/unit.json",
+      "targetSha256": "d37a22177f0a6050a3cb3e9f0815e485c87cd5b1ba73360fafde0663c6ac277a",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "docs/ARCHITECTURE.md",
+      "bytes": 2539,
+      "sha256": "cc21a856b671d8c91f4f7ec17b9805446d8ba0498ed30994fe22c38dbfa5aa3b",
+      "target": "experiments/C01/evidence/source-final-20261222/docs/ARCHITECTURE.md",
+      "targetSha256": "cc21a856b671d8c91f4f7ec17b9805446d8ba0498ed30994fe22c38dbfa5aa3b",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "docs/C01-RE-VERIFICATION-REPORT.md",
+      "bytes": 28682,
+      "sha256": "97357973c9164ce6d5b9ed558eac375ccc35492272e3cc6fc8f7ccdd1d42cb51",
+      "target": "experiments/C01/evidence/source-final-20261222/docs/C01-RE-VERIFICATION-REPORT.md",
+      "targetSha256": "97357973c9164ce6d5b9ed558eac375ccc35492272e3cc6fc8f7ccdd1d42cb51",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "docs/C01-REPORT.md",
+      "bytes": 13552,
+      "sha256": "daf97a3dd6cb43f0c70969b7c4ee90169060b45640f2d7f004078450d1f05262",
+      "target": "experiments/C01/evidence/source-final-20261222/docs/C01-REPORT.md",
+      "targetSha256": "daf97a3dd6cb43f0c70969b7c4ee90169060b45640f2d7f004078450d1f05262",
+      "transfer": "byte-identical final source snapshot"
+    },
+    {
+      "file": "docs/IMPLEMENTATION-LOG.md",
+      "bytes": 3647,
+      "sha256": "b202db415089890323596404761abf448d531f90e938303b1aafce7fed4937ec",
+      "target": "experiments/C01/evidence/source-final-20261222/docs/IMPLEMENTATION-LOG.md",
+      "targetSha256": "b202db415089890323596404761abf448d531f90e938303b1aafce7fed4937ec",
+      "transfer": "byte-identical final source snapshot"
+    }
+  ],
+  "excluded": {
+    ".git": "Repository metadata; no commits exist",
+    "node_modules": "Reproducible from package-lock.json",
+    "dist": "Generated compilation output; build verified from target",
+    "generatedPaths": [
+      "src",
+      "tests",
+      "tests\\integration.test.js",
+      "tests\\unit.test.js",
+      "src\\broker.js",
+      "src\\config.js",
+      "src\\db.js",
+      "src\\document.js",
+      "src\\gateway.js",
+      "src\\http.js",
+      "src\\migrate.js",
+      "src\\openapi.js",
+      "src\\outbox.js",
+      "src\\processing.js",
+      "src\\worker.js"
+    ],
+    ".env": "No source .env found; prohibited from copying"
+  },
+  "note": "Every relevant source file has a target equivalent. Snapshot hashes are byte-identical. Historical machine paths remain in raw source outputs as provenance, never as runnable target dependencies."
+}

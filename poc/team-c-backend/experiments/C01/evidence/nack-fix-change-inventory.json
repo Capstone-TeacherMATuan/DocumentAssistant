@@ -1,0 +1,901 @@
+{
+  "recordedAt": "2026-12-22T08:11:55.378Z",
+  "branch": "poc-team-c",
+  "authorization": "Explicit user approval of bounded delayed outbox retries and durable parking.",
+  "finalRun": "target-20261222-nack-fix-075017-run3",
+  "files": [
+    {
+      "path": ".env.example",
+      "beforeSha256": "41e31fdd93985c218f7500176f806c9193ff78a8dc149772ab751a0c591a857b",
+      "afterSha256": "2e31f8a2d5c199769ba05ccccb9547a221e11a78dfcda5f0e6f91eafa2324b15"
+    },
+    {
+      "path": "compose.test.yaml",
+      "beforeSha256": "20c8fcaeda5d36ed6776525b6e936574621241584f1bf17faf90c54cb51845d8",
+      "afterSha256": "ffcae9e2f00b8867ceae1f3dedc9924f7ef5018fdd7bd7df568a151a3f11e58b"
+    },
+    {
+      "path": "compose.yaml",
+      "beforeSha256": "45e83ca0f1e0a75ca92fb1c4ece958562208da574b20e136ca54820536984c98",
+      "afterSha256": "1a4a981668f57096c8cd57d46346d8e8b8b7ed9765a31c8e6fa7364088cf02be"
+    },
+    {
+      "path": "package.json",
+      "beforeSha256": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+      "afterSha256": "399d811087037642fff9a8c629acbc43b788651fe0e1a9ba0c72fdbdbc1a1fe0"
+    },
+    {
+      "path": "README.md",
+      "beforeSha256": "8e5272990989f47c3b370375b0f87e542c9bf58e0802ad73e921ea49bed04605",
+      "afterSha256": "8eb762822af385aa89247bed976cf8baef1892ecce494837a75c524d14b8ef9f"
+    },
+    {
+      "path": "report.md",
+      "beforeSha256": "c033f941383f4a2b4fbef72031e8678a6b10a2bd8dfd5c3f9d50a446e56c3ebf",
+      "afterSha256": "7ecf458957abb2496989c44e1157aab08b80daead645fc0cee3b5e304642236f"
+    },
+    {
+      "path": "tests/unit.test.ts",
+      "beforeSha256": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+      "afterSha256": "d8ee082464f48b37bfe04cf806e7c9270b8f1e797b489e8d2e8b40d810880429"
+    },
+    {
+      "path": "src/broker.ts",
+      "beforeSha256": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+      "afterSha256": "38c489bdaeb30d31c2cdc5a7ac5f014846e7cd5de57fd51c71e40be055456c36"
+    },
+    {
+      "path": "src/config.ts",
+      "beforeSha256": "a8d769e8df3bbb8b7afe9c6d12a31adcc38b851bdb35661a556176f30a74a18d",
+      "afterSha256": "7da34fb9eec7214f07db9f8a334802aee08060e8b381397d80371595ebe349e2"
+    },
+    {
+      "path": "src/migrate.ts",
+      "beforeSha256": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+      "afterSha256": "65fe6ccff89bb01a40685f95e038d17295c254f2553d6e3e8fa18d8523a79381"
+    },
+    {
+      "path": "src/outbox.ts",
+      "beforeSha256": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+      "afterSha256": "78db0cf110929cc16e512d13d40923cb05570364ae3aee98c63a520bda4568ef"
+    },
+    {
+      "path": "src/processing.ts",
+      "beforeSha256": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+      "afterSha256": "c79a47b933a4c5d6927c131bb9a9be9d48ab3e01577596a9efda8a7da4c0641b"
+    },
+    {
+      "path": "src/worker.ts",
+      "beforeSha256": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+      "afterSha256": "abfa5e450847bf3139c7ad2fb7e78b3b639948b785af6353c6c0697f102aae89"
+    },
+    {
+      "path": "experiments/C01/README.md",
+      "beforeSha256": "d8f75f3f8df855ff366e6b7692a279944ff9c2afa072e6361858584315a19d59",
+      "afterSha256": "29e7a37afbafda2335aaf81665e8f137ee76c20dc82c59e13b0a64cefc305dd2"
+    },
+    {
+      "path": "experiments/C01/verification/audit.mjs",
+      "beforeSha256": "86fcb5ce07859790dca8ab714a9665eea950ac13d1f529b857193adde306e3d6",
+      "afterSha256": "22137cce26d78d8ea6d51bcca936dd83e6ee0557b25d1e646505d418701b49bc"
+    },
+    {
+      "path": "experiments/C01/verification/config.mjs",
+      "beforeSha256": "9e682febe985657d1f3100560f722192e48a966b7892331b44b4273f68334db3",
+      "afterSha256": "6912400903b693da46a74c8124d9e83526e253cd1be43a04c51bfc6dc5a0c324"
+    },
+    {
+      "path": "experiments/C01/verification/finalize.mjs",
+      "beforeSha256": "fec120c060fc316d0eaae718af5a6f7c23113cffba3628087c21af6343355724",
+      "afterSha256": "a1117858516b527e3444281685ff68c6fe3cbfb4f004d0d836aa82cbe1fcbe09"
+    },
+    {
+      "path": "experiments/C01/verification/independent-probes.mjs",
+      "beforeSha256": "2829372b360414d5d06ca33a0683b16b2215216042085f5b1ba41c13ce482ffb",
+      "afterSha256": "0a85ae64255cbfb3895cdec0fccdfe9408309e285707a0c2b85a9ba8e63525c2"
+    },
+    {
+      "path": "experiments/C01/verification/probe-lib.mjs",
+      "beforeSha256": "ddb97c4c914327bb8237f6a0c9b78e9f7678130211b76691628d8be07e7ffaf9",
+      "afterSha256": "d5ac3139d7a257688b0445a0dd9f43e0e223fe7438d59e7929b1fa19f0f75a0a"
+    },
+    {
+      "path": "experiments/C01/verification/README.md",
+      "beforeSha256": "50128235a123865d79c42d8f3180fcf7b759a591b3de8647a4baecad8655e56d",
+      "afterSha256": "b860c8524f7ca2ef40752dbce868fb023e1ee4369966b1d584ec01e58541b12f"
+    },
+    {
+      "path": "experiments/C01/verification/run.mjs",
+      "beforeSha256": "b6d501f9b34b90e25aa3ed799b468a6959520b359581e0ee0ab6b0ebb5dc2314",
+      "afterSha256": "c1399a08bcaad48434be66ba779ed3c8dc21f4e56d96b759f19e8eb2fca83f90"
+    },
+    {
+      "path": "docs/C01-CONSOLIDATION.md",
+      "beforeSha256": "9c3a651eb1977651c3b009fc1d595900a39bd1b13b453ef24ae082d41c158f99",
+      "afterSha256": "2eaeb49bdb55f4f379c489d658377774688566b2471b89f10228f06d418a0f7d"
+    },
+    {
+      "path": "docs/C01-CONTENTION-DESIGN.md",
+      "beforeSha256": "1dd720996eefec4b3ade785fa873c9adf6b52af7286eab6bb283c4f63eddbb00",
+      "afterSha256": "083cf5e6b55cced59614bfab85e701cbc82bb69c2140a7001eead8e2319ac87c"
+    },
+    {
+      "path": "docs/C01-INTEGRATION.md",
+      "beforeSha256": "c8d966e4dde8b67ec0c96bd516d337c4ef1b1f2d79f418e0098dd75ec46755c2",
+      "afterSha256": "e458ae6469d2efe70f8a304b9d84ded17a435899022589d8e0a672d6fddc5153"
+    },
+    {
+      "path": "docs/C01-OPERATIONS.md",
+      "beforeSha256": "02ebdb4704dcd5354b277e70b4f3a2f30f980c9e4242f253f971772fbf72d751",
+      "afterSha256": "7759daa2c2a421d4c0327de3ac2a73202de1fbcc965f02b67223941626989bf4"
+    },
+    {
+      "path": "docs/C01-RE-VERIFICATION-REPORT.md",
+      "beforeSha256": "18164529e8219446fefbd0aacdefa5a3c7c162e70ded95dd5049ad3ba9056e6e",
+      "afterSha256": "92f84536c79384fe288ef0e08b48420a8bae7e89ac094548c9ca48877f194d72"
+    },
+    {
+      "path": "docs/C01-REPORT.md",
+      "beforeSha256": "d8a0b75a34bd01e0e57ce1cdef242a08e144d0a8f73d6e9905abd8b1c55987b1",
+      "afterSha256": "fde0ac877235fc9857d017ba317b932d66949700d5f27e08d6e3be4934ce2fc9"
+    },
+    {
+      "path": "tests/contention.integration.test.ts",
+      "beforeSha256": null,
+      "afterSha256": "04377cf719bfaa7ba5c4928ebe1507ba0b561d481a3748b4895bc2c0d94d560c"
+    },
+    {
+      "path": "src/contention.ts",
+      "beforeSha256": null,
+      "afterSha256": "9636821f08c85719efd64e7c285f1bbb2c8ca09165e7daab0ca7129eaa06207d"
+    },
+    {
+      "path": "migrations/002_contention_recovery.sql",
+      "beforeSha256": null,
+      "afterSha256": "d464a1b3ddc63aecd5b30683c2ecd1eedf82a487af3cab3ac3011d650c2828d2"
+    },
+    {
+      "path": "experiments/C01/verification/contention-probes.mjs",
+      "beforeSha256": null,
+      "afterSha256": "ee7e2d0c0dfcc0e1ea84d5e1a2475122c133962e2d6d5fc5a2121a432a90b0cd"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/baseline.json",
+      "beforeSha256": null,
+      "afterSha256": "730fd5bc1067b35b8569e040e444ad70e7866a95e3758d696d0f883f3218dc09"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/cleanup.json",
+      "beforeSha256": null,
+      "afterSha256": "2c1bb6a91efff7b8a68e888c5bdfbba9f239145dabcfb476b6a0fc53679402fe"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/commands.json",
+      "beforeSha256": null,
+      "afterSha256": "6b1adc7a06d620e45aaf937ee8ae756f6798abf37c3410b3f4c39adffe5a622b"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose-base-config.txt",
+      "beforeSha256": null,
+      "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose-test-config.txt",
+      "beforeSha256": null,
+      "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "6cae978da143b55667f689374af5bd2e843bdb2aba174746468b125b87fc73c5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/compose.override.yaml",
+      "beforeSha256": null,
+      "afterSha256": "f09a2c7fc53a391f185e0f1e8f2409c198e611ef5e5b08d33656f249cfa63bcd"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/containers.json",
+      "beforeSha256": null,
+      "afterSha256": "ec19f7b5521687c5546a0e2ebb3951a069cf6c30534a7820a3526f955b512625"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/correlated-log-excerpts.txt",
+      "beforeSha256": null,
+      "afterSha256": "6e59105478f02575875c8283e8c6957189885987890eb6157163ec72de7e3c81"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/docker-build.txt",
+      "beforeSha256": null,
+      "afterSha256": "b8ca825139d7cf54c7bd2a71cf084784da7f9b79cf5136f7a0300f21b3dbb6ef"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/docker-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "98a80c425742f23759ec9eb85319d71e9e4609cd3b7a39500f42f3fcd9d0760d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/environment.json",
+      "beforeSha256": null,
+      "afterSha256": "c5e7c0accd3861bae9699f37f4570080a3865aff3debe1fe6797697b3552018d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/finalize.txt",
+      "beforeSha256": null,
+      "afterSha256": "b044ded92b7dfa9d80a20f01687a1335a44ce86dee7a1d177e9d616b2aeecf5e"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/health.txt",
+      "beforeSha256": null,
+      "afterSha256": "600bfaafd8b8c4bc79d1ca33a7889fa0e8a891c8e9838902e6ea540358aea91b"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/independent-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "06d98f9f874f7f0013ea730a839108f5e224d92e5fec766f2a4a27d1a8db2c3f"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/independent-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "6b0d3623f6a23801563afe5143d9075d141acdd19e36610d65704909d1027cc8"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/independent-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "60f53e0a8f13335ffece18351ed7da999257406c325222ec8005499a9ff9cf64"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/independent-results.json",
+      "beforeSha256": null,
+      "afterSha256": "efae7cf7fc0a44313a32dee2ab61e7129b1edaeefcdb79ab2ac84d4bbe261f09"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/integration-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "0a8c92b4935a543de938440b5836b4c4a869586da8e53a30524751cb4a15c51d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/integration-results.json",
+      "beforeSha256": null,
+      "afterSha256": "dd07548f8b467f331a2fe93f2a03a426646c67cc088b1d5613ab57cd3ee548e7"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/integration.json",
+      "beforeSha256": null,
+      "afterSha256": "1839abf4e3d5fed703ce06c9e8dc84be57cdfa6a8cece8b02b5aa6ba6a0d1965"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/known-nack-issue.json",
+      "beforeSha256": null,
+      "afterSha256": "1629eb5f72ea1e136f281dad62f34ccddaa84c8780a3328fefd2fb3fbaf93715"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/node-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "3d4954efa086ac6a45b73bcc4ed05c015d2098567e2c0b1848c2a82a3fb24282"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/npm-ci.txt",
+      "beforeSha256": null,
+      "afterSha256": "03574ce588dd1f6b1b908c23454e512f109ff1539933a38ae07279390c76ebd6"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "a4b69ef5b43c550f223ebe9e6acbbca9ea1177261a48cf52fb68291acde9b5d9"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R01-13557c7d439f-worker.log",
+      "beforeSha256": null,
+      "afterSha256": "5ad522e9ff5f0bb51a443282200d1b805fdbffa184c04eb85220cc0207207648"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R01-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "3159922106a38b9e8e09c8a878d549f3c7b5e3c59904cc718938fc3502c58c10"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R01-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "9bdd5532ccb7a0bf5247d0e01cec3dfa9d2ea16a473af9c8a46f0c3e38943180"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R01-results.json",
+      "beforeSha256": null,
+      "afterSha256": "6c70b5ac48c91c54567b504f1426bb1c5bc635eec9f2600cc3bbebedc52be7f0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R02-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "480257856432f08ca2dad7e8f5d6e3d67d12c20fdabe6b6f7277ad62efc8c560"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R02-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "65cf14cd018c13cc08a3081ff9126f51a5f5c503ee69157383064110dbad11b0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R02-results.json",
+      "beforeSha256": null,
+      "afterSha256": "92528333538f13d1695b7ecd82ffa40a0bae6226ee207cbf1a370dd996bcfb7a"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R03-25e2f9a19a52-worker.log",
+      "beforeSha256": null,
+      "afterSha256": "0035f882045146aacddf735768b8304d36b34631e404148e5a9811b4b31ee802"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R03-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "4fcf495bbcc7c63508c220aeb6f2ba3ea78b0eb7ae18166c289a8ff2bd0c32a0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R03-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "30bb27f7f6c755b0d0e87dc9646ca9e2a00b8457300cb500ecabf6070aaf85af"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R03-results.json",
+      "beforeSha256": null,
+      "afterSha256": "571bd8ff429865d9d7a2d129738598a5a8314b4fd3cf28c65ae7da0b08277bb7"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R04-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "2afc40965906422fd6a67b2461e1e9a864530f7fef9f8cf4f9734edeeacf05a9"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R04-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "9aecb19a2220968fca611a14bcda9846c8ecabb15b7c444816310b3f2703da76"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R04-results.json",
+      "beforeSha256": null,
+      "afterSha256": "5fc9e4db7f7ce09bb52b6bd72743e9a49428b79c3768369d3067a024e1ee92d1"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R05-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "7c086d9baca5c223151693aa57b8c9e32293ba0209c30c236351b3ad795f1262"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R05-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "d8f7376b7f6164fcb070bf34a727595bbcc123790df4d243b29490b6298441c3"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R05-results.json",
+      "beforeSha256": null,
+      "afterSha256": "d8a850ce94ac54764236acd4100be25c99ee2d6002270425cb79106f3bb0a826"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R06-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "3a3cfd6260d2c345dcfc39bfbf9c9eb78ed0a9d3ced1872f93c1b033c455a979"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R06-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "8b7b0f5fd0eee35992b15eb5eabd9b4de7831f30f6e5318b061af89a037822a0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R06-results.json",
+      "beforeSha256": null,
+      "afterSha256": "5cde612bd802413af0ca7791b1a76ee2ade9b3d29db536f4d8f21a93e0e1be13"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R07-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "b1b2a20da945a454052e8d4d1b8bec7b4b733a737db7020efc4a37d82b71c77b"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R07-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "9d7dde62bd196b6da7587350412259ae175e298c8a90051116f6e5d538acfead"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R07-results.json",
+      "beforeSha256": null,
+      "afterSha256": "2f90d03a45b971e148631bcecde6f9119c99d020ed109eeb24a8ffbd04a8bf9e"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R08-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "bfcc948023faca5b9136403dbd2196d32105be1413de3a1e735ee6181bb7dbb3"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R08-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "5dbe30285692db04ee8a921c176667e4305daa8a97d85262329db2ee219c5b65"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/regression-R08-results.json",
+      "beforeSha256": null,
+      "afterSha256": "e8e0ce9816bbf92d472cbf46f405a48b7f6351cbaa259ef3c34ba4a27f0ec51c"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/safety.json",
+      "beforeSha256": null,
+      "afterSha256": "1fbe49d1b2b043e00197b3b7d344484e7b80636807e008eaeb86646f1dab9b9a"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/startup.txt",
+      "beforeSha256": null,
+      "afterSha256": "38ea12dfb40f70bb0b7c7dc5e303fa94b11cfa5188f46c3bc19dd5d6fb272ab9"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/stop.txt",
+      "beforeSha256": null,
+      "afterSha256": "6228dba0779e72a6d31fe5b304c115b238fff2f84e74b45d1a22af2402f4e16a"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/summary.json",
+      "beforeSha256": null,
+      "afterSha256": "c96ad1e5d8ab865cd4076a1b16c57d4b3c59763dae874536ff41826d1d33551b"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/typecheck-build.txt",
+      "beforeSha256": null,
+      "afterSha256": "45b4a1461d6590d0d04c2fff882cd3a8898edc631fe989973db84a28e4cb4045"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/unit-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "d5111986a81f3ec3b698b9274880a48b65121bd993dd70f2f41a7aeaafb06c8f"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run3/unit.json",
+      "beforeSha256": null,
+      "afterSha256": "207f4bbaed4ced3f7c5507df4816a314cbf2288824e8ba55bd93d588396d8c2d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/baseline.json",
+      "beforeSha256": null,
+      "afterSha256": "a6f0ea27225f79320191349fb57b0231ce04c073ab9166ba3214a36a7b523a95"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/cleanup.json",
+      "beforeSha256": null,
+      "afterSha256": "86f89314ad2b97cb1e848aa9641436e5fa68e98de30f6595300ec33b8f1d8415"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/commands.json",
+      "beforeSha256": null,
+      "afterSha256": "562166856c5ac1896445573560580faa0bb39e02de9e7b84f1a39995f21c6270"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose-base-config.txt",
+      "beforeSha256": null,
+      "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose-test-config.txt",
+      "beforeSha256": null,
+      "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "6cae978da143b55667f689374af5bd2e843bdb2aba174746468b125b87fc73c5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/compose.override.yaml",
+      "beforeSha256": null,
+      "afterSha256": "f09a2c7fc53a391f185e0f1e8f2409c198e611ef5e5b08d33656f249cfa63bcd"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/docker-build.txt",
+      "beforeSha256": null,
+      "afterSha256": "45a02aeef6cbdc4c3921ad4116fcdcccf89c160364f8ee21d0ea444558c59547"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/docker-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "98a80c425742f23759ec9eb85319d71e9e4609cd3b7a39500f42f3fcd9d0760d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/harness-failure-note.json",
+      "beforeSha256": null,
+      "afterSha256": "a112a14a870e50336eba0a4b210796e1320b549b5706c7375ebac1568da81f61"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/integration-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "c52638d5d5e25b854e435181c6669ff44a138ac69d745f78f8cd2627cfe68d08"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/integration-results.json",
+      "beforeSha256": null,
+      "afterSha256": "c27902a70cba36ab5dac21571ade1fdad128a3820e1ad269645523a84dc94ad0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/integration.json",
+      "beforeSha256": null,
+      "afterSha256": "676202f9fd6911bd4b3967f3617a997a4c88e4abc6ec5e77fc8ae49361f3a6b5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/node-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "3d4954efa086ac6a45b73bcc4ed05c015d2098567e2c0b1848c2a82a3fb24282"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/npm-ci.txt",
+      "beforeSha256": null,
+      "afterSha256": "4360a8e9cecdd96a802ca1119e4b9bb2a22691a0c939b49bd13115751a880262"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "a9ce20c567e9cf0dd099e6d14b8195e4d512f10017e966fbfc8fc2e5ef39a8e0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R01-67242336ca29-worker.log",
+      "beforeSha256": null,
+      "afterSha256": "6f2acc671641a6d9bef19d1364bc574280bdb20017ac8cb37f5d1303bba4561b"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R01-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "885eeaf5313b1d715a412bb836a5594fbc4cbc97aebe18402aced179203b2919"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R01-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "06a9cfa083f07db3922726f253aecf2d3b3dd43351ede183ce601f04f03be1ac"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R01-results.json",
+      "beforeSha256": null,
+      "afterSha256": "5010746b7172a74db4d50cfdd86a3c7ef68880241f658f62fd7b15dcac18e30c"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R02-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "ca4a5712f8b4c624e63469e392d0b33d92813238ca0f029982893aa79e49df6f"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R02-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "b8b2007a4e1fcbbc20e79ef971980919369beda621f968674fc78268cd536039"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R02-results.json",
+      "beforeSha256": null,
+      "afterSha256": "947ad8efda6a0295489e1f386f74e2f14ada54bf01c72f666db249a04dade799"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R03-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "3b7ebb2941569a08197908960040051b07790738451e51d0aa9c43d1499d5cbd"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R03-fe0c62a78736-worker.log",
+      "beforeSha256": null,
+      "afterSha256": "26686c92aed7246536b76c36d14878ddd95121c4197026b972e3eb108bf936c8"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R03-results.json",
+      "beforeSha256": null,
+      "afterSha256": "590f4e0645f3cac81170c97ba49971bfb61ee0b847814f85fc71d42103150455"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R04-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "e1ed0698b7e8cc927cc768a55a9a0f22f73e5b904e93407ae7e5d062aa427ce3"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R04-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "fbb520d57426a9e1fa53c6c0b251315e6330c35f923806e9271d413c4b6483c7"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R04-results.json",
+      "beforeSha256": null,
+      "afterSha256": "256a833ac3257d8533e232d146a9dba1c2110fd424729fa5f99b4c55eac49fc0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R05-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "9c3461c15b66c0e2f9187755fb0d6392cb2db94cfbc96a4f6375728a37376cfc"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R05-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "bd34f988baa41d12c190e8f53e549e6f6d80941332ff2ce252f6be02229d96da"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R05-results.json",
+      "beforeSha256": null,
+      "afterSha256": "7f8f9695f7a879e96ccacbd62ef0df01448a3cb902b554e64fc10e13bdbe3ec4"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R06-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "08ea390ed99fbb2a21160d674829675179f600af83efc4aa2905f238221a1b3e"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R06-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "a04dd704017eaf2787efaa21c109166930156d5442e82c3322d5a50fc8e7c534"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R06-results.json",
+      "beforeSha256": null,
+      "afterSha256": "a665660195dd6924fd8badd592f7a35fe857c030b64ea09329f2920336f51861"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R07-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "6e74e348b4de4e261c7056154464135e0e22c93e55c7c193ad10b09f3a85f62d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R07-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "fa353c7a6a35378d7a8641d3697e82011d89093763f62b4c5c0fd0a019699f6a"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R07-results.json",
+      "beforeSha256": null,
+      "afterSha256": "475a671ab4cdc3395bf9b6e5b9c46222835439811cecc2efef674407b4bb5e79"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R08-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "94d66e56b59f9e1e8b9f1c32c7d16fae393ffc8f2e8908081fa5f7aaf2550ef4"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R08-recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "6ae3b760baf6e00ad519771ec4c51adcab58cd1a9f6888ddaa92053ea726a994"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/regression-R08-results.json",
+      "beforeSha256": null,
+      "afterSha256": "2c82a0a9a81f440c09da8571c41acee90c0cf1031aadff6990d0f7202bdf17a3"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/startup.txt",
+      "beforeSha256": null,
+      "afterSha256": "578bbeddbced311ac9a7ce003f2a92fe66be9b95411fa2c439b0424b98ebd3af"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/stop.txt",
+      "beforeSha256": null,
+      "afterSha256": "b40e4b569efdf1f36ce66d82e1f9608885215629bbc24c59715ae58e12d140a0"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/typecheck-build.txt",
+      "beforeSha256": null,
+      "afterSha256": "45b4a1461d6590d0d04c2fff882cd3a8898edc631fe989973db84a28e4cb4045"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/unit-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "2da30843619411fa77feb7b37344eb75b8fcac95a7845feab3071aeb42916394"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run2/unit.json",
+      "beforeSha256": null,
+      "afterSha256": "d8241ca2bb7e7e39d9d0acea53776222007e71cbcf8afde5bab61f844b692af3"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/baseline.json",
+      "beforeSha256": null,
+      "afterSha256": "762db2d0adf156c914563a24c6397a770f3a22e2c1addee9152bf6a9d5eed3b7"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/cleanup.json",
+      "beforeSha256": null,
+      "afterSha256": "a1c7a67635bab655d5cd9bdca7c5e102300722c0486b2765265bf8edc146b0d5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/commands.json",
+      "beforeSha256": null,
+      "afterSha256": "2300dd809394b402d5b18174986e37fb0dea796db903a95462ed55ade2c9ebca"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose-base-config.txt",
+      "beforeSha256": null,
+      "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose-test-config.txt",
+      "beforeSha256": null,
+      "afterSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "6cae978da143b55667f689374af5bd2e843bdb2aba174746468b125b87fc73c5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose.override.yaml",
+      "beforeSha256": null,
+      "afterSha256": "f09a2c7fc53a391f185e0f1e8f2409c198e611ef5e5b08d33656f249cfa63bcd"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/docker-build.txt",
+      "beforeSha256": null,
+      "afterSha256": "04877291d64f0c08abbcd0321c3d83140ee9ae960c6ac8cb66174c4711b81c2b"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/docker-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "98a80c425742f23759ec9eb85319d71e9e4609cd3b7a39500f42f3fcd9d0760d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/harness-failure-note.json",
+      "beforeSha256": null,
+      "afterSha256": "51256b159ca500e4d5396ed72e22d8571307d0be610657c76828199395823954"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/integration-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "8864205d8ecd63f10f80691df8be55f216855e644593c0ccd31f47db865fc638"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/integration-results.json",
+      "beforeSha256": null,
+      "afterSha256": "bd0b61022e02ae9c37e9649f582b19a88fc4a779c5620264c2370d2d77dddcf3"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/integration.json",
+      "beforeSha256": null,
+      "afterSha256": "72aa15874895e39bfd43a0ce9dbd3112157a9a20340b39695d87d849367c45cb"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/node-version.txt",
+      "beforeSha256": null,
+      "afterSha256": "3d4954efa086ac6a45b73bcc4ed05c015d2098567e2c0b1848c2a82a3fb24282"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/npm-ci.txt",
+      "beforeSha256": null,
+      "afterSha256": "289a589e05c0b885ec466aee234e2fcaeae345f2820c9b901ac23a4c25c59c1d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/recovery.log",
+      "beforeSha256": null,
+      "afterSha256": "f27c3d5353779929817ebc0162bb26d9037f71d335f14c42c8a0a0586df9c8be"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R01-5248444377f5-worker.log",
+      "beforeSha256": null,
+      "afterSha256": "1c420d9aabc57e01ee7fdf97a1d7c4705e56c5b3b38929dcf3a3fe76965903d2"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R01-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "5668171afb8ef400b45104d6d6c925e79ca8fdf031e0b1692550cd9d59ec2ee5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R01-results.json",
+      "beforeSha256": null,
+      "afterSha256": "453d9882c265782270529a5a1205c3688bd95c3b02418f5213641ec8bcff157c"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R02-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "f2d37b40878be6e1f7215b7a82516459b8996b81d99fcfa303d54374cc76453d"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R02-results.json",
+      "beforeSha256": null,
+      "afterSha256": "ec2c10bff7567d1a24ef9d195e8bb39b15eb40c4b20a9b8cec3a8151791bdcfb"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R03-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "9db692bd858cac4e1e6520b91da62d8c7d154b6f5e01ce63f235f128093b733f"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R03-d4c0d40c4f24-worker.log",
+      "beforeSha256": null,
+      "afterSha256": "09baceed7b7e5a36bd6099ac47c46a63f947f7996bfa84e730cb50a91ad95718"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R03-results.json",
+      "beforeSha256": null,
+      "afterSha256": "2fc30d3f3ac2a48c06f2fb48caf2d8d662944296fd0f4f9106726b888d0644d2"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R04-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "b65115bfa2507fe90c2401e1b0c43f4409cca0d738a1a7b3e2f4538f8eb3d156"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R04-results.json",
+      "beforeSha256": null,
+      "afterSha256": "b190dbcbc6b369b43fa9cdfeda6e62ec3e3b6ad5b62c067f16b3a5b8c4b6bfff"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R05-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "56ea890eca641a1f819cf1f6c754d39bd6281ee47c68e872de2e2967c7911b9e"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R05-results.json",
+      "beforeSha256": null,
+      "afterSha256": "78bd5ccac225ac62c8637be3993cb592d4663af95438a83d986d3e43173899ab"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R06-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "0df5a69da789caaf3927d299f930b1db09b4fc0d2855d9f80442f9f590da69c7"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R06-results.json",
+      "beforeSha256": null,
+      "afterSha256": "5c4e47a29834e5d9979d13744862b911b21a384f78ec85d711c511c98f55a977"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R07-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "ee0696ad7f51ece591c7f5444d972793c6e4900d817ad49c234dee908c77cf71"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R07-results.json",
+      "beforeSha256": null,
+      "afterSha256": "f4e39b5d77fa94101cb916c86f7c7d118433b534a0e483a5177df3963139c149"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R08-commands.json",
+      "beforeSha256": null,
+      "afterSha256": "744b5a891154896e3cdb75adde3e1c1ae09cfc35cfbc0d69a7b48898b5bb9054"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/regression-R08-results.json",
+      "beforeSha256": null,
+      "afterSha256": "269b06885e314f80c5c5d751fc032f09b45a9190034f2b7012c31eb6a8bde0a5"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/startup.txt",
+      "beforeSha256": null,
+      "afterSha256": "48db0a997fe19ac2a28594f2d5c1ef99c26bb13af5ab3ef6d1da1092345a4bcf"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/stop.txt",
+      "beforeSha256": null,
+      "afterSha256": "57d1a4702fd6b7a8ef20f7eaa0c70fbc3cba1e1d9c21d09cfab160267bfcc545"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/typecheck-build.txt",
+      "beforeSha256": null,
+      "afterSha256": "45b4a1461d6590d0d04c2fff882cd3a8898edc631fe989973db84a28e4cb4045"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/unit-console.txt",
+      "beforeSha256": null,
+      "afterSha256": "e9692b3b589ed305244f14aea8afa117d73a59afb49d74f4bdd87133e15efe9f"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/unit.json",
+      "beforeSha256": null,
+      "afterSha256": "9eb3e479bc03ec2d9aa7015729ad729efd705520026135e1d6400d3b6be633a2"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017/docker-initial-blocker.json",
+      "beforeSha256": null,
+      "afterSha256": "03aee6e4d0ab1cb442b0b8453022bd24046f09b43330b4f426664020b92cc9ff"
+    },
+    {
+      "path": "experiments/C01/evidence/target-20261222-nack-fix-075017/preimplementation-hashes.json",
+      "beforeSha256": null,
+      "afterSha256": "b4299c851bef224f12c026bccaa08404fca776a437291134b36505bbe1636660"
+    },
+    {
+      "path": "docs/C01-NACK-FIX-REPORT.md",
+      "beforeSha256": null,
+      "afterSha256": "cf5b5df01923f7b7f332df459b04def977d37605a7c7d1bead187673ddf9791d"
+    },
+    {
+      "path": ".gitattributes",
+      "beforeSha256": null,
+      "afterSha256": "1d7658cbf5d6dfe99aeb5c1ea36c1285cd6e33b99e29b6eb2d37e42875d89fe6"
+    }
+  ],
+  "historicalEvidenceModified": [],
+  "deletedExistingFiles": [],
+  "note": "Consolidation inventory retains its historical hashes. Declared current runtime hash changes are authorized by this fix. Original six-redelivery evidence is unchanged. The evidence manifest is regenerated separately and omits its own recursive checksum. PR preparation explicitly authorized commit/push. Scoped .gitattributes preserves C01 file bytes through Git line-ending conversion; C02–C07 are excluded from its patterns."
+}

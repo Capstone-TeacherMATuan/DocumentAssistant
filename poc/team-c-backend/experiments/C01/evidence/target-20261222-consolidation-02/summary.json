@@ -1,0 +1,80 @@
+{
+  "recordedAt": "2026-12-22T07:34:23.823Z",
+  "origin": "target re-verification",
+  "project": "documentassistant-c01-verify-20261222-consolidation-02",
+  "automated": {
+    "unitPassed": 7,
+    "unitFailed": 0,
+    "integrationPassed": 11,
+    "integrationFailed": 0
+  },
+  "independent": [
+    {
+      "scenario": "I01 happy path and persisted result",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I02 concurrent HTTP idempotency and duplicate delivery",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I03 transient timeout, successful retry, stale duplicate cannot skip backoff",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I04 permanent failure, bounded attempts, actual persistent DLQ metadata",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I05 crash before result commit inspected while worker remains stopped",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I06 crash after commit before ACK inspected while worker remains stopped",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I07 result insert blocked: broker retains unACKed delivery until commit",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I08 external SIGKILL at blocked result insert: no loss or duplicate effect",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I09 retry transaction blocked: failed delivery stays unACKed until durable retry intent",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I10 NACK lock contention requeues without duplicate work, resumes on lock release",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I11 three confirmed jobs survive broker restart and container replacement",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I12 broker offline, unpublished outbox survives database and service restarts",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I13 malformed envelope reaches DLQ and does not loop in work queue",
+      "status": "PASS"
+    },
+    {
+      "scenario": "I14 database and queue consistency after all probes",
+      "status": "PASS"
+    }
+  ],
+  "boundedRequeue": {
+    "status": "ISSUE FOUND",
+    "criterion": "FAIL: universal bounded requeue",
+    "unresolved": true,
+    "jobId": "58bb208e-301f-4a99-8697-728405a7b172",
+    "attemptsWhileLocked": 0,
+    "deliveryCount": 6,
+    "resultCountWhileLocked": 0,
+    "resultCountAfterUnlock": 1
+  },
+  "assessment": "Executed probes may PASS while the universal bounded-requeue criterion FAILS. No reliability-compliance sign-off."
+}

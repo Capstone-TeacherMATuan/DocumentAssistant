@@ -1,0 +1,68 @@
+[
+  {
+    "at": "2026-12-22T07:57:47.294Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run1",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose.override.yaml",
+      "start",
+      "postgres",
+      "rabbitmq",
+      "document",
+      "worker",
+      "gateway"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": " Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-postgres-1 Waiting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-postgres-1 Healthy \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1 Starting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1 Started \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-rabbitmq-1 Waiting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-rabbitmq-1 Waiting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1 Waiting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1 Waiting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-rabbitmq-1 Healthy \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-rabbitmq-1 Healthy \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1 Exited \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1 Exited \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-document-1 Waiting \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-document-1 Healthy \n"
+  },
+  {
+    "at": "2026-12-22T07:57:49.670Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run1",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose.override.yaml",
+      "stop",
+      "worker"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": " Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-worker-1 Stopping \n Container documentassistant-c01-verify-20261222-nack-fix-075017-run1-worker-1 Stopped \n"
+  },
+  {
+    "at": "2026-12-22T07:57:50.092Z",
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "documentassistant-c01-verify-20261222-nack-fix-075017-run1",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "experiments/C01/evidence/target-20261222-nack-fix-075017-run1/compose.override.yaml",
+      "ps",
+      "-a",
+      "-q",
+      "worker"
+    ],
+    "exitCode": 0,
+    "stdout": "d4c0d40c4f24bae12899d91764eb027a071eddfd1b2563aecf8de169c49bc75b\n5248444377f51834d3c0909f206ecf3315bfa0f430495b5a24293ea9c982a056\n19ed4a7634feecae72749feda844e06a3d206f2a766bbbb01484a1219dc17c5d\n",
+    "stderr": ""
+  }
+]

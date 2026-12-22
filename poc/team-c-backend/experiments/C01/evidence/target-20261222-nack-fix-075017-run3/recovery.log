@@ -1,0 +1,745 @@
+postgres-1  | 2026-12-22T08:05:16.942446739Z The files belonging to this database system will be owned by user "postgres".
+postgres-1  | 2026-12-22T08:05:16.942533974Z This user must also own the server process.
+postgres-1  | 2026-12-22T08:05:16.942537457Z 
+postgres-1  | 2026-12-22T08:05:16.942539627Z The database cluster will be initialized with locale "en_US.utf8".
+postgres-1  | 2026-12-22T08:05:16.942541615Z The default database encoding has accordingly been set to "UTF8".
+postgres-1  | 2026-12-22T08:05:16.942543624Z The default text search configuration will be set to "english".
+postgres-1  | 2026-12-22T08:05:16.942545584Z 
+postgres-1  | 2026-12-22T08:05:16.942547369Z Data page checksums are disabled.
+postgres-1  | 2026-12-22T08:05:16.943506815Z 
+postgres-1  | 2026-12-22T08:05:16.943527092Z fixing permissions on existing directory /var/lib/postgresql/data ... ok
+postgres-1  | 2026-12-22T08:05:16.950797854Z creating subdirectories ... ok
+postgres-1  | 2026-12-22T08:05:16.950823497Z selecting dynamic shared memory implementation ... posix
+postgres-1  | 2026-12-22T08:05:16.980450450Z selecting default "max_connections" ... 100
+postgres-1  | 2026-12-22T08:05:17.009090728Z selecting default "shared_buffers" ... 128MB
+postgres-1  | 2026-12-22T08:05:17.027907590Z selecting default time zone ... Etc/UTC
+postgres-1  | 2026-12-22T08:05:17.029153920Z creating configuration files ... ok
+postgres-1  | 2026-12-22T08:05:17.185119609Z running bootstrap script ... ok
+postgres-1  | 2026-12-22T08:05:17.473072615Z performing post-bootstrap initialization ... ok
+postgres-1  | 2026-12-22T08:05:18.044231018Z syncing data to disk ... ok
+postgres-1  | 2026-12-22T08:05:18.044269422Z 
+postgres-1  | 2026-12-22T08:05:18.044272682Z 
+postgres-1  | 2026-12-22T08:05:18.044273949Z Success. You can now start the database server using:
+postgres-1  | 2026-12-22T08:05:18.044275104Z 
+postgres-1  | 2026-12-22T08:05:18.044276194Z     pg_ctl -D /var/lib/postgresql/data -l logfile start
+postgres-1  | 2026-12-22T08:05:18.044277550Z 
+postgres-1  | 2026-12-22T08:05:18.044230093Z initdb: warning: enabling "trust" authentication for local connections
+postgres-1  | 2026-12-22T08:05:18.044282522Z initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+postgres-1  | 2026-12-22T08:05:18.084507772Z waiting for server to start....2026-12-22 08:05:18.084 UTC [48] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+postgres-1  | 2026-12-22T08:05:18.086689563Z 2026-12-22 08:05:18.086 UTC [48] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-22T08:05:18.094428335Z 2026-12-22 08:05:18.094 UTC [51] LOG:  database system was shut down at 2026-12-22 08:05:17 UTC
+postgres-1  | 2026-12-22T08:05:18.099547519Z 2026-12-22 08:05:18.099 UTC [48] LOG:  database system is ready to accept connections
+postgres-1  | 2026-12-22T08:05:18.166198242Z  done
+postgres-1  | 2026-12-22T08:05:18.166225691Z server started
+postgres-1  | 2026-12-22T08:05:18.265509613Z CREATE DATABASE
+postgres-1  | 2026-12-22T08:05:18.266642073Z 
+postgres-1  | 2026-12-22T08:05:18.266674119Z 
+postgres-1  | 2026-12-22T08:05:18.266684292Z /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+postgres-1  | 2026-12-22T08:05:18.266686230Z 
+postgres-1  | 2026-12-22T08:05:18.268452076Z waiting for server to shut down....2026-12-22 08:05:18.268 UTC [48] LOG:  received fast shutdown request
+postgres-1  | 2026-12-22T08:05:18.274588816Z 2026-12-22 08:05:18.274 UTC [48] LOG:  aborting any active transactions
+postgres-1  | 2026-12-22T08:05:18.276790359Z 2026-12-22 08:05:18.276 UTC [48] LOG:  background worker "logical replication launcher" (PID 54) exited with exit code 1
+postgres-1  | 2026-12-22T08:05:18.277156394Z 2026-12-22 08:05:18.277 UTC [49] LOG:  shutting down
+postgres-1  | 2026-12-22T08:05:18.281969546Z 2026-12-22 08:05:18.281 UTC [49] LOG:  checkpoint starting: shutdown immediate
+postgres-1  | 2026-12-22T08:05:18.608154728Z 2026-12-22 08:05:18.607 UTC [49] LOG:  checkpoint complete: wrote 930 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.034 s, sync=0.276 s, total=0.331 s; sync files=301, longest=0.005 s, average=0.001 s; distance=4311 kB, estimate=4311 kB; lsn=0/192EEE8, redo lsn=0/192EEE8
+postgres-1  | 2026-12-22T08:05:18.613348060Z 2026-12-22 08:05:18.613 UTC [48] LOG:  database system is shut down
+postgres-1  | 2026-12-22T08:05:18.668998299Z  done
+postgres-1  | 2026-12-22T08:05:18.669024373Z server stopped
+postgres-1  | 2026-12-22T08:05:18.670103696Z 
+postgres-1  | 2026-12-22T08:05:18.670115824Z PostgreSQL init process complete; ready for start up.
+postgres-1  | 2026-12-22T08:05:18.670118042Z 
+postgres-1  | 2026-12-22T08:05:18.689985154Z 2026-12-22 08:05:18.689 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+postgres-1  | 2026-12-22T08:05:18.690089764Z 2026-12-22 08:05:18.689 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1  | 2026-12-22T08:05:18.690097884Z 2026-12-22 08:05:18.690 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1  | 2026-12-22T08:05:18.694067536Z 2026-12-22 08:05:18.693 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-22T08:05:18.699535282Z 2026-12-22 08:05:18.699 UTC [64] LOG:  database system was shut down at 2026-12-22 08:05:18 UTC
+postgres-1  | 2026-12-22T08:05:18.705184562Z 2026-12-22 08:05:18.705 UTC [1] LOG:  database system is ready to accept connections
+postgres-1  | 2026-12-22T08:06:11.377951978Z 2026-12-22 08:06:11.377 UTC [1] LOG:  received fast shutdown request
+postgres-1  | 2026-12-22T08:06:11.380760466Z 2026-12-22 08:06:11.380 UTC [1] LOG:  aborting any active transactions
+postgres-1  | 2026-12-22T08:06:11.380954459Z 2026-12-22 08:06:11.380 UTC [232] FATAL:  terminating connection due to administrator command
+postgres-1  | 2026-12-22T08:06:11.380979998Z 2026-12-22 08:06:11.380 UTC [231] FATAL:  terminating connection due to administrator command
+postgres-1  | 2026-12-22T08:06:11.381000601Z 2026-12-22 08:06:11.380 UTC [220] FATAL:  terminating connection due to administrator command
+postgres-1  | 2026-12-22T08:06:11.381010610Z 2026-12-22 08:06:11.380 UTC [234] FATAL:  terminating connection due to administrator command
+postgres-1  | 2026-12-22T08:06:11.381019147Z 2026-12-22 08:06:11.380 UTC [186] FATAL:  terminating connection due to administrator command
+postgres-1  | 2026-12-22T08:06:11.381045447Z 2026-12-22 08:06:11.380 UTC [233] FATAL:  terminating connection due to administrator command
+postgres-1  | 2026-12-22T08:06:11.385288711Z 2026-12-22 08:06:11.385 UTC [1] LOG:  background worker "logical replication launcher" (PID 67) exited with exit code 1
+postgres-1  | 2026-12-22T08:06:11.385411682Z 2026-12-22 08:06:11.385 UTC [62] LOG:  shutting down
+postgres-1  | 2026-12-22T08:06:11.388078607Z 2026-12-22 08:06:11.387 UTC [62] LOG:  checkpoint starting: shutdown immediate
+postgres-1  | 2026-12-22T08:06:11.459962411Z 2026-12-22 08:06:11.459 UTC [62] LOG:  checkpoint complete: wrote 161 buffers (1.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.007 s, sync=0.058 s, total=0.075 s; sync files=93, longest=0.003 s, average=0.001 s; distance=739 kB, estimate=739 kB; lsn=0/19E7BE8, redo lsn=0/19E7BE8
+postgres-1  | 2026-12-22T08:06:11.463951995Z 2026-12-22 08:06:11.463 UTC [1] LOG:  database system is shut down
+postgres-1  | 2026-12-22T08:06:11.890311168Z 
+postgres-1  | 2026-12-22T08:06:11.890351716Z PostgreSQL Database directory appears to contain a database; Skipping initialization
+postgres-1  | 2026-12-22T08:06:11.890354581Z 
+postgres-1  | 2026-12-22T08:06:11.909662083Z 2026-12-22 08:06:11.909 UTC [1] LOG:  starting PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+postgres-1  | 2026-12-22T08:06:11.909748894Z 2026-12-22 08:06:11.909 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1  | 2026-12-22T08:06:11.909754736Z 2026-12-22 08:06:11.909 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1  | 2026-12-22T08:06:11.914069764Z 2026-12-22 08:06:11.913 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-12-22T08:06:11.919738479Z 2026-12-22 08:06:11.919 UTC [29] LOG:  database system was shut down at 2026-12-22 08:06:11 UTC
+postgres-1  | 2026-12-22T08:06:11.925359073Z 2026-12-22 08:06:11.925 UTC [1] LOG:  database system is ready to accept connections
+rabbitmq-1  | 2026-12-22T08:06:04.619057051Z 2026-12-22 08:06:04.612535+00:00 [notice] <0.45.0> Application syslog exited with reason: stopped
+rabbitmq-1  | 2026-12-22T08:06:04.619101881Z 2026-12-22 08:06:04.618837+00:00 [notice] <0.209.0> Logging: switching to configured handler(s); following messages may not be visible in this log output
+rabbitmq-1  | 2026-12-22T08:06:04.619856569Z [38;5;87m2026-12-22 08:06:04.619641+00:00 [notice] <0.209.0> Logging: configured log handlers are now ACTIVE[0m
+rabbitmq-1  | 2026-12-22T08:06:04.628578436Z 2026-12-22 08:06:04.628234+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbitmq-1  | 2026-12-22T08:06:04.628602051Z 2026-12-22 08:06:04.628369+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@rabbitmq/coordination/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:04.636524401Z 2026-12-22 08:06:04.636185+00:00 [info] <0.502.0> ra_coordination_log_ets: in system coordination initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,false}][0m
+rabbitmq-1  | 2026-12-22T08:06:04.680143186Z 2026-12-22 08:06:04.679788+00:00 [info] <0.508.0> ra system 'coordination' running pre init for 1 registered servers[0m
+rabbitmq-1  | 2026-12-22T08:06:04.699491096Z 2026-12-22 08:06:04.699121+00:00 [info] <0.509.0> ra: meta data store initialised for system coordination. 1 record(s) recovered[0m
+rabbitmq-1  | 2026-12-22T08:06:04.712237653Z [38;5;87m2026-12-22 08:06:04.711910+00:00 [notice] <0.514.0> WAL: ra_coordination_log_wal init, mem-tables table name: ra_coordination_log_open_mem_tables[0m
+rabbitmq-1  | 2026-12-22T08:06:04.741847112Z 2026-12-22 08:06:04.741439+00:00 [info] <0.209.0> ra: starting system quorum_queues[0m
+rabbitmq-1  | 2026-12-22T08:06:04.741893442Z 2026-12-22 08:06:04.741584+00:00 [info] <0.209.0> starting Ra system: quorum_queues in directory: /var/lib/rabbitmq/mnesia/rabbit@rabbitmq/quorum/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:04.742126901Z 2026-12-22 08:06:04.741888+00:00 [info] <0.519.0> ra_log_ets: in system quorum_queues initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,true}][0m
+rabbitmq-1  | 2026-12-22T08:06:04.743518524Z 2026-12-22 08:06:04.743134+00:00 [info] <0.523.0> ra system 'quorum_queues' running pre init for 2 registered servers[0m
+rabbitmq-1  | 2026-12-22T08:06:04.745554983Z 2026-12-22 08:06:04.745205+00:00 [info] <0.524.0> ra: meta data store initialised for system quorum_queues. 2 record(s) recovered[0m
+rabbitmq-1  | 2026-12-22T08:06:04.745675516Z [38;5;87m2026-12-22 08:06:04.745486+00:00 [notice] <0.529.0> WAL: ra_log_wal init, mem-tables table name: ra_log_open_mem_tables[0m
+rabbitmq-1  | 2026-12-22T08:06:04.749226020Z 2026-12-22 08:06:04.748830+00:00 [info] <0.533.0> ra_system_recover: ra system 'quorum_queues' server recovery strategy rabbit_quorum_queue:system_recover[0m
+rabbitmq-1  | 2026-12-22T08:06:04.749295222Z 2026-12-22 08:06:04.748960+00:00 [info] <0.533.0> [rabbit_quorum_queue:system_recover/1] rabbit not booted, skipping queue recovery[0m
+rabbitmq-1  | 2026-12-22T08:06:04.749500552Z 2026-12-22 08:06:04.749263+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbitmq-1  | 2026-12-22T08:06:04.749572694Z 2026-12-22 08:06:04.749370+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@rabbitmq/coordination/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:05.475880392Z [38;5;87m2026-12-22 08:06:05.475502+00:00 [notice] <0.535.0> RabbitMQ metadata store: candidate -> leader in term: 3 machine version: 2, last applied 74[0m
+rabbitmq-1  | 2026-12-22T08:06:05.477071534Z 2026-12-22 08:06:05.476803+00:00 [info] <0.209.0> [0m
+rabbitmq-1  | 2026-12-22T08:06:05.477144051Z 2026-12-22 08:06:05.476803+00:00 [info] <0.209.0>  Starting RabbitMQ 4.2.9 on Erlang 27.3.4.20 [jit][0m
+rabbitmq-1  | 2026-12-22T08:06:05.477145657Z 2026-12-22 08:06:05.476803+00:00 [info] <0.209.0>  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries[0m
+rabbitmq-1  | 2026-12-22T08:06:05.477146990Z 2026-12-22 08:06:05.476803+00:00 [info] <0.209.0>  Licensed under the MPL 2.0. Website: https://rabbitmq.com[0m
+rabbitmq-1  | 2026-12-22T08:06:05.478112221Z 
+rabbitmq-1  | 2026-12-22T08:06:05.478129217Z   ##  ##      RabbitMQ 4.2.9
+rabbitmq-1  | 2026-12-22T08:06:05.478131420Z   ##  ##
+rabbitmq-1  | 2026-12-22T08:06:05.478133381Z   ##########  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries
+rabbitmq-1  | 2026-12-22T08:06:05.478135431Z   ######  ##
+migrate-1   | 2026-12-22T08:05:20.983458601Z Migrations 001–002 applied or already current
+rabbitmq-1  | 2026-12-22T08:06:05.478137225Z   ##########  Licensed under the MPL 2.0. Website: https://rabbitmq.com
+rabbitmq-1  | 2026-12-22T08:06:05.478139056Z 
+rabbitmq-1  | 2026-12-22T08:06:05.478140954Z   Erlang:      27.3.4.20 [jit]
+rabbitmq-1  | 2026-12-22T08:06:05.478142902Z   TLS Library: OpenSSL - OpenSSL 3.5.10 1 Dec 2026
+rabbitmq-1  | 2026-12-22T08:06:05.478144822Z   Release series support status: see https://www.rabbitmq.com/release-information
+rabbitmq-1  | 2026-12-22T08:06:05.478146605Z 
+rabbitmq-1  | 2026-12-22T08:06:05.478148211Z   Doc guides:  https://www.rabbitmq.com/docs
+rabbitmq-1  | 2026-12-22T08:06:05.478150013Z   Support:     https://www.rabbitmq.com/docs/contact
+rabbitmq-1  | 2026-12-22T08:06:05.478151929Z   Tutorials:   https://www.rabbitmq.com/tutorials
+rabbitmq-1  | 2026-12-22T08:06:05.478153730Z   Monitoring:  https://www.rabbitmq.com/docs/monitoring
+rabbitmq-1  | 2026-12-22T08:06:05.478155653Z   Upgrading:   https://www.rabbitmq.com/docs/upgrade
+migrate-1   | 2026-12-22T08:05:50.424647391Z Migrations 001–002 applied or already current
+migrate-1   | 2026-12-22T08:06:08.227503890Z Migrations 001–002 applied or already current
+migrate-1   | 2026-12-22T08:06:15.740094368Z Migrations 001–002 applied or already current
+rabbitmq-1  | 2026-12-22T08:06:05.478157519Z 
+rabbitmq-1  | 2026-12-22T08:06:05.478159083Z   Logs: <stdout>
+rabbitmq-1  | 2026-12-22T08:06:05.478161069Z 
+rabbitmq-1  | 2026-12-22T08:06:05.478162781Z   Config file(s): /etc/rabbitmq/conf.d/10-defaults.conf
+rabbitmq-1  | 2026-12-22T08:06:05.478164531Z 
+rabbitmq-1  | 2026-12-22T08:06:05.478544298Z   Starting broker...2026-12-22 08:06:05.478285+00:00 [info] <0.209.0> [0m
+rabbitmq-1  | 2026-12-22T08:06:05.478552260Z 2026-12-22 08:06:05.478285+00:00 [info] <0.209.0>  node           : rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:05.478554099Z 2026-12-22 08:06:05.478285+00:00 [info] <0.209.0>  home dir       : /var/lib/rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:05.478555499Z 2026-12-22 08:06:05.478285+00:00 [info] <0.209.0>  config file(s) : /etc/rabbitmq/conf.d/10-defaults.conf[0m
+rabbitmq-1  | 2026-12-22T08:06:05.478556856Z 2026-12-22 08:06:05.478285+00:00 [info] <0.209.0>  log(s)         : <stdout>[0m
+rabbitmq-1  | 2026-12-22T08:06:05.478565417Z 2026-12-22 08:06:05.478285+00:00 [info] <0.209.0>  data dir       : /var/lib/rabbitmq/mnesia/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:05.608689883Z 2026-12-22 08:06:05.608214+00:00 [info] <0.209.0> Running boot step pre_boot defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.608715988Z 2026-12-22 08:06:05.608322+00:00 [info] <0.209.0> Running boot step rabbit_global_counters defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.609118262Z 2026-12-22 08:06:05.608849+00:00 [info] <0.209.0> Running boot step rabbit_osiris_metrics defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.609133937Z 2026-12-22 08:06:05.608936+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.609873780Z 2026-12-22 08:06:05.609592+00:00 [info] <0.209.0> Running boot step rabbit_alarm defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.619555116Z 2026-12-22 08:06:05.619246+00:00 [info] <0.697.0> Memory high watermark set to 7088 MiB (7433197977 bytes) of 11814 MiB (12388663296 bytes) total[0m
+migrate-1   | 2026-12-22T08:06:20.182870653Z Migrations 001–002 applied or already current
+rabbitmq-1  | 2026-12-22T08:06:05.622446454Z 2026-12-22 08:06:05.622157+00:00 [info] <0.699.0> Enabling free disk space monitoring (disk free space: 994032123904, total memory: 12388663296)[0m
+rabbitmq-1  | 2026-12-22T08:06:05.622460910Z 2026-12-22 08:06:05.622230+00:00 [info] <0.699.0> Disk free limit set to 50MB[0m
+rabbitmq-1  | 2026-12-22T08:06:05.623849299Z 2026-12-22 08:06:05.623562+00:00 [info] <0.209.0> Running boot step code_server_cache defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.623856740Z 2026-12-22 08:06:05.623659+00:00 [info] <0.209.0> Running boot step file_handle_cache defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.630007960Z 2026-12-22 08:06:05.629746+00:00 [info] <0.702.0> Limiting to approx 1048479 file handles (943629 sockets)[0m
+rabbitmq-1  | 2026-12-22T08:06:05.630020906Z 2026-12-22 08:06:05.629867+00:00 [info] <0.703.0> FHC read buffering: OFF[0m
+rabbitmq-1  | 2026-12-22T08:06:05.630144463Z 2026-12-22 08:06:05.629912+00:00 [info] <0.703.0> FHC write buffering: ON[0m
+rabbitmq-1  | 2026-12-22T08:06:05.630513028Z 2026-12-22 08:06:05.630333+00:00 [info] <0.209.0> Running boot step worker_pool defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.630559691Z 2026-12-22 08:06:05.630434+00:00 [info] <0.536.0> Will use 12 processes for default worker pool[0m
+rabbitmq-1  | 2026-12-22T08:06:05.630662910Z 2026-12-22 08:06:05.630482+00:00 [info] <0.536.0> Starting worker pool 'worker_pool' with 12 processes in it[0m
+rabbitmq-1  | 2026-12-22T08:06:05.631215403Z 2026-12-22 08:06:05.631009+00:00 [info] <0.209.0> Running boot step rabbit_registry defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.631221267Z 2026-12-22 08:06:05.631072+00:00 [info] <0.209.0> Running boot step database defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.658354048Z 2026-12-22 08:06:05.658086+00:00 [info] <0.209.0> Peer discovery: configured backend: rabbit_peer_discovery_classic_config[0m
+rabbitmq-1  | 2026-12-22T08:06:05.659050636Z [38;5;87m2026-12-22 08:06:05.658765+00:00 [notice] <0.209.0> Found the following metadata store members: [{rabbitmq_metadata,[0m
+rabbitmq-1  | 2026-12-22T08:06:05.659070105Z [38;5;87m2026-12-22 08:06:05.658765+00:00 [notice] <0.209.0>                                               rabbit@rabbitmq}][0m
+rabbitmq-1  | 2026-12-22T08:06:05.849989634Z 2026-12-22 08:06:05.849615+00:00 [info] <0.209.0> Running boot step tracking_metadata_store defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850056756Z 2026-12-22 08:06:05.849788+00:00 [info] <0.730.0> Setting up a table for connection tracking on this node: tracked_connection[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850268348Z 2026-12-22 08:06:05.849837+00:00 [info] <0.730.0> Setting up a table for per-vhost connection counting on this node: tracked_connection_per_vhost[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850341412Z 2026-12-22 08:06:05.849909+00:00 [info] <0.730.0> Setting up a table for per-user connection counting on this node: tracked_connection_per_user[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850412909Z 2026-12-22 08:06:05.849995+00:00 [info] <0.730.0> Setting up a table for channel tracking on this node: tracked_channel[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850470656Z 2026-12-22 08:06:05.850023+00:00 [info] <0.730.0> Setting up a table for channel tracking on this node: tracked_channel_per_user[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850535163Z 2026-12-22 08:06:05.850102+00:00 [info] <0.209.0> Running boot step networking_metadata_store defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850635852Z 2026-12-22 08:06:05.850166+00:00 [info] <0.209.0> Running boot step feature_flags defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850719495Z 2026-12-22 08:06:05.850316+00:00 [info] <0.209.0> Running boot step auth_backend_plugins_check defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850774155Z 2026-12-22 08:06:05.850384+00:00 [info] <0.209.0> Running boot step codec_correctness_check defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850870671Z 2026-12-22 08:06:05.850428+00:00 [info] <0.209.0> Running boot step external_infrastructure defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.850875835Z 2026-12-22 08:06:05.850464+00:00 [info] <0.209.0> Running boot step rabbit_event defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851007919Z 2026-12-22 08:06:05.850544+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_amqplain defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851051444Z 2026-12-22 08:06:05.850612+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_anonymous defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851149573Z 2026-12-22 08:06:05.850641+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_cr_demo defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851156221Z 2026-12-22 08:06:05.850680+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_plain defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851235990Z 2026-12-22 08:06:05.850702+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_direct defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851280930Z 2026-12-22 08:06:05.850743+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_fanout defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851404975Z 2026-12-22 08:06:05.850770+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_headers defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851433646Z 2026-12-22 08:06:05.850832+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_local_random defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851506551Z 2026-12-22 08:06:05.850891+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_topic defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851533637Z 2026-12-22 08:06:05.850931+00:00 [info] <0.209.0> Running boot step rabbit_priority_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851656254Z 2026-12-22 08:06:05.850961+00:00 [info] <0.209.0> Priority queues enabled, real BQ is rabbit_variable_queue[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851778079Z 2026-12-22 08:06:05.850988+00:00 [info] <0.209.0> Running boot step kernel_ready defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.851796990Z 2026-12-22 08:06:05.851017+00:00 [info] <0.209.0> Running boot step pg_local_amqp_connection defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.857156183Z 2026-12-22 08:06:05.856871+00:00 [info] <0.209.0> Running boot step pg_local_amqp_session defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.857184785Z 2026-12-22 08:06:05.856954+00:00 [info] <0.209.0> Running boot step rabbit_sysmon_minder defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.857253874Z 2026-12-22 08:06:05.857032+00:00 [info] <0.209.0> Running boot step rabbit_epmd_monitor defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.858092127Z 2026-12-22 08:06:05.857854+00:00 [info] <0.739.0> epmd monitor knows us, inter-node communication (distribution) port: 25672[0m
+rabbitmq-1  | 2026-12-22T08:06:05.858119583Z 2026-12-22 08:06:05.857963+00:00 [info] <0.209.0> Running boot step guid_generator defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861002747Z 2026-12-22 08:06:05.860784+00:00 [info] <0.209.0> Running boot step rabbit_node_monitor defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861103325Z 2026-12-22 08:06:05.860912+00:00 [info] <0.743.0> Starting rabbit_node_monitor (partition handling strategy unapplicable with Khepri)[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861161337Z 2026-12-22 08:06:05.861009+00:00 [info] <0.209.0> Running boot step delegate_sup defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861809505Z 2026-12-22 08:06:05.861487+00:00 [info] <0.209.0> Running boot step rabbit_fifo_dlx_sup defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861815524Z 2026-12-22 08:06:05.861582+00:00 [info] <0.209.0> Running boot step core_initialized defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861817475Z 2026-12-22 08:06:05.861605+00:00 [info] <0.209.0> Running boot step rabbit_channel_tracking_handler defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861931283Z 2026-12-22 08:06:05.861705+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue_type defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.861936738Z 2026-12-22 08:06:05.861776+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.862052884Z 2026-12-22 08:06:05.861872+00:00 [info] <0.209.0> Running boot step rabbit_connection_tracking_handler defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.862081214Z 2026-12-22 08:06:05.861924+00:00 [info] <0.209.0> Running boot step rabbit_definitions_hashing defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.862192949Z 2026-12-22 08:06:05.861959+00:00 [info] <0.209.0> Running boot step rabbit_exchange_parameters defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.864786447Z 2026-12-22 08:06:05.864287+00:00 [info] <0.209.0> Running boot step rabbit_policies defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865266411Z 2026-12-22 08:06:05.864883+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_type defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865280508Z 2026-12-22 08:06:05.864994+00:00 [info] <0.209.0> Running boot step rabbit_stream_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865457051Z 2026-12-22 08:06:05.865044+00:00 [info] <0.209.0> Running boot step rabbit_policy defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865525821Z 2026-12-22 08:06:05.865113+00:00 [info] <0.209.0> Running boot step rabbit_quorum_event_subscriber defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865615618Z 2026-12-22 08:06:05.865213+00:00 [info] <0.209.0> Running boot step rabbit_quorum_memory_manager defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865718236Z 2026-12-22 08:06:05.865262+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865729169Z 2026-12-22 08:06:05.865433+00:00 [info] <0.209.0> Running boot step rabbit_stream_coordinator defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.865873627Z 2026-12-22 08:06:05.865622+00:00 [info] <0.209.0> Running boot step rabbit_vhost_limit defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.869586532Z 2026-12-22 08:06:05.865684+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_reset_handler defined by app rabbitmq_management[0m
+rabbitmq-1  | 2026-12-22T08:06:05.869696231Z 2026-12-22 08:06:05.868417+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_db_handler defined by app rabbitmq_management_agent[0m
+rabbitmq-1  | 2026-12-22T08:06:05.869864937Z 2026-12-22 08:06:05.869252+00:00 [info] <0.209.0> Management plugin: using rates mode 'basic'[0m
+rabbitmq-1  | 2026-12-22T08:06:05.870472064Z 2026-12-22 08:06:05.870140+00:00 [info] <0.209.0> Running boot step recovery defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.870854542Z 2026-12-22 08:06:05.870566+00:00 [info] <0.769.0> Making sure data directory '/var/lib/rabbitmq/mnesia/rabbit@rabbitmq/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L' for vhost '/' exists[0m
+rabbitmq-1  | 2026-12-22T08:06:05.884917774Z 2026-12-22 08:06:05.884464+00:00 [info] <0.769.0> Starting message stores for vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:05.888920925Z 2026-12-22 08:06:05.888477+00:00 [info] <0.769.0> Started message store of type transient for vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:05.922589299Z 2026-12-22 08:06:05.922185+00:00 [info] <0.769.0> Started message store of type persistent for vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:05.922607723Z 2026-12-22 08:06:05.922323+00:00 [info] <0.769.0> Recovering 0 queues of type rabbit_classic_queue took 50ms[0m
+rabbitmq-1  | 2026-12-22T08:06:05.928226954Z 2026-12-22 08:06:05.927664+00:00 [info] <0.769.0> Recovering 2 queues of type rabbit_quorum_queue took 5ms[0m
+rabbitmq-1  | 2026-12-22T08:06:05.928246632Z 2026-12-22 08:06:05.927714+00:00 [info] <0.769.0> Recovering 0 queues of type rabbit_stream_queue took 0ms[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937375986Z 2026-12-22 08:06:05.937011+00:00 [info] <0.209.0> Running boot step prevent_startup_if_node_was_reset defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937395981Z 2026-12-22 08:06:05.937080+00:00 [info] <0.209.0> Running boot step empty_db_check defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937485412Z 2026-12-22 08:06:05.937213+00:00 [info] <0.209.0> Will not seed default virtual host and user: have definitions to load...[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937561206Z 2026-12-22 08:06:05.937263+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937622740Z 2026-12-22 08:06:05.937350+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics_gc defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937784890Z 2026-12-22 08:06:05.937510+00:00 [info] <0.209.0> Running boot step background_gc defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937932168Z 2026-12-22 08:06:05.937726+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_classic_queues defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.937995998Z 2026-12-22 08:06:05.937821+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_quorum_queues defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938122172Z 2026-12-22 08:06:05.937901+00:00 [info] <0.209.0> Running boot step routing_ready defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938165438Z 2026-12-22 08:06:05.937953+00:00 [info] <0.209.0> Running boot step pre_flight defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938292076Z 2026-12-22 08:06:05.937983+00:00 [info] <0.209.0> Running boot step notify_cluster defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938298157Z 2026-12-22 08:06:05.938027+00:00 [info] <0.209.0> Running boot step networking defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938475937Z 2026-12-22 08:06:05.938079+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_periodic_membership_reconciliation defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938484604Z 2026-12-22 08:06:05.938228+00:00 [info] <0.209.0> Running boot step definition_import_worker_pool defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938566835Z 2026-12-22 08:06:05.938309+00:00 [info] <0.536.0> Starting worker pool 'definition_import_pool' with 12 processes in it[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938969654Z 2026-12-22 08:06:05.938763+00:00 [info] <0.209.0> Running boot step cluster_name defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.938972911Z 2026-12-22 08:06:05.938822+00:00 [info] <0.209.0> Running boot step virtual_host_reconciliation defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.939096640Z 2026-12-22 08:06:05.938940+00:00 [info] <0.209.0> Running boot step direct_client defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.939164223Z 2026-12-22 08:06:05.939004+00:00 [info] <0.209.0> Running boot step logger_exchange defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.942544540Z 2026-12-22 08:06:05.942267+00:00 [info] <0.209.0> Running boot step cluster_tags defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:05.944512371Z 2026-12-22 08:06:05.944263+00:00 [info] <0.209.0> Running boot step rabbit_management_load_definitions defined by app rabbitmq_management[0m
+rabbitmq-1  | 2026-12-22T08:06:05.944519098Z 2026-12-22 08:06:05.944379+00:00 [info] <0.820.0> Resetting node maintenance status[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955115228Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0> Deprecated features: `management_metrics_collection`: Feature `management_metrics_collection` is deprecated.[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955136022Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0> By default, this feature can still be used for now.[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955137635Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0> Its use will not be permitted by default in a future minor RabbitMQ version and the feature will be removed from a future major RabbitMQ version; actual versions to be determined.[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955139300Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0> To continue using this feature when it is not permitted by default, set the following parameter in your configuration:[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955140720Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0>     "deprecated_features.permit.management_metrics_collection = true"[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955142431Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0> To test RabbitMQ as if the feature was removed, set this in your configuration:[0m
+rabbitmq-1  | 2026-12-22T08:06:05.955143789Z [38;5;214m2026-12-22 08:06:05.954722+00:00 [warning] <0.837.0>     "deprecated_features.permit.management_metrics_collection = false"[0m
+rabbitmq-1  | 2026-12-22T08:06:05.994879103Z 2026-12-22 08:06:05.994523+00:00 [info] <0.873.0> Management plugin: HTTP (non-TLS) listener started on port 15672[0m
+rabbitmq-1  | 2026-12-22T08:06:05.994912829Z 2026-12-22 08:06:05.994732+00:00 [info] <0.901.0> Statistics database started.[0m
+rabbitmq-1  | 2026-12-22T08:06:05.995058885Z 2026-12-22 08:06:05.994816+00:00 [info] <0.900.0> Starting worker pool 'management_worker_pool' with 3 processes in it[0m
+rabbitmq-1  | 2026-12-22T08:06:06.010795501Z 2026-12-22 08:06:06.010419+00:00 [info] <0.912.0> Prometheus metrics: HTTP (non-TLS) listener started on port 15692[0m
+rabbitmq-1  | 2026-12-22T08:06:06.010819124Z 2026-12-22 08:06:06.010550+00:00 [info] <0.820.0> Ready to start client connection listeners[0m
+rabbitmq-1  | 2026-12-22T08:06:06.012219733Z 2026-12-22 08:06:06.011958+00:00 [info] <0.956.0> started TCP listener on [::]:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:06.055630596Z [38;5;87m2026-12-22 08:06:06.055287+00:00 [notice] <0.794.0> queue 'c01.dlq' in vhost '/': candidate -> leader in term: 3 machine version: 7, last applied 11[0m
+rabbitmq-1  | 2026-12-22T08:06:06.092834964Z  completed with 4 plugins.
+rabbitmq-1  | 2026-12-22T08:06:06.092890175Z 2026-12-22 08:06:06.092434+00:00 [info] <0.820.0> Server startup complete; 4 plugins started.[0m
+rabbitmq-1  | 2026-12-22T08:06:06.092893164Z 2026-12-22 08:06:06.092434+00:00 [info] <0.820.0>  * rabbitmq_prometheus[0m
+rabbitmq-1  | 2026-12-22T08:06:06.092895076Z 2026-12-22 08:06:06.092434+00:00 [info] <0.820.0>  * rabbitmq_management[0m
+rabbitmq-1  | 2026-12-22T08:06:06.092896956Z 2026-12-22 08:06:06.092434+00:00 [info] <0.820.0>  * rabbitmq_management_agent[0m
+rabbitmq-1  | 2026-12-22T08:06:06.092898729Z 2026-12-22 08:06:06.092434+00:00 [info] <0.820.0>  * rabbitmq_web_dispatch[0m
+rabbitmq-1  | 2026-12-22T08:06:06.145367830Z 2026-12-22 08:06:06.144830+00:00 [info] <0.10.0> Time to start RabbitMQ: 3514 ms[0m
+rabbitmq-1  | 2026-12-22T08:06:06.184606873Z [38;5;87m2026-12-22 08:06:06.184140+00:00 [notice] <0.792.0> queue 'c01.work' in vhost '/': candidate -> leader in term: 3 machine version: 7, last applied 46[0m
+rabbitmq-1  | 2026-12-22T08:06:06.828905439Z 2026-12-22 08:06:06.828369+00:00 [info] <0.969.0> accepting AMQP connection 192.168.80.4:56348 -> 192.168.80.3:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:06.878552845Z 2026-12-22 08:06:06.878001+00:00 [info] <0.969.0> connection 192.168.80.4:56348 -> 192.168.80.3:5672: user 'c01' authenticated and granted access to vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:09.342832368Z 2026-12-22 08:06:09.342160+00:00 [info] <0.987.0> accepting AMQP connection 192.168.80.5:46858 -> 192.168.80.3:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:09.390462050Z 2026-12-22 08:06:09.389901+00:00 [info] <0.987.0> connection 192.168.80.5:46858 -> 192.168.80.3:5672: user 'c01' authenticated and granted access to vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:09.646446464Z [38;5;214m2026-12-22 08:06:09.645812+00:00 [warning] <0.987.0> closing AMQP connection <0.987.0> (192.168.80.5:46858 -> 192.168.80.3:5672, vhost: '/', user: 'c01', duration: '304ms'):[0m
+rabbitmq-1  | 2026-12-22T08:06:09.646494782Z [38;5;214m2026-12-22 08:06:09.645812+00:00 [warning] <0.987.0> client unexpectedly closed TCP connection[0m
+rabbitmq-1  | 2026-12-22T08:06:09.789722615Z [38;5;87m2026-12-22 08:06:09.789142+00:00 [notice] <0.64.0> SIGTERM received - shutting down[0m
+rabbitmq-1  | 2026-12-22T08:06:09.789748899Z [38;5;87m2026-12-22 08:06:09.789142+00:00 [notice] <0.64.0> [0m
+rabbitmq-1  | 2026-12-22T08:06:09.791775996Z [38;5;214m2026-12-22 08:06:09.791438+00:00 [warning] <0.831.0> HTTP listener registry could not find context rabbitmq_prometheus_tls[0m
+rabbitmq-1  | 2026-12-22T08:06:09.795432756Z [38;5;214m2026-12-22 08:06:09.795041+00:00 [warning] <0.831.0> HTTP listener registry could not find context rabbitmq_management_tls[0m
+rabbitmq-1  | 2026-12-22T08:06:09.801000630Z 2026-12-22 08:06:09.800690+00:00 [info] <0.956.0> stopped TCP listener on [::]:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:09.801784673Z [38;5;160m2026-12-22 08:06:09.801460+00:00 [error] <0.969.0> Error on AMQP connection <0.969.0> (192.168.80.4:56348 -> 192.168.80.3:5672, vhost: '/', user: 'c01', state: running), channel 0:[0m
+rabbitmq-1  | 2026-12-22T08:06:09.801799520Z [38;5;160m2026-12-22 08:06:09.801460+00:00 [error] <0.969.0>  operation none caused a connection exception connection_forced: "broker forced connection closure with reason 'shutdown'"[0m
+rabbitmq-1  | 2026-12-22T08:06:09.802810311Z 2026-12-22 08:06:09.802545+00:00 [info] <0.769.0> Virtual host '/' is stopping[0m
+rabbitmq-1  | 2026-12-22T08:06:09.802817814Z 2026-12-22 08:06:09.802650+00:00 [info] <0.1008.0> Closing all connections in vhost '/' on node 'rabbit@rabbitmq' because the vhost is stopping[0m
+rabbitmq-1  | 2026-12-22T08:06:09.802882072Z 2026-12-22 08:06:09.802697+00:00 [info] <0.781.0> Stopping message store for directory '/var/lib/rabbitmq/mnesia/rabbit@rabbitmq/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L/msg_store_persistent'[0m
+rabbitmq-1  | 2026-12-22T08:06:09.806871179Z 2026-12-22 08:06:09.806612+00:00 [info] <0.781.0> Message store for directory '/var/lib/rabbitmq/mnesia/rabbit@rabbitmq/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L/msg_store_persistent' is stopped[0m
+rabbitmq-1  | 2026-12-22T08:06:09.806881656Z 2026-12-22 08:06:09.806733+00:00 [info] <0.777.0> Stopping message store for directory '/var/lib/rabbitmq/mnesia/rabbit@rabbitmq/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L/msg_store_transient'[0m
+rabbitmq-1  | 2026-12-22T08:06:09.810686286Z 2026-12-22 08:06:09.810421+00:00 [info] <0.777.0> Message store for directory '/var/lib/rabbitmq/mnesia/rabbit@rabbitmq/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L/msg_store_transient' is stopped[0m
+rabbitmq-1  | 2026-12-22T08:06:14.425825282Z 2026-12-22 08:06:14.417219+00:00 [notice] <0.45.0> Application syslog exited with reason: stopped
+rabbitmq-1  | 2026-12-22T08:06:14.425894920Z 2026-12-22 08:06:14.425636+00:00 [notice] <0.209.0> Logging: switching to configured handler(s); following messages may not be visible in this log output
+rabbitmq-1  | 2026-12-22T08:06:14.426565343Z [38;5;87m2026-12-22 08:06:14.426341+00:00 [notice] <0.209.0> Logging: configured log handlers are now ACTIVE[0m
+rabbitmq-1  | 2026-12-22T08:06:14.440274447Z 2026-12-22 08:06:14.439955+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbitmq-1  | 2026-12-22T08:06:14.440331138Z 2026-12-22 08:06:14.440115+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@rabbitmq/coordination/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:14.451000287Z 2026-12-22 08:06:14.450600+00:00 [info] <0.502.0> ra_coordination_log_ets: in system coordination initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,false}][0m
+rabbitmq-1  | 2026-12-22T08:06:14.506926430Z 2026-12-22 08:06:14.506502+00:00 [info] <0.508.0> ra system 'coordination' running pre init for 1 registered servers[0m
+rabbitmq-1  | 2026-12-22T08:06:14.530900378Z 2026-12-22 08:06:14.530587+00:00 [info] <0.509.0> ra: meta data store initialised for system coordination. 1 record(s) recovered[0m
+rabbitmq-1  | 2026-12-22T08:06:14.548291426Z [38;5;87m2026-12-22 08:06:14.547929+00:00 [notice] <0.514.0> WAL: ra_coordination_log_wal init, mem-tables table name: ra_coordination_log_open_mem_tables[0m
+rabbitmq-1  | 2026-12-22T08:06:14.584500998Z 2026-12-22 08:06:14.584130+00:00 [info] <0.209.0> ra: starting system quorum_queues[0m
+rabbitmq-1  | 2026-12-22T08:06:14.584528799Z 2026-12-22 08:06:14.584250+00:00 [info] <0.209.0> starting Ra system: quorum_queues in directory: /var/lib/rabbitmq/mnesia/rabbit@rabbitmq/quorum/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:14.584717150Z 2026-12-22 08:06:14.584482+00:00 [info] <0.519.0> ra_log_ets: in system quorum_queues initialising. Mem table opts: [set,{write_concurrency,auto},public,{compressed,true}][0m
+rabbitmq-1  | 2026-12-22T08:06:14.586038008Z 2026-12-22 08:06:14.585728+00:00 [info] <0.523.0> ra system 'quorum_queues' running pre init for 2 registered servers[0m
+rabbitmq-1  | 2026-12-22T08:06:14.588047844Z 2026-12-22 08:06:14.587792+00:00 [info] <0.524.0> ra: meta data store initialised for system quorum_queues. 2 record(s) recovered[0m
+rabbitmq-1  | 2026-12-22T08:06:14.588292162Z [38;5;87m2026-12-22 08:06:14.588027+00:00 [notice] <0.529.0> WAL: ra_log_wal init, mem-tables table name: ra_log_open_mem_tables[0m
+rabbitmq-1  | 2026-12-22T08:06:14.592118261Z 2026-12-22 08:06:14.591666+00:00 [info] <0.533.0> ra_system_recover: ra system 'quorum_queues' server recovery strategy rabbit_quorum_queue:system_recover[0m
+rabbitmq-1  | 2026-12-22T08:06:14.592231640Z 2026-12-22 08:06:14.591831+00:00 [info] <0.533.0> [rabbit_quorum_queue:system_recover/1] rabbit not booted, skipping queue recovery[0m
+rabbitmq-1  | 2026-12-22T08:06:14.592272891Z 2026-12-22 08:06:14.592046+00:00 [info] <0.209.0> ra: starting system coordination[0m
+rabbitmq-1  | 2026-12-22T08:06:14.592339683Z 2026-12-22 08:06:14.592104+00:00 [info] <0.209.0> starting Ra system: coordination in directory: /var/lib/rabbitmq/mnesia/rabbit@rabbitmq/coordination/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:15.253351489Z [38;5;87m2026-12-22 08:06:15.252500+00:00 [notice] <0.535.0> RabbitMQ metadata store: candidate -> leader in term: 4 machine version: 2, last applied 95[0m
+rabbitmq-1  | 2026-12-22T08:06:15.254613986Z 2026-12-22 08:06:15.253984+00:00 [info] <0.209.0> [0m
+rabbitmq-1  | 2026-12-22T08:06:15.254627189Z 2026-12-22 08:06:15.253984+00:00 [info] <0.209.0>  Starting RabbitMQ 4.2.9 on Erlang 27.3.4.20 [jit][0m
+rabbitmq-1  | 2026-12-22T08:06:15.254628815Z 2026-12-22 08:06:15.253984+00:00 [info] <0.209.0>  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries[0m
+rabbitmq-1  | 2026-12-22T08:06:15.254630116Z 2026-12-22 08:06:15.253984+00:00 [info] <0.209.0>  Licensed under the MPL 2.0. Website: https://rabbitmq.com[0m
+rabbitmq-1  | 2026-12-22T08:06:15.255193270Z 
+rabbitmq-1  | 2026-12-22T08:06:15.255206295Z   ##  ##      RabbitMQ 4.2.9
+rabbitmq-1  | 2026-12-22T08:06:15.255208382Z   ##  ##
+rabbitmq-1  | 2026-12-22T08:06:15.255210256Z   ##########  Copyright (c) 2007-2026 Broadcom Inc and/or its subsidiaries
+rabbitmq-1  | 2026-12-22T08:06:15.255212325Z   ######  ##
+rabbitmq-1  | 2026-12-22T08:06:15.255214059Z   ##########  Licensed under the MPL 2.0. Website: https://rabbitmq.com
+rabbitmq-1  | 2026-12-22T08:06:15.255215911Z 
+rabbitmq-1  | 2026-12-22T08:06:15.255217467Z   Erlang:      27.3.4.20 [jit]
+rabbitmq-1  | 2026-12-22T08:06:15.255219327Z   TLS Library: OpenSSL - OpenSSL 3.5.10 1 Dec 2026
+rabbitmq-1  | 2026-12-22T08:06:15.255221101Z   Release series support status: see https://www.rabbitmq.com/release-information
+rabbitmq-1  | 2026-12-22T08:06:15.255222913Z 
+rabbitmq-1  | 2026-12-22T08:06:15.255224687Z   Doc guides:  https://www.rabbitmq.com/docs
+rabbitmq-1  | 2026-12-22T08:06:15.255226488Z   Support:     https://www.rabbitmq.com/docs/contact
+rabbitmq-1  | 2026-12-22T08:06:15.255240021Z   Tutorials:   https://www.rabbitmq.com/tutorials
+rabbitmq-1  | 2026-12-22T08:06:15.255242093Z   Monitoring:  https://www.rabbitmq.com/docs/monitoring
+rabbitmq-1  | 2026-12-22T08:06:15.255243948Z   Upgrading:   https://www.rabbitmq.com/docs/upgrade
+rabbitmq-1  | 2026-12-22T08:06:15.255245883Z 
+rabbitmq-1  | 2026-12-22T08:06:15.255247595Z   Logs: <stdout>
+rabbitmq-1  | 2026-12-22T08:06:15.255249434Z 
+rabbitmq-1  | 2026-12-22T08:06:15.255251145Z   Config file(s): /etc/rabbitmq/conf.d/10-defaults.conf
+rabbitmq-1  | 2026-12-22T08:06:15.255252993Z 
+rabbitmq-1  | 2026-12-22T08:06:15.255935031Z   Starting broker...2026-12-22 08:06:15.255460+00:00 [info] <0.209.0> [0m
+rabbitmq-1  | 2026-12-22T08:06:15.255944426Z 2026-12-22 08:06:15.255460+00:00 [info] <0.209.0>  node           : rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:15.255946169Z 2026-12-22 08:06:15.255460+00:00 [info] <0.209.0>  home dir       : /var/lib/rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:15.255947654Z 2026-12-22 08:06:15.255460+00:00 [info] <0.209.0>  config file(s) : /etc/rabbitmq/conf.d/10-defaults.conf[0m
+rabbitmq-1  | 2026-12-22T08:06:15.255948982Z 2026-12-22 08:06:15.255460+00:00 [info] <0.209.0>  log(s)         : <stdout>[0m
+rabbitmq-1  | 2026-12-22T08:06:15.255950336Z 2026-12-22 08:06:15.255460+00:00 [info] <0.209.0>  data dir       : /var/lib/rabbitmq/mnesia/rabbit@rabbitmq[0m
+rabbitmq-1  | 2026-12-22T08:06:15.477744487Z 2026-12-22 08:06:15.477419+00:00 [info] <0.209.0> Running boot step pre_boot defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.477893387Z 2026-12-22 08:06:15.477504+00:00 [info] <0.209.0> Running boot step rabbit_global_counters defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.478225489Z 2026-12-22 08:06:15.478007+00:00 [info] <0.209.0> Running boot step rabbit_osiris_metrics defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.478427760Z 2026-12-22 08:06:15.478183+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.479328428Z 2026-12-22 08:06:15.479093+00:00 [info] <0.209.0> Running boot step rabbit_alarm defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.490270863Z 2026-12-22 08:06:15.489931+00:00 [info] <0.697.0> Memory high watermark set to 7088 MiB (7433197977 bytes) of 11814 MiB (12388663296 bytes) total[0m
+rabbitmq-1  | 2026-12-22T08:06:15.492765233Z 2026-12-22 08:06:15.492476+00:00 [info] <0.699.0> Enabling free disk space monitoring (disk free space: 994031935488, total memory: 12388663296)[0m
+rabbitmq-1  | 2026-12-22T08:06:15.492796694Z 2026-12-22 08:06:15.492539+00:00 [info] <0.699.0> Disk free limit set to 50MB[0m
+rabbitmq-1  | 2026-12-22T08:06:15.494118058Z 2026-12-22 08:06:15.493905+00:00 [info] <0.209.0> Running boot step code_server_cache defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.494155389Z 2026-12-22 08:06:15.493997+00:00 [info] <0.209.0> Running boot step file_handle_cache defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.500707320Z 2026-12-22 08:06:15.500374+00:00 [info] <0.702.0> Limiting to approx 1048479 file handles (943629 sockets)[0m
+rabbitmq-1  | 2026-12-22T08:06:15.500744613Z 2026-12-22 08:06:15.500545+00:00 [info] <0.703.0> FHC read buffering: OFF[0m
+rabbitmq-1  | 2026-12-22T08:06:15.500921787Z 2026-12-22 08:06:15.500594+00:00 [info] <0.703.0> FHC write buffering: ON[0m
+rabbitmq-1  | 2026-12-22T08:06:15.501357164Z 2026-12-22 08:06:15.501100+00:00 [info] <0.209.0> Running boot step worker_pool defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.501438867Z 2026-12-22 08:06:15.501216+00:00 [info] <0.536.0> Will use 12 processes for default worker pool[0m
+rabbitmq-1  | 2026-12-22T08:06:15.501522041Z 2026-12-22 08:06:15.501260+00:00 [info] <0.536.0> Starting worker pool 'worker_pool' with 12 processes in it[0m
+rabbitmq-1  | 2026-12-22T08:06:15.501913173Z 2026-12-22 08:06:15.501691+00:00 [info] <0.209.0> Running boot step rabbit_registry defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.501920807Z 2026-12-22 08:06:15.501766+00:00 [info] <0.209.0> Running boot step database defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.528383235Z 2026-12-22 08:06:15.528044+00:00 [info] <0.209.0> Peer discovery: configured backend: rabbit_peer_discovery_classic_config[0m
+rabbitmq-1  | 2026-12-22T08:06:15.529332747Z [38;5;87m2026-12-22 08:06:15.529029+00:00 [notice] <0.209.0> Found the following metadata store members: [{rabbitmq_metadata,[0m
+rabbitmq-1  | 2026-12-22T08:06:15.529349088Z [38;5;87m2026-12-22 08:06:15.529029+00:00 [notice] <0.209.0>                                               rabbit@rabbitmq}][0m
+rabbitmq-1  | 2026-12-22T08:06:15.747725001Z 2026-12-22 08:06:15.747338+00:00 [info] <0.209.0> Running boot step tracking_metadata_store defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.747838363Z 2026-12-22 08:06:15.747559+00:00 [info] <0.730.0> Setting up a table for connection tracking on this node: tracked_connection[0m
+rabbitmq-1  | 2026-12-22T08:06:15.747964115Z 2026-12-22 08:06:15.747637+00:00 [info] <0.730.0> Setting up a table for per-vhost connection counting on this node: tracked_connection_per_vhost[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748000143Z 2026-12-22 08:06:15.747715+00:00 [info] <0.730.0> Setting up a table for per-user connection counting on this node: tracked_connection_per_user[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748162953Z 2026-12-22 08:06:15.747791+00:00 [info] <0.730.0> Setting up a table for channel tracking on this node: tracked_channel[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748214225Z 2026-12-22 08:06:15.747828+00:00 [info] <0.730.0> Setting up a table for channel tracking on this node: tracked_channel_per_user[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748322075Z 2026-12-22 08:06:15.747895+00:00 [info] <0.209.0> Running boot step networking_metadata_store defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748469307Z 2026-12-22 08:06:15.748036+00:00 [info] <0.209.0> Running boot step feature_flags defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748539540Z 2026-12-22 08:06:15.748201+00:00 [info] <0.209.0> Running boot step auth_backend_plugins_check defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748600363Z 2026-12-22 08:06:15.748268+00:00 [info] <0.209.0> Running boot step codec_correctness_check defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748707269Z 2026-12-22 08:06:15.748294+00:00 [info] <0.209.0> Running boot step external_infrastructure defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748763796Z 2026-12-22 08:06:15.748337+00:00 [info] <0.209.0> Running boot step rabbit_event defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748898234Z 2026-12-22 08:06:15.748544+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_amqplain defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.748954366Z 2026-12-22 08:06:15.748639+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_anonymous defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749061504Z 2026-12-22 08:06:15.748770+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_cr_demo defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749109595Z 2026-12-22 08:06:15.748874+00:00 [info] <0.209.0> Running boot step rabbit_auth_mechanism_plain defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749219863Z 2026-12-22 08:06:15.748953+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_direct defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749356312Z 2026-12-22 08:06:15.749027+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_fanout defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749464076Z 2026-12-22 08:06:15.749110+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_headers defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749518971Z 2026-12-22 08:06:15.749191+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_local_random defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749617282Z 2026-12-22 08:06:15.749308+00:00 [info] <0.209.0> Running boot step rabbit_exchange_type_topic defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749622104Z 2026-12-22 08:06:15.749420+00:00 [info] <0.209.0> Running boot step rabbit_priority_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749751228Z 2026-12-22 08:06:15.749485+00:00 [info] <0.209.0> Priority queues enabled, real BQ is rabbit_variable_queue[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749789916Z 2026-12-22 08:06:15.749565+00:00 [info] <0.209.0> Running boot step kernel_ready defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.749888819Z 2026-12-22 08:06:15.749630+00:00 [info] <0.209.0> Running boot step pg_local_amqp_connection defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.756916380Z 2026-12-22 08:06:15.756570+00:00 [info] <0.209.0> Running boot step pg_local_amqp_session defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.756947938Z 2026-12-22 08:06:15.756738+00:00 [info] <0.209.0> Running boot step rabbit_sysmon_minder defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.757168075Z 2026-12-22 08:06:15.756943+00:00 [info] <0.209.0> Running boot step rabbit_epmd_monitor defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.758358159Z 2026-12-22 08:06:15.758005+00:00 [info] <0.739.0> epmd monitor knows us, inter-node communication (distribution) port: 25672[0m
+rabbitmq-1  | 2026-12-22T08:06:15.758380090Z 2026-12-22 08:06:15.758138+00:00 [info] <0.209.0> Running boot step guid_generator defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.761509482Z 2026-12-22 08:06:15.761177+00:00 [info] <0.209.0> Running boot step rabbit_node_monitor defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.761679991Z 2026-12-22 08:06:15.761413+00:00 [info] <0.743.0> Starting rabbit_node_monitor (partition handling strategy unapplicable with Khepri)[0m
+rabbitmq-1  | 2026-12-22T08:06:15.761831138Z 2026-12-22 08:06:15.761609+00:00 [info] <0.209.0> Running boot step delegate_sup defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762445632Z 2026-12-22 08:06:15.762213+00:00 [info] <0.209.0> Running boot step rabbit_fifo_dlx_sup defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762451534Z 2026-12-22 08:06:15.762293+00:00 [info] <0.209.0> Running boot step core_initialized defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762515572Z 2026-12-22 08:06:15.762336+00:00 [info] <0.209.0> Running boot step rabbit_channel_tracking_handler defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762597231Z 2026-12-22 08:06:15.762393+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue_type defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762687338Z 2026-12-22 08:06:15.762489+00:00 [info] <0.209.0> Running boot step rabbit_classic_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762854865Z 2026-12-22 08:06:15.762644+00:00 [info] <0.209.0> Running boot step rabbit_connection_tracking_handler defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762862277Z 2026-12-22 08:06:15.762710+00:00 [info] <0.209.0> Running boot step rabbit_definitions_hashing defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.762944625Z 2026-12-22 08:06:15.762786+00:00 [info] <0.209.0> Running boot step rabbit_exchange_parameters defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.765487618Z 2026-12-22 08:06:15.765161+00:00 [info] <0.209.0> Running boot step rabbit_policies defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766056025Z 2026-12-22 08:06:15.765715+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_type defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766132135Z 2026-12-22 08:06:15.765824+00:00 [info] <0.209.0> Running boot step rabbit_stream_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766193886Z 2026-12-22 08:06:15.765877+00:00 [info] <0.209.0> Running boot step rabbit_policy defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766293900Z 2026-12-22 08:06:15.765938+00:00 [info] <0.209.0> Running boot step rabbit_quorum_event_subscriber defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766363812Z 2026-12-22 08:06:15.766075+00:00 [info] <0.209.0> Running boot step rabbit_quorum_memory_manager defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766421262Z 2026-12-22 08:06:15.766163+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766504680Z 2026-12-22 08:06:15.766314+00:00 [info] <0.209.0> Running boot step rabbit_stream_coordinator defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766717992Z 2026-12-22 08:06:15.766470+00:00 [info] <0.209.0> Running boot step rabbit_vhost_limit defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766755749Z 2026-12-22 08:06:15.766550+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_reset_handler defined by app rabbitmq_management[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766884659Z 2026-12-22 08:06:15.766612+00:00 [info] <0.209.0> Running boot step rabbit_mgmt_db_handler defined by app rabbitmq_management_agent[0m
+rabbitmq-1  | 2026-12-22T08:06:15.766963977Z 2026-12-22 08:06:15.766662+00:00 [info] <0.209.0> Management plugin: using rates mode 'basic'[0m
+rabbitmq-1  | 2026-12-22T08:06:15.767053243Z 2026-12-22 08:06:15.766796+00:00 [info] <0.209.0> Running boot step recovery defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.767157257Z 2026-12-22 08:06:15.766966+00:00 [info] <0.769.0> Making sure data directory '/var/lib/rabbitmq/mnesia/rabbit@rabbitmq/msg_stores/vhosts/628WB79CIFDYO9LJI6DKMI09L' for vhost '/' exists[0m
+rabbitmq-1  | 2026-12-22T08:06:15.779294259Z 2026-12-22 08:06:15.778857+00:00 [info] <0.769.0> Starting message stores for vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:15.781803942Z 2026-12-22 08:06:15.781447+00:00 [info] <0.769.0> Started message store of type transient for vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:15.810721567Z 2026-12-22 08:06:15.810434+00:00 [info] <0.769.0> Started message store of type persistent for vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:15.810779949Z 2026-12-22 08:06:15.810620+00:00 [info] <0.769.0> Recovering 0 queues of type rabbit_classic_queue took 43ms[0m
+rabbitmq-1  | 2026-12-22T08:06:15.814856585Z 2026-12-22 08:06:15.814661+00:00 [info] <0.769.0> Recovering 2 queues of type rabbit_quorum_queue took 3ms[0m
+rabbitmq-1  | 2026-12-22T08:06:15.814913603Z 2026-12-22 08:06:15.814725+00:00 [info] <0.769.0> Recovering 0 queues of type rabbit_stream_queue took 0ms[0m
+rabbitmq-1  | 2026-12-22T08:06:15.823831784Z 2026-12-22 08:06:15.823558+00:00 [info] <0.209.0> Running boot step prevent_startup_if_node_was_reset defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.823845801Z 2026-12-22 08:06:15.823640+00:00 [info] <0.209.0> Running boot step empty_db_check defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.823990800Z 2026-12-22 08:06:15.823772+00:00 [info] <0.209.0> Will not seed default virtual host and user: have definitions to load...[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824041810Z 2026-12-22 08:06:15.823821+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824163616Z 2026-12-22 08:06:15.823920+00:00 [info] <0.209.0> Running boot step rabbit_core_metrics_gc defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824223274Z 2026-12-22 08:06:15.824041+00:00 [info] <0.209.0> Running boot step background_gc defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824526466Z 2026-12-22 08:06:15.824286+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_classic_queues defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824638079Z 2026-12-22 08:06:15.824362+00:00 [info] <0.209.0> Running boot step rabbit_observer_cli_quorum_queues defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824745639Z 2026-12-22 08:06:15.824423+00:00 [info] <0.209.0> Running boot step routing_ready defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824750913Z 2026-12-22 08:06:15.824460+00:00 [info] <0.209.0> Running boot step pre_flight defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824823693Z 2026-12-22 08:06:15.824505+00:00 [info] <0.209.0> Running boot step notify_cluster defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824888618Z 2026-12-22 08:06:15.824538+00:00 [info] <0.209.0> Running boot step networking defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.824975295Z 2026-12-22 08:06:15.824553+00:00 [info] <0.209.0> Running boot step rabbit_quorum_queue_periodic_membership_reconciliation defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.825032742Z 2026-12-22 08:06:15.824619+00:00 [info] <0.209.0> Running boot step definition_import_worker_pool defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.825119842Z 2026-12-22 08:06:15.824650+00:00 [info] <0.536.0> Starting worker pool 'definition_import_pool' with 12 processes in it[0m
+rabbitmq-1  | 2026-12-22T08:06:15.825359175Z 2026-12-22 08:06:15.825084+00:00 [info] <0.209.0> Running boot step cluster_name defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.825387700Z 2026-12-22 08:06:15.825131+00:00 [info] <0.209.0> Running boot step virtual_host_reconciliation defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.825578644Z 2026-12-22 08:06:15.825405+00:00 [info] <0.209.0> Running boot step direct_client defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.825631298Z 2026-12-22 08:06:15.825483+00:00 [info] <0.209.0> Running boot step logger_exchange defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.827804638Z 2026-12-22 08:06:15.827588+00:00 [info] <0.209.0> Running boot step cluster_tags defined by app rabbit[0m
+rabbitmq-1  | 2026-12-22T08:06:15.829841996Z 2026-12-22 08:06:15.829605+00:00 [info] <0.209.0> Running boot step rabbit_management_load_definitions defined by app rabbitmq_management[0m
+rabbitmq-1  | 2026-12-22T08:06:15.829852319Z 2026-12-22 08:06:15.829713+00:00 [info] <0.820.0> Resetting node maintenance status[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841543481Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0> Deprecated features: `management_metrics_collection`: Feature `management_metrics_collection` is deprecated.[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841567806Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0> By default, this feature can still be used for now.[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841569447Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0> Its use will not be permitted by default in a future minor RabbitMQ version and the feature will be removed from a future major RabbitMQ version; actual versions to be determined.[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841570939Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0> To continue using this feature when it is not permitted by default, set the following parameter in your configuration:[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841572313Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0>     "deprecated_features.permit.management_metrics_collection = true"[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841573647Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0> To test RabbitMQ as if the feature was removed, set this in your configuration:[0m
+rabbitmq-1  | 2026-12-22T08:06:15.841584899Z [38;5;214m2026-12-22 08:06:15.841107+00:00 [warning] <0.837.0>     "deprecated_features.permit.management_metrics_collection = false"[0m
+rabbitmq-1  | 2026-12-22T08:06:15.876279887Z 2026-12-22 08:06:15.875947+00:00 [info] <0.873.0> Management plugin: HTTP (non-TLS) listener started on port 15672[0m
+rabbitmq-1  | 2026-12-22T08:06:15.876381019Z 2026-12-22 08:06:15.876165+00:00 [info] <0.901.0> Statistics database started.[0m
+rabbitmq-1  | 2026-12-22T08:06:15.876410642Z 2026-12-22 08:06:15.876253+00:00 [info] <0.900.0> Starting worker pool 'management_worker_pool' with 3 processes in it[0m
+rabbitmq-1  | 2026-12-22T08:06:15.900381421Z 2026-12-22 08:06:15.900014+00:00 [info] <0.912.0> Prometheus metrics: HTTP (non-TLS) listener started on port 15692[0m
+rabbitmq-1  | 2026-12-22T08:06:15.900424485Z 2026-12-22 08:06:15.900237+00:00 [info] <0.820.0> Ready to start client connection listeners[0m
+rabbitmq-1  | 2026-12-22T08:06:15.902263353Z 2026-12-22 08:06:15.901926+00:00 [info] <0.956.0> started TCP listener on [::]:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:15.973755682Z  completed with 4 plugins.
+rabbitmq-1  | 2026-12-22T08:06:15.973785420Z 2026-12-22 08:06:15.973444+00:00 [info] <0.820.0> Server startup complete; 4 plugins started.[0m
+rabbitmq-1  | 2026-12-22T08:06:15.973788512Z 2026-12-22 08:06:15.973444+00:00 [info] <0.820.0>  * rabbitmq_prometheus[0m
+rabbitmq-1  | 2026-12-22T08:06:15.973790351Z 2026-12-22 08:06:15.973444+00:00 [info] <0.820.0>  * rabbitmq_management[0m
+rabbitmq-1  | 2026-12-22T08:06:15.973792030Z 2026-12-22 08:06:15.973444+00:00 [info] <0.820.0>  * rabbitmq_management_agent[0m
+rabbitmq-1  | 2026-12-22T08:06:15.973793804Z 2026-12-22 08:06:15.973444+00:00 [info] <0.820.0>  * rabbitmq_web_dispatch[0m
+rabbitmq-1  | 2026-12-22T08:06:16.031359373Z 2026-12-22 08:06:16.030863+00:00 [info] <0.10.0> Time to start RabbitMQ: 3582 ms[0m
+rabbitmq-1  | 2026-12-22T08:06:16.201544535Z [38;5;87m2026-12-22 08:06:16.201102+00:00 [notice] <0.792.0> queue 'c01.work' in vhost '/': candidate -> leader in term: 4 machine version: 7, last applied 50[0m
+rabbitmq-1  | 2026-12-22T08:06:16.230991665Z [38;5;87m2026-12-22 08:06:16.230427+00:00 [notice] <0.794.0> queue 'c01.dlq' in vhost '/': candidate -> leader in term: 4 machine version: 7, last applied 12[0m
+rabbitmq-1  | 2026-12-22T08:06:16.351241447Z 2026-12-22 08:06:16.350631+00:00 [info] <0.969.0> accepting AMQP connection 192.168.80.3:39702 -> 192.168.80.4:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:16.402596539Z 2026-12-22 08:06:16.402021+00:00 [info] <0.969.0> connection 192.168.80.3:39702 -> 192.168.80.4:5672: user 'c01' authenticated and granted access to vhost '/'[0m
+rabbitmq-1  | 2026-12-22T08:06:18.761974165Z 2026-12-22 08:06:18.761424+00:00 [info] <0.987.0> accepting AMQP connection 192.168.80.5:49840 -> 192.168.80.4:5672[0m
+rabbitmq-1  | 2026-12-22T08:06:18.806574705Z 2026-12-22 08:06:18.805963+00:00 [info] <0.987.0> connection 192.168.80.5:49840 -> 192.168.80.4:5672: user 'c01' authenticated and granted access to vhost '/'[0m
+gateway-1   | 2026-12-22T08:05:28.650636003Z {"level":30,"time":1797926728649,"service":"gateway.js","port":3000,"msg":"gateway listening"}
+gateway-1   | 2026-12-22T08:05:33.649146694Z {"level":30,"time":1797926733648,"service":"gateway.js","correlationId":"480e5675-9b18-4184-91ca-295d032ade32","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.018394834Z {"level":30,"time":1797926735018,"service":"gateway.js","correlationId":"49c4b75b-5fe4-444f-9e36-b066d2751909","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.058872788Z {"level":30,"time":1797926735058,"service":"gateway.js","correlationId":"test-cdf63631-68c2-42fb-a67e-aed6e379f04c","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.297242663Z {"level":30,"time":1797926735296,"service":"gateway.js","correlationId":"4ee6a4ca-73a5-4249-903d-8d1e55826548","method":"GET","path":"/jobs/adaac777-41cf-4670-a970-5591b2cc38ed","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.307179192Z {"level":30,"time":1797926735306,"service":"gateway.js","correlationId":"4520b05e-7d9f-4636-9904-071ae6b03aa2","method":"GET","path":"/jobs/adaac777-41cf-4670-a970-5591b2cc38ed/result","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.346060758Z {"level":30,"time":1797926735345,"service":"gateway.js","correlationId":"test-f2305774-54da-47d6-b1ef-4209fc0c8527","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.354349628Z {"level":30,"time":1797926735354,"service":"gateway.js","correlationId":"test-6079ebf4-349b-4b99-be8a-3f6cafc4b1f8","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.356147471Z {"level":30,"time":1797926735355,"service":"gateway.js","correlationId":"test-4c793254-441e-4af9-b025-752ae4678504","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.363075429Z {"level":30,"time":1797926735362,"service":"gateway.js","correlationId":"test-e5a30e38-da11-45c1-bc9f-ac9e55a1c5e8","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.365851408Z {"level":30,"time":1797926735364,"service":"gateway.js","correlationId":"test-dc0ee166-9ce9-4e1c-9220-d96bc16bc749","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.365874267Z {"level":30,"time":1797926735365,"service":"gateway.js","correlationId":"test-f98ccc91-cc32-4ff1-9a7d-ed43dd89eff9","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.366889153Z {"level":30,"time":1797926735366,"service":"gateway.js","correlationId":"test-b71b2952-4e17-4166-a4f9-cd2544f1e650","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.367831177Z {"level":30,"time":1797926735367,"service":"gateway.js","correlationId":"test-e96fbf44-e524-474d-b1a9-4d8a15ae26b5","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.374228269Z {"level":30,"time":1797926735374,"service":"gateway.js","correlationId":"bcb1db32-4cae-4a01-bcb7-2ac10e84f996","method":"POST","path":"/documents/process","status":409,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:35.597749676Z {"level":30,"time":1797926735597,"service":"gateway.js","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:36.049599845Z {"level":30,"time":1797926736049,"service":"gateway.js","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:36.775573472Z {"level":30,"time":1797926736775,"service":"gateway.js","correlationId":"8a1b5df0-26a3-42d5-b458-07ed96c9be65","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:37.483925633Z {"level":30,"time":1797926737483,"service":"gateway.js","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:38.722975314Z {"level":30,"time":1797926738722,"service":"gateway.js","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:39.890250864Z {"level":30,"time":1797926739890,"service":"gateway.js","correlationId":"29655687-1eaa-4b9e-8986-347b60072c55","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:42.988866853Z {"level":30,"time":1797926742988,"service":"gateway.js","correlationId":"b8230cc4-2a5d-4753-9aec-19c9fcdcb335","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:45.983221511Z {"level":30,"time":1797926745982,"service":"gateway.js","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:46.113853054Z {"level":30,"time":1797926746113,"service":"gateway.js","correlationId":"644bf90b-f98d-43c0-9b2c-f65d0297578c","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:48.475510987Z {"level":30,"time":1797926748475,"service":"gateway.js","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:49.249256717Z {"level":30,"time":1797926749248,"service":"gateway.js","correlationId":"03776ffd-845d-4dcf-a2f2-94b186ccbcf2","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:52.383171361Z {"level":30,"time":1797926752382,"service":"gateway.js","correlationId":"3eb46f8e-7bd9-4476-a3d9-6ee3955e2421","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:53.980814909Z {"level":30,"time":1797926753980,"service":"gateway.js","correlationId":"test-f2bbb1ea-865e-43c6-956c-3158703aa056","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:55.611207354Z {"level":30,"time":1797926755611,"service":"gateway.js","correlationId":"b54ff7fe-3c86-4e99-b5a9-0c716f1326fb","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:55.879899636Z {"level":30,"time":1797926755879,"service":"gateway.js","correlationId":"08236468-38bd-415d-9188-38fb123e8fb2","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:56.092836608Z {"level":30,"time":1797926756092,"service":"gateway.js","correlationId":"3b718fa4-bf04-4578-8b48-dee4530a4371","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:56.311532079Z {"level":30,"time":1797926756311,"service":"gateway.js","correlationId":"4ca32592-0f92-4862-bf67-fcec9388ae8a","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:56.528951387Z {"level":30,"time":1797926756528,"service":"gateway.js","correlationId":"1f0172b4-b27d-4b36-a233-9667ced420ab","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:56.738974772Z {"level":30,"time":1797926756738,"service":"gateway.js","correlationId":"21ee8c03-6738-4868-b938-3e25715a42a5","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:56.960622326Z {"level":30,"time":1797926756960,"service":"gateway.js","correlationId":"c6fc366f-c9c5-45dc-97a5-fa87da93c04f","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:57.177468411Z {"level":30,"time":1797926757177,"service":"gateway.js","correlationId":"39c2bf85-6ed9-4ffe-a5b0-b15d8bf56769","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:57.392799017Z {"level":30,"time":1797926757392,"service":"gateway.js","correlationId":"30d476af-30ca-4589-8b9c-889722c9600b","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:57.609076384Z {"level":30,"time":1797926757608,"service":"gateway.js","correlationId":"e482993e-fc55-4a41-a8e5-4ec66487a5ab","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:57.827091964Z {"level":30,"time":1797926757826,"service":"gateway.js","correlationId":"c7ad22c4-3159-4e92-8159-27edff56747a","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:58.042307064Z {"level":30,"time":1797926758042,"service":"gateway.js","correlationId":"20c92e03-af43-4583-b1ea-8491d5546be1","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:58.261900612Z {"level":30,"time":1797926758261,"service":"gateway.js","correlationId":"66319913-3619-4468-87d6-92204826795c","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:58.481531304Z {"level":30,"time":1797926758481,"service":"gateway.js","correlationId":"8c38e591-b8dc-444f-85da-bac9d0b5fdf2","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:58.698308909Z {"level":30,"time":1797926758698,"service":"gateway.js","correlationId":"afb4ac74-02b1-401a-94ed-ac684e58d875","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:58.724895211Z {"level":30,"time":1797926758724,"service":"gateway.js","correlationId":"94c7c469-2f4d-46e4-80aa-02ca55b90ba4","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:58.904952705Z {"level":30,"time":1797926758904,"service":"gateway.js","correlationId":"a98be49d-90a0-4e1d-9fbe-1e61c8ab7666","method":"GET","path":"/ready","status":503,"msg":"request"}
+worker-1    | 2026-12-22T08:05:23.436824580Z {"level":30,"time":1797926723436,"service":"worker.js","msg":"worker consuming"}
+worker-1    | 2026-12-22T08:05:27.907381715Z {"level":30,"time":1797926727906,"service":"worker.js","correlationId":"66866636-73fc-44be-88d6-5e24ca96fd16","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:31.013677270Z {"level":30,"time":1797926731013,"service":"worker.js","correlationId":"307fbe6f-2ff6-4b47-a3d6-3879b0f3ac53","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:34.133419865Z {"level":30,"time":1797926734133,"service":"worker.js","correlationId":"1c22932a-a367-4e76-809e-6554bc009630","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:35.134943208Z {"level":30,"time":1797926735134,"service":"worker.js","jobId":"adaac777-41cf-4670-a970-5591b2cc38ed","correlationId":"test-cdf63631-68c2-42fb-a67e-aed6e379f04c","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:35.139030174Z {"level":30,"time":1797926735138,"service":"worker.js","jobId":"adaac777-41cf-4670-a970-5591b2cc38ed","correlationId":"test-cdf63631-68c2-42fb-a67e-aed6e379f04c","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:35.142831821Z {"level":30,"time":1797926735142,"service":"worker.js","jobId":"adaac777-41cf-4670-a970-5591b2cc38ed","correlationId":"test-cdf63631-68c2-42fb-a67e-aed6e379f04c","attempt":1,"msg":"result_committed_ack"}
+worker-1    | 2026-12-22T08:05:35.446621326Z {"level":30,"time":1797926735446,"service":"worker.js","jobId":"52106286-c227-4ace-902d-31c63d622ca7","correlationId":"test-f2305774-54da-47d6-b1ef-4209fc0c8527","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:35.449791333Z {"level":30,"time":1797926735449,"service":"worker.js","jobId":"52106286-c227-4ace-902d-31c63d622ca7","correlationId":"test-f2305774-54da-47d6-b1ef-4209fc0c8527","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:35.452104733Z {"level":30,"time":1797926735451,"service":"worker.js","jobId":"52106286-c227-4ace-902d-31c63d622ca7","correlationId":"test-f2305774-54da-47d6-b1ef-4209fc0c8527","attempt":1,"msg":"result_committed_ack"}
+worker-1    | 2026-12-22T08:05:35.656424075Z {"level":30,"time":1797926735656,"service":"worker.js","jobId":"b53e4957-9c9e-4f89-8c49-dbd092cfa915","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:35.659493118Z {"level":30,"time":1797926735659,"service":"worker.js","jobId":"b53e4957-9c9e-4f89-8c49-dbd092cfa915","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:35.662572863Z {"level":30,"time":1797926735662,"service":"worker.js","jobId":"b53e4957-9c9e-4f89-8c49-dbd092cfa915","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","attempt":1,"msg":"result_committed_ack"}
+worker-1    | 2026-12-22T08:05:35.832536707Z {"level":30,"time":1797926735832,"service":"worker.js","jobId":"b53e4957-9c9e-4f89-8c49-dbd092cfa915","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:35.834804897Z {"level":30,"time":1797926735834,"service":"worker.js","jobId":"b53e4957-9c9e-4f89-8c49-dbd092cfa915","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","status":"completed","msg":"duplicate_suppressed"}
+worker-1    | 2026-12-22T08:05:36.072267258Z {"level":30,"time":1797926736072,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:36.076138297Z {"level":30,"time":1797926736075,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","attempt":1,"msg":"processing_started"}
+gateway-1   | 2026-12-22T08:05:59.123803475Z {"level":30,"time":1797926759123,"service":"gateway.js","correlationId":"62749ccc-99fe-40e8-a7f3-42d9f681ef4e","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:59.343082637Z {"level":30,"time":1797926759342,"service":"gateway.js","correlationId":"6e53da7b-a842-4acf-8180-46c82216e362","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:59.548517631Z {"level":30,"time":1797926759548,"service":"gateway.js","correlationId":"b3ed0b2a-f5d9-4f42-a32b-be4c1e8cee73","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:59.765372250Z {"level":30,"time":1797926759765,"service":"gateway.js","correlationId":"c0697494-efea-4358-a4f4-cd82fdeaff48","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:05:59.970852447Z {"level":30,"time":1797926759970,"service":"gateway.js","correlationId":"c4719830-84ee-427d-bff2-f2caf3ef44d3","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:00.190365497Z {"level":30,"time":1797926760190,"service":"gateway.js","correlationId":"27f2dabb-50a7-4b41-aee4-dac337937e1b","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:00.412229065Z {"level":30,"time":1797926760411,"service":"gateway.js","correlationId":"2a8c0421-8b5f-499d-a9a7-24c87f532643","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:01.835008962Z {"level":30,"time":1797926761834,"service":"gateway.js","correlationId":"ecc6256a-6917-46ca-a523-c2e7e4acde30","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:02.469559755Z {"level":30,"time":1797926762469,"service":"gateway.js","correlationId":"94cc8e4b-6eb9-4303-bdae-b3a77af57b57","method":"GET","path":"/ready","status":503,"msg":"request"}
+worker-1    | 2026-12-22T08:05:36.078686038Z {"level":30,"time":1797926736078,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","attempt":1,"msg":"crash-before-commit"}
+worker-1    | 2026-12-22T08:05:36.981727407Z {"level":30,"time":1797926736981,"service":"worker.js","msg":"worker consuming"}
+gateway-1   | 2026-12-22T08:06:02.682606231Z {"level":30,"time":1797926762682,"service":"gateway.js","correlationId":"acb7424e-c207-463c-9b5d-35e0ff492b6a","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:02.891087665Z {"level":30,"time":1797926762890,"service":"gateway.js","correlationId":"6e400f35-b835-43b1-93f9-6dadd62b7011","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:03.095629446Z {"level":30,"time":1797926763095,"service":"gateway.js","correlationId":"d1731e5f-f55f-4f0b-a77e-871d729104d9","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:03.313225045Z {"level":30,"time":1797926763313,"service":"gateway.js","correlationId":"3fd01949-384a-4846-800a-30114e097bc3","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:03.532180539Z {"level":30,"time":1797926763532,"service":"gateway.js","correlationId":"6dd945dd-9e07-4d5e-a9b7-74a1ef32571c","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:03.748990022Z {"level":30,"time":1797926763748,"service":"gateway.js","correlationId":"6bfd9be6-ed7e-4449-8588-873cd909396f","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:03.968789914Z {"level":30,"time":1797926763968,"service":"gateway.js","correlationId":"d4eae90a-234f-4a22-98b4-41bc43ea6a09","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:04.183491855Z {"level":30,"time":1797926764183,"service":"gateway.js","correlationId":"33b8caa3-680e-4354-873e-cbe939f118e6","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:04.387456922Z {"level":30,"time":1797926764387,"service":"gateway.js","correlationId":"2a2c3d87-f427-4770-8c79-e7d6dbf09e28","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:04.592223599Z {"level":30,"time":1797926764592,"service":"gateway.js","correlationId":"8e7e231f-2f0d-4486-b0f8-4a19750f09a4","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:04.808283394Z {"level":30,"time":1797926764808,"service":"gateway.js","correlationId":"1698b4fc-3b60-4cbc-b1d8-641f38c58c61","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:04.943129887Z {"level":30,"time":1797926764942,"service":"gateway.js","correlationId":"6329e1de-b45e-4304-8ed6-5319cae5fb92","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:05.013137101Z {"level":30,"time":1797926765012,"service":"gateway.js","correlationId":"19e2e5f8-34a6-492d-873f-627e5f62a70d","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:05.230046457Z {"level":30,"time":1797926765229,"service":"gateway.js","correlationId":"41c6d840-7ad9-49b8-9f19-9b3c01619c9f","method":"GET","path":"/ready","status":503,"msg":"request"}
+worker-1    | 2026-12-22T08:05:37.008841138Z {"level":30,"time":1797926737008,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","redelivered":true,"generation":0,"msg":"delivery"}
+gateway-1   | 2026-12-22T08:06:05.445055752Z {"level":30,"time":1797926765444,"service":"gateway.js","correlationId":"9c04f032-8a7a-4cb2-9ab6-9ab14df375f3","method":"GET","path":"/ready","status":503,"msg":"request"}
+worker-1    | 2026-12-22T08:05:37.013825127Z {"level":30,"time":1797926737013,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","attempt":1,"reason":"Previous worker interrupted before result commit","backoff":300,"msg":"retry_scheduled"}
+worker-1    | 2026-12-22T08:05:37.405847331Z {"level":30,"time":1797926737405,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","redelivered":false,"generation":1,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:37.409624673Z {"level":30,"time":1797926737409,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","attempt":2,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:37.412853455Z {"level":30,"time":1797926737412,"service":"worker.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","attempt":2,"msg":"result_committed_ack"}
+worker-1    | 2026-12-22T08:05:37.512296384Z {"level":30,"time":1797926737512,"service":"worker.js","jobId":"f574665b-fffd-47ed-9a17-9b17819e3888","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:37.515479711Z {"level":30,"time":1797926737515,"service":"worker.js","jobId":"f574665b-fffd-47ed-9a17-9b17819e3888","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:37.520557998Z {"level":30,"time":1797926737520,"service":"worker.js","jobId":"f574665b-fffd-47ed-9a17-9b17819e3888","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","attempt":1,"msg":"crash-after-commit"}
+worker-1    | 2026-12-22T08:05:38.527866270Z {"level":30,"time":1797926738527,"service":"worker.js","msg":"worker consuming"}
+worker-1    | 2026-12-22T08:05:38.544913272Z {"level":30,"time":1797926738544,"service":"worker.js","jobId":"f574665b-fffd-47ed-9a17-9b17819e3888","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","redelivered":true,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:38.546479425Z {"level":30,"time":1797926738546,"service":"worker.js","jobId":"f574665b-fffd-47ed-9a17-9b17819e3888","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","status":"completed","msg":"duplicate_suppressed"}
+gateway-1   | 2026-12-22T08:06:05.653922280Z {"level":30,"time":1797926765653,"service":"gateway.js","correlationId":"bbbec51d-b151-4b2c-a27c-2c86dffa54e8","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:05.868244554Z {"level":30,"time":1797926765867,"service":"gateway.js","correlationId":"9bf3e8cb-292d-4e62-a34c-7e3a58acdeb8","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:06.074843582Z {"level":30,"time":1797926766074,"service":"gateway.js","correlationId":"0884203d-125a-4ce7-be74-3f23aff0bc0a","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:06.286686985Z {"level":30,"time":1797926766286,"service":"gateway.js","correlationId":"c45729c5-3b5c-497d-9e5d-b1ea9a441a46","method":"GET","path":"/ready","status":503,"msg":"request"}
+worker-1    | 2026-12-22T08:05:38.742936774Z {"level":30,"time":1797926738742,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","redelivered":false,"generation":0,"msg":"delivery"}
+gateway-1   | 2026-12-22T08:06:06.503767279Z {"level":30,"time":1797926766503,"service":"gateway.js","correlationId":"dc9c11a1-e7e8-4fb4-9ac4-10ce6ab12b06","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:06.718612859Z {"level":30,"time":1797926766718,"service":"gateway.js","correlationId":"56e317db-00e2-49d8-8671-fdd8d654971c","method":"GET","path":"/ready","status":503,"msg":"request"}
+worker-1    | 2026-12-22T08:05:38.747857632Z {"level":30,"time":1797926738747,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","attempt":1,"msg":"processing_started"}
+gateway-1   | 2026-12-22T08:06:06.923476227Z {"level":30,"time":1797926766923,"service":"gateway.js","correlationId":"ebc078a3-bd64-4f23-a07b-f67a4f0537c9","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:40.759893963Z {"level":30,"time":1797926740759,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","attempt":1,"reason":"The operation was aborted","backoff":300,"msg":"retry_scheduled"}
+worker-1    | 2026-12-22T08:05:41.096542768Z {"level":30,"time":1797926741096,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","redelivered":false,"generation":1,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:41.099270445Z {"level":30,"time":1797926741099,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","attempt":2,"msg":"processing_started"}
+gateway-1   | 2026-12-22T08:06:08.073335730Z {"level":30,"time":1797926768073,"service":"gateway.js","correlationId":"545bd6a9-60be-4363-a43a-fa35a5b54b87","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:42.995498451Z {"level":30,"time":1797926742994,"service":"worker.js","correlationId":"a4ab43db-0ee3-4de8-b45b-22f47f7416f9","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:43.108074051Z {"level":30,"time":1797926743107,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","attempt":2,"reason":"The operation was aborted","backoff":600,"msg":"retry_scheduled"}
+worker-1    | 2026-12-22T08:05:43.760600741Z {"level":30,"time":1797926743760,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","redelivered":false,"generation":2,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:43.767305333Z {"level":30,"time":1797926743766,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","attempt":3,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:45.778282130Z {"level":30,"time":1797926745777,"service":"worker.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","attempt":3,"reason":"The operation was aborted","backoff":0,"msg":"retry_exhausted"}
+worker-1    | 2026-12-22T08:05:46.019929587Z {"level":30,"time":1797926746019,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:46.023640280Z {"level":30,"time":1797926746023,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:46.027420785Z {"level":30,"time":1797926746027,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","attempt":1,"reason":"Deterministic processing failure","backoff":300,"msg":"retry_scheduled"}
+worker-1    | 2026-12-22T08:05:46.112520753Z {"level":30,"time":1797926746112,"service":"worker.js","correlationId":"01fa11a2-72db-4761-a297-435f88faf098","method":"GET","path":"/ready","status":200,"msg":"request"}
+worker-1    | 2026-12-22T08:05:46.331497341Z {"level":30,"time":1797926746331,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","redelivered":false,"generation":1,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:46.334837744Z {"level":30,"time":1797926746334,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","attempt":2,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:46.338583947Z {"level":30,"time":1797926746338,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","attempt":2,"reason":"Deterministic processing failure","backoff":600,"msg":"retry_scheduled"}
+worker-1    | 2026-12-22T08:05:46.950481811Z {"level":30,"time":1797926746950,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","redelivered":false,"generation":2,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:46.953710241Z {"level":30,"time":1797926746953,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","attempt":3,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:46.958249006Z {"level":30,"time":1797926746957,"service":"worker.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","attempt":3,"reason":"Deterministic processing failure","backoff":0,"msg":"retry_exhausted"}
+worker-1    | 2026-12-22T08:05:48.490630324Z {"level":30,"time":1797926748490,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:48.494013698Z {"level":30,"time":1797926748493,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:51.528244492Z {"level":30,"time":1797926751527,"service":"worker.js","msg":"worker consuming"}
+worker-1    | 2026-12-22T08:05:51.545090999Z {"level":30,"time":1797926751544,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","redelivered":true,"generation":0,"msg":"delivery"}
+gateway-1   | 2026-12-22T08:06:11.203499585Z {"level":30,"time":1797926771202,"service":"gateway.js","correlationId":"5b474cc7-97ce-4e40-b2b3-80043b9ba388","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:11.226126529Z {"level":30,"time":1797926771225,"service":"gateway.js","correlationId":"test-cea92562-c927-4690-8ae8-2ac6e21e3a7e","method":"POST","path":"/documents/process","status":202,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:14.355332977Z {"level":30,"time":1797926774355,"service":"gateway.js","correlationId":"07b25ccc-9920-4244-bf1b-1fe3987713ef","method":"GET","path":"/ready","status":503,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:17.468083955Z {"level":30,"time":1797926777467,"service":"gateway.js","correlationId":"3a0a24e9-4b35-483a-86bf-1badb03aadd8","method":"GET","path":"/ready","status":200,"msg":"request"}
+gateway-1   | 2026-12-22T08:06:18.948971734Z {"level":30,"time":1797926778948,"service":"gateway.js","correlationId":"29128593-9eac-4126-8bb7-8b12e0119732","method":"GET","path":"/api/jobs/not-a-uuid","status":400,"msg":"request"}
+worker-1    | 2026-12-22T08:05:51.550806525Z {"level":30,"time":1797926751550,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","attempt":1,"reason":"Previous worker interrupted before result commit","backoff":300,"msg":"retry_scheduled"}
+worker-1    | 2026-12-22T08:05:51.866483676Z {"level":30,"time":1797926751866,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","redelivered":false,"generation":1,"msg":"delivery"}
+worker-1    | 2026-12-22T08:05:51.870473239Z {"level":30,"time":1797926751870,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","attempt":2,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:05:53.454278642Z {"level":30,"time":1797926753454,"service":"worker.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","attempt":2,"msg":"result_committed_ack"}
+worker-1    | 2026-12-22T08:06:09.399836282Z {"level":30,"time":1797926769399,"service":"worker.js","msg":"worker consuming"}
+worker-1    | 2026-12-22T08:06:09.424660035Z {"level":30,"time":1797926769424,"service":"worker.js","jobId":"abdd66cd-e0c6-4899-b379-80ba5cdcd1c2","correlationId":"test-f2bbb1ea-865e-43c6-956c-3158703aa056","redelivered":false,"generation":0,"msg":"delivery"}
+worker-1    | 2026-12-22T08:06:09.428726209Z {"level":30,"time":1797926769428,"service":"worker.js","jobId":"abdd66cd-e0c6-4899-b379-80ba5cdcd1c2","correlationId":"test-f2bbb1ea-865e-43c6-956c-3158703aa056","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:06:09.432378512Z {"level":30,"time":1797926769432,"service":"worker.js","jobId":"abdd66cd-e0c6-4899-b379-80ba5cdcd1c2","correlationId":"test-f2bbb1ea-865e-43c6-956c-3158703aa056","attempt":1,"msg":"result_committed_ack"}
+worker-1    | 2026-12-22T08:06:18.819582785Z {"level":30,"time":1797926778818,"service":"worker.js","msg":"worker consuming"}
+gateway-1   | 2026-12-22T08:06:18.954989901Z {"level":30,"time":1797926778954,"service":"gateway.js","correlationId":"e27c06ca-4fa9-45cc-b69d-cdad1404947e","method":"GET","path":"/jobs/ec2e5711-8e4f-4e18-9b3f-e547fbe71d43","status":404,"msg":"request"}
+worker-1    | 2026-12-22T08:06:18.844569948Z {"level":30,"time":1797926778844,"service":"worker.js","jobId":"c545ec3b-2d85-41c9-ad0d-25ef66eff018","correlationId":"test-cea92562-c927-4690-8ae8-2ac6e21e3a7e","redelivered":false,"generation":0,"msg":"delivery"}
+gateway-1   | 2026-12-22T08:06:18.957096125Z {"level":30,"time":1797926778956,"service":"gateway.js","correlationId":"f04cf8fd-c440-4afe-88ed-8de8d669743d","method":"POST","path":"/api/documents/process","status":400,"msg":"request"}
+worker-1    | 2026-12-22T08:06:18.849225462Z {"level":30,"time":1797926778848,"service":"worker.js","jobId":"c545ec3b-2d85-41c9-ad0d-25ef66eff018","correlationId":"test-cea92562-c927-4690-8ae8-2ac6e21e3a7e","attempt":1,"msg":"processing_started"}
+worker-1    | 2026-12-22T08:06:18.853160934Z {"level":30,"time":1797926778852,"service":"worker.js","jobId":"c545ec3b-2d85-41c9-ad0d-25ef66eff018","correlationId":"test-cea92562-c927-4690-8ae8-2ac6e21e3a7e","attempt":1,"msg":"result_committed_ack"}
+gateway-1   | 2026-12-22T08:06:18.958541946Z {"level":30,"time":1797926778958,"service":"gateway.js","correlationId":"b6ea834c-5908-4b83-a40b-c6a706295679","method":"GET","path":"/openapi.json","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:23.323027182Z {"level":30,"time":1797926723322,"service":"document.js","port":3000,"msg":"document listening"}
+document-1  | 2026-12-22T08:05:27.888059636Z {"level":30,"time":1797926727887,"service":"document.js","correlationId":"71d4ab7f-c6d2-4ea7-854d-7662697d81b9","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:31.013675279Z {"level":30,"time":1797926731013,"service":"document.js","correlationId":"3fc0f489-bf93-4886-8451-da645f298f14","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:33.641615825Z {"level":30,"time":1797926733641,"service":"document.js","correlationId":"3cb02c72-c3bf-41c6-9ac8-fcebb05811f1","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:34.132442598Z {"level":30,"time":1797926734132,"service":"document.js","correlationId":"81e52b98-621f-4da3-a36b-ddb609cf5768","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.017343372Z {"level":30,"time":1797926735017,"service":"document.js","correlationId":"92612f57-ccc6-47d6-923f-ceab749b515b","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.056381943Z {"level":30,"time":1797926735055,"service":"document.js","correlationId":"test-cdf63631-68c2-42fb-a67e-aed6e379f04c","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.128510076Z {"level":30,"time":1797926735128,"service":"document.js","jobId":"adaac777-41cf-4670-a970-5591b2cc38ed","correlationId":"test-cdf63631-68c2-42fb-a67e-aed6e379f04c","destination":"c01.work","eventKey":"adaac777-41cf-4670-a970-5591b2cc38ed:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:35.296102683Z {"level":30,"time":1797926735295,"service":"document.js","correlationId":"4ee6a4ca-73a5-4249-903d-8d1e55826548","method":"GET","path":"/api/jobs/adaac777-41cf-4670-a970-5591b2cc38ed","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.302805685Z {"level":30,"time":1797926735302,"service":"document.js","correlationId":"4520b05e-7d9f-4636-9904-071ae6b03aa2","method":"GET","path":"/api/jobs/adaac777-41cf-4670-a970-5591b2cc38ed/result","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.343050559Z {"level":30,"time":1797926735342,"service":"document.js","correlationId":"test-f2305774-54da-47d6-b1ef-4209fc0c8527","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.353169260Z {"level":30,"time":1797926735352,"service":"document.js","correlationId":"test-6079ebf4-349b-4b99-be8a-3f6cafc4b1f8","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.355242259Z {"level":30,"time":1797926735354,"service":"document.js","correlationId":"test-4c793254-441e-4af9-b025-752ae4678504","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.361628785Z {"level":30,"time":1797926735361,"service":"document.js","correlationId":"test-e5a30e38-da11-45c1-bc9f-ac9e55a1c5e8","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.362488434Z {"level":30,"time":1797926735361,"service":"document.js","correlationId":"test-dc0ee166-9ce9-4e1c-9220-d96bc16bc749","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.363086693Z {"level":30,"time":1797926735362,"service":"document.js","correlationId":"test-f98ccc91-cc32-4ff1-9a7d-ed43dd89eff9","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.364120425Z {"level":30,"time":1797926735363,"service":"document.js","correlationId":"test-b71b2952-4e17-4166-a4f9-cd2544f1e650","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.366428163Z {"level":30,"time":1797926735366,"service":"document.js","correlationId":"test-e96fbf44-e524-474d-b1a9-4d8a15ae26b5","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.373598588Z {"level":30,"time":1797926735373,"service":"document.js","correlationId":"bcb1db32-4cae-4a01-bcb7-2ac10e84f996","method":"POST","path":"/api/documents/process","status":409,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.444383970Z {"level":30,"time":1797926735443,"service":"document.js","jobId":"52106286-c227-4ace-902d-31c63d622ca7","correlationId":"test-f2305774-54da-47d6-b1ef-4209fc0c8527","destination":"c01.work","eventKey":"52106286-c227-4ace-902d-31c63d622ca7:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:35.596958432Z {"level":30,"time":1797926735596,"service":"document.js","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:35.654278456Z {"level":30,"time":1797926735654,"service":"document.js","jobId":"b53e4957-9c9e-4f89-8c49-dbd092cfa915","correlationId":"test-93eeb2a0-9a79-4d0c-9e8b-e8264362b8cd","destination":"c01.work","eventKey":"b53e4957-9c9e-4f89-8c49-dbd092cfa915:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:36.048872735Z {"level":30,"time":1797926736048,"service":"document.js","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:36.070131358Z {"level":30,"time":1797926736069,"service":"document.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","destination":"c01.work","eventKey":"c8f451da-5ef0-4091-ab23-24c14442d1be:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:36.774998169Z {"level":30,"time":1797926736774,"service":"document.js","correlationId":"a1f04527-094b-4d16-b9a5-ac9608688a70","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:37.230099806Z {"level":30,"time":1797926737229,"service":"document.js","correlationId":"275c8b6b-85e0-4bc0-a3d7-552f5dacb818","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:37.402874099Z {"level":30,"time":1797926737402,"service":"document.js","jobId":"c8f451da-5ef0-4091-ab23-24c14442d1be","correlationId":"test-1c81512e-fb84-46b3-aa77-0fafd29285c2","destination":"c01.work","eventKey":"c8f451da-5ef0-4091-ab23-24c14442d1be:1","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:37.483359449Z {"level":30,"time":1797926737483,"service":"document.js","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:37.509994865Z {"level":30,"time":1797926737509,"service":"document.js","jobId":"f574665b-fffd-47ed-9a17-9b17819e3888","correlationId":"test-f260a15c-dc3f-43f8-a27e-8291b0b5f420","destination":"c01.work","eventKey":"f574665b-fffd-47ed-9a17-9b17819e3888:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:38.722231405Z {"level":30,"time":1797926738721,"service":"document.js","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:38.739760266Z {"level":30,"time":1797926738739,"service":"document.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","destination":"c01.work","eventKey":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:39.889776299Z {"level":30,"time":1797926739889,"service":"document.js","correlationId":"d4fce75d-06a9-4b5b-8b70-eba371affa4e","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:40.333372089Z {"level":30,"time":1797926740333,"service":"document.js","correlationId":"70dd2511-f261-4c35-8126-ad2324c5a3e8","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:41.094426216Z {"level":30,"time":1797926741094,"service":"document.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","destination":"c01.work","eventKey":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb:1","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:42.988102791Z {"level":30,"time":1797926742987,"service":"document.js","correlationId":"bc8e313e-6daf-49e0-bbab-3c3bc99a5b1b","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:43.444481920Z {"level":30,"time":1797926743444,"service":"document.js","correlationId":"8529220c-5ce8-4ba2-8900-94aa3877ebe7","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:43.757572048Z {"level":30,"time":1797926743757,"service":"document.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","destination":"c01.work","eventKey":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb:2","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:45.806408517Z {"level":30,"time":1797926745806,"service":"document.js","jobId":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb","correlationId":"test-8a08270f-0ddd-4c2f-a25b-d69ed571d3b8","destination":"c01.dlq","eventKey":"d6d6fa5a-8bf4-4c9a-89ba-042cda3875eb:3","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:45.981854142Z {"level":30,"time":1797926745981,"service":"document.js","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:46.017523655Z {"level":30,"time":1797926746017,"service":"document.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","destination":"c01.work","eventKey":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:46.113152862Z {"level":30,"time":1797926746112,"service":"document.js","correlationId":"a5a1e36f-954d-400d-8e95-56317f316905","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:46.329242401Z {"level":30,"time":1797926746328,"service":"document.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","destination":"c01.work","eventKey":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef:1","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:46.554476953Z {"level":30,"time":1797926746554,"service":"document.js","correlationId":"6476ee6d-12c9-4264-9909-5f172b730dcc","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:46.947979725Z {"level":30,"time":1797926746947,"service":"document.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","destination":"c01.work","eventKey":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef:2","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:47.057034996Z {"level":30,"time":1797926747056,"service":"document.js","jobId":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef","correlationId":"test-b5bab6e8-cdd3-42a8-a8f7-4fd94d17cc75","destination":"c01.dlq","eventKey":"e6e7fd8b-200d-4549-ab65-a58bda3f2cef:3","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:48.474581659Z {"level":30,"time":1797926748474,"service":"document.js","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:48.488333301Z {"level":30,"time":1797926748488,"service":"document.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","destination":"c01.work","eventKey":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:49.248517827Z {"level":30,"time":1797926749248,"service":"document.js","correlationId":"85c907f5-fa6b-4638-9689-e229cbc47294","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:49.651271451Z {"level":30,"time":1797926749651,"service":"document.js","correlationId":"ae1d9b18-92dc-4078-bfff-610ad44862f1","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:51.863470812Z {"level":30,"time":1797926751863,"service":"document.js","jobId":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e","correlationId":"test-a9ca0253-b664-4458-a9cb-480c87723310","destination":"c01.work","eventKey":"c13f050c-a274-419c-bef2-8b3ac7e1ca1e:1","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:52.382461163Z {"level":30,"time":1797926752382,"service":"document.js","correlationId":"3f912563-97da-4b22-9dc4-a6f0a3c810f6","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:52.825913566Z {"level":30,"time":1797926752825,"service":"document.js","correlationId":"ad726d9e-a387-49c4-998f-9bc34fba5877","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:05:53.980084138Z {"level":30,"time":1797926753979,"service":"document.js","correlationId":"test-f2bbb1ea-865e-43c6-956c-3158703aa056","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:05:53.988863783Z {"level":30,"time":1797926753988,"service":"document.js","jobId":"abdd66cd-e0c6-4899-b379-80ba5cdcd1c2","correlationId":"test-f2bbb1ea-865e-43c6-956c-3158703aa056","destination":"c01.work","eventKey":"abdd66cd-e0c6-4899-b379-80ba5cdcd1c2:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:05:55.127573725Z {"level":30,"time":1797926755126,"service":"document.js","port":3000,"msg":"document listening"}
+document-1  | 2026-12-22T08:05:55.128934030Z {"level":40,"time":1797926755128,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:05:55.611170623Z {"level":30,"time":1797926755610,"service":"document.js","correlationId":"7175947c-b16c-4963-910a-e773495bf117","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:55.879160673Z {"level":30,"time":1797926755878,"service":"document.js","correlationId":"7e931052-0de2-45ae-93e7-0bf891573804","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:56.092362922Z {"level":30,"time":1797926756092,"service":"document.js","correlationId":"9b894e4e-748f-4d50-bb4a-71ddd377b1d5","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:56.131707656Z {"level":40,"time":1797926756131,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:05:56.310943081Z {"level":30,"time":1797926756310,"service":"document.js","correlationId":"83531931-229d-49ad-9c14-6b1765a1ee5e","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:56.528409988Z {"level":30,"time":1797926756528,"service":"document.js","correlationId":"233be28d-ff25-4b7b-806c-a0ce527ac394","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:56.738295659Z {"level":30,"time":1797926756737,"service":"document.js","correlationId":"0033e3dc-aea7-4dc7-a640-86a3b2e195b9","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:56.959889381Z {"level":30,"time":1797926756959,"service":"document.js","correlationId":"da5c01b5-1782-4292-bf4b-a3ff59bcbf63","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:57.133373814Z {"level":40,"time":1797926757133,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:05:57.176891886Z {"level":30,"time":1797926757176,"service":"document.js","correlationId":"97c8fd84-d859-4b68-b302-f1bcfb7f20d4","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:57.392268326Z {"level":30,"time":1797926757392,"service":"document.js","correlationId":"5aade925-fcbf-4b7f-8e3d-322679c15990","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:57.608456032Z {"level":30,"time":1797926757608,"service":"document.js","correlationId":"26f6bdff-4392-47c2-b883-027c789e769e","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:57.826382777Z {"level":30,"time":1797926757826,"service":"document.js","correlationId":"3181edc8-7b6d-4825-94c4-f7c29c1213b2","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:58.041725471Z {"level":30,"time":1797926758041,"service":"document.js","correlationId":"1f53fbb7-dec9-4458-ad3f-857c55a07924","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:58.134803999Z {"level":40,"time":1797926758134,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:05:58.261400173Z {"level":30,"time":1797926758261,"service":"document.js","correlationId":"46a44609-2f2a-45a3-9726-4e4d8486474e","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:58.481161128Z {"level":30,"time":1797926758480,"service":"document.js","correlationId":"58202a2d-e124-4502-bd23-db9426593c18","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:58.697640611Z {"level":30,"time":1797926758697,"service":"document.js","correlationId":"aec9dc9e-d666-4196-a3a1-774709e1bd86","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:58.724553408Z {"level":30,"time":1797926758724,"service":"document.js","correlationId":"d2b6a430-d4c4-4330-af71-0be428948464","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:58.904432301Z {"level":30,"time":1797926758904,"service":"document.js","correlationId":"1308b0c0-8ffd-45c9-80cf-2356c034f089","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:59.123060661Z {"level":30,"time":1797926759122,"service":"document.js","correlationId":"abeefb65-7caa-49e9-b8d4-5c58a8f14fc4","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:59.136715468Z {"level":40,"time":1797926759136,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:05:59.342499296Z {"level":30,"time":1797926759342,"service":"document.js","correlationId":"21e48951-ab7a-4d14-91ba-f3d591ff92aa","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:59.547972216Z {"level":30,"time":1797926759547,"service":"document.js","correlationId":"68e6832f-0dbf-4103-8c88-019e2c79a4c2","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:59.731809217Z {"level":30,"time":1797926759731,"service":"document.js","correlationId":"a0140691-b7b0-4391-8b34-445996b987c2","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:59.764833215Z {"level":30,"time":1797926759764,"service":"document.js","correlationId":"8c22554d-1f52-4799-b7f2-c7c993824938","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:05:59.970427439Z {"level":30,"time":1797926759970,"service":"document.js","correlationId":"061a24a0-aeb1-438b-b876-bdf03583bbed","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:00.189875088Z {"level":30,"time":1797926760189,"service":"document.js","correlationId":"4146ed86-9e11-4460-83fd-b69d8aec46a3","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:00.411610671Z {"level":30,"time":1797926760411,"service":"document.js","correlationId":"1e4f95a8-f9ce-4c9a-bc1e-082271377790","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:06:00.815909065Z {"level":40,"time":1797926760815,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:01.818254131Z {"level":40,"time":1797926761817,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:01.834484515Z {"level":30,"time":1797926761834,"service":"document.js","correlationId":"c5604ecc-0637-420f-bcbb-62897d9e4ce0","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:02.469094798Z {"level":30,"time":1797926762468,"service":"document.js","correlationId":"ba0ef5e1-460e-45ba-b981-7af62af3ee0f","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:02.682087035Z {"level":30,"time":1797926762681,"service":"document.js","correlationId":"6c62ffcc-8885-4719-ad2e-2f69b703e5de","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:02.819995012Z {"level":40,"time":1797926762819,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:02.890633764Z {"level":30,"time":1797926762890,"service":"document.js","correlationId":"ad09eef0-543e-4091-afd9-ed4ee9fae28d","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:03.094934546Z {"level":30,"time":1797926763094,"service":"document.js","correlationId":"1e1fc1a5-875b-4633-9049-6c6b84b83ea2","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:03.312674053Z {"level":30,"time":1797926763312,"service":"document.js","correlationId":"272508d1-acb7-4b79-82a8-464ce999673b","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:03.531787803Z {"level":30,"time":1797926763531,"service":"document.js","correlationId":"59ebbad9-2b5d-446d-999a-2dccdec79692","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:03.748558768Z {"level":30,"time":1797926763748,"service":"document.js","correlationId":"5fb8e754-cc4e-4f4d-b3ec-3f94b75644d1","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:03.821539831Z {"level":40,"time":1797926763821,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:03.968492407Z {"level":30,"time":1797926763968,"service":"document.js","correlationId":"0344bbc6-1a60-4416-85ed-7dd0fe433ec3","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:04.183030723Z {"level":30,"time":1797926764182,"service":"document.js","correlationId":"65f1ea1c-7fd4-4177-a908-5079adf28094","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:04.386939070Z {"level":30,"time":1797926764386,"service":"document.js","correlationId":"571c5919-853a-4a66-be74-085cdf8b7f06","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:04.591813805Z {"level":30,"time":1797926764591,"service":"document.js","correlationId":"7e08b5de-7c83-49ae-85f9-2771d2fdd282","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:04.807824376Z {"level":30,"time":1797926764807,"service":"document.js","correlationId":"6fd26945-6bf6-4ba6-9b33-cef2dc27a5ff","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:04.823707691Z {"level":40,"time":1797926764823,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:04.833929835Z {"level":30,"time":1797926764833,"service":"document.js","correlationId":"2869c2b6-2866-4867-bb76-22a9be157f9b","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:04.942683351Z {"level":30,"time":1797926764942,"service":"document.js","correlationId":"131118c2-d369-49a0-b639-506e0ddf7a31","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:05.012762270Z {"level":30,"time":1797926765012,"service":"document.js","correlationId":"aa8c53a8-26f0-40b7-aa63-9ea1982b5e84","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:05.229564628Z {"level":30,"time":1797926765229,"service":"document.js","correlationId":"aa9b38b5-4d81-482c-8eee-c8fabfbff340","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:05.444442121Z {"level":30,"time":1797926765444,"service":"document.js","correlationId":"4fb07e8f-6d98-4de0-bcc3-65c1cbe31f30","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:05.653508252Z {"level":30,"time":1797926765653,"service":"document.js","correlationId":"a4dcce97-412b-4f18-b571-09af42776385","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:05.825000582Z {"level":40,"time":1797926765824,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:05.867450845Z {"level":30,"time":1797926765867,"service":"document.js","correlationId":"3b9d51bf-4472-48bb-8ed7-a7ee3f24fa86","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:06.074100447Z {"level":30,"time":1797926766073,"service":"document.js","correlationId":"93d1baa0-0011-440d-b8bc-f1dede950a2e","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:06.286004306Z {"level":30,"time":1797926766285,"service":"document.js","correlationId":"3f89f1ef-050d-4f3a-8d34-c58d1464594e","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:06.503216318Z {"level":30,"time":1797926766502,"service":"document.js","correlationId":"adff7a5c-43e7-4fff-baba-8df88df9f2fe","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:06.718137932Z {"level":30,"time":1797926766717,"service":"document.js","correlationId":"81cb6eeb-c28d-4341-b830-8c3802646e19","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:06.923063421Z {"level":30,"time":1797926766922,"service":"document.js","correlationId":"0a59ccbd-cf7d-42da-bbb5-b9c48b4d61e6","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:06:07.964638166Z {"level":30,"time":1797926767964,"service":"document.js","correlationId":"e660713d-9929-4f2d-9877-27d0fb4c5bce","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:06:08.072752106Z {"level":30,"time":1797926768072,"service":"document.js","correlationId":"c2e4ebb1-f05e-432b-89c8-0da238713e0a","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:06:09.850370926Z {"level":40,"time":1797926769850,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:10.850989441Z {"level":40,"time":1797926770850,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.3:5672","stack":"Error: connect ECONNREFUSED 192.168.80.3:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.3","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:11.102536121Z {"level":30,"time":1797926771102,"service":"document.js","correlationId":"173437ab-e001-4133-9cf9-ec80b37c4811","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:11.202104687Z {"level":30,"time":1797926771201,"service":"document.js","correlationId":"d9bfa231-209f-4e85-b2de-b2b150429b17","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:11.225438357Z {"level":30,"time":1797926771225,"service":"document.js","correlationId":"test-cea92562-c927-4690-8ae8-2ac6e21e3a7e","method":"POST","path":"/api/documents/process","status":202,"msg":"request"}
+document-1  | 2026-12-22T08:06:12.339363398Z {"level":30,"time":1797926772338,"service":"document.js","port":3000,"msg":"document listening"}
+document-1  | 2026-12-22T08:06:12.340725849Z {"level":40,"time":1797926772340,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.4:5672","stack":"Error: connect ECONNREFUSED 192.168.80.4:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.4","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:13.343287058Z {"level":40,"time":1797926773343,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.4:5672","stack":"Error: connect ECONNREFUSED 192.168.80.4:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.4","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:14.344628902Z {"level":40,"time":1797926774344,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.4:5672","stack":"Error: connect ECONNREFUSED 192.168.80.4:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.4","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:14.355313036Z {"level":30,"time":1797926774354,"service":"document.js","correlationId":"825142c5-3a34-4023-96fe-1ca1aa674adb","method":"GET","path":"/ready","status":503,"msg":"request"}
+document-1  | 2026-12-22T08:06:15.347636905Z {"level":40,"time":1797926775347,"service":"document.js","err":{"type":"Error","message":"connect ECONNREFUSED 192.168.80.4:5672","stack":"Error: connect ECONNREFUSED 192.168.80.4:5672\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:2083:16)","errno":-111,"code":"ECONNREFUSED","syscall":"connect","address":"192.168.80.4","port":5672},"msg":"relay reconnecting"}
+document-1  | 2026-12-22T08:06:16.420636439Z {"level":30,"time":1797926776420,"service":"document.js","jobId":"c545ec3b-2d85-41c9-ad0d-25ef66eff018","correlationId":"test-cea92562-c927-4690-8ae8-2ac6e21e3a7e","destination":"c01.work","eventKey":"c545ec3b-2d85-41c9-ad0d-25ef66eff018:0","msg":"outbox_confirmed"}
+document-1  | 2026-12-22T08:06:16.870488489Z {"level":30,"time":1797926776870,"service":"document.js","correlationId":"db8c51f3-6cb5-4907-87ee-f9338e5291de","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:06:17.467257184Z {"level":30,"time":1797926777466,"service":"document.js","correlationId":"6505e527-d4ed-4b19-95e4-b5f9130a34bb","method":"GET","path":"/ready","status":200,"msg":"request"}
+document-1  | 2026-12-22T08:06:18.954592564Z {"level":30,"time":1797926778954,"service":"document.js","correlationId":"e27c06ca-4fa9-45cc-b69d-cdad1404947e","method":"GET","path":"/api/jobs/ec2e5711-8e4f-4e18-9b3f-e547fbe71d43","status":404,"msg":"request"}
+document-1  | 2026-12-22T08:06:19.980203522Z {"level":30,"time":1797926779979,"service":"document.js","correlationId":"04d3dd20-c1fe-43eb-9d42-d9f439f8625f","method":"GET","path":"/ready","status":200,"msg":"request"}
