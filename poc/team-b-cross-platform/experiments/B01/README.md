@@ -47,8 +47,8 @@ Status: Done (Desktop & Web MFE measured)
 - `evidence/b01_lcp_desktop.json`
 - `evidence/b01_lcp_mobile.json`
 - `evidence/ADR-B01-framework.md`
-- `evidence/b01_mfe_responsive_i18n.png` *(chụp bổ sung nếu chưa có)*
-- `evidence/b01_mfe_fault_isolation.png` *(chụp bổ sung nếu chưa có)*
+- `evidence/b01_mfe_responsive_i18n.png`
+- `evidence/b01_mfe_fault_isolation.png`
 
 ## Limitations / blockers
 - **Mobile LCP (SLO-06):** Kết quả Mobile (`2813 ms`) vượt ngưỡng `2500 ms` trên cấu hình PoC cục bộ (`minify: false`). Khắc phục ở giai đoạn production bằng cách bật `minify`, nén gzip/brotli, và chỉ tải `remote-reader` khi người dùng mở tài liệu.
