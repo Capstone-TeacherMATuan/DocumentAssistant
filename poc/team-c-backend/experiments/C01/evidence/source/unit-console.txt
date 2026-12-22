@@ -1,0 +1,5 @@
+
+> c01-backend-reliability-poc@0.1.0 test
+> vitest run tests/unit.test.ts --reporter=json --outputFile=evidence/vitest-unit.json
+
+JSON report written to <SOURCE_ROOT>/evidence/vitest-unit.json

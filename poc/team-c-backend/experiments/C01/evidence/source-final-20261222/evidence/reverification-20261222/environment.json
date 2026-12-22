@@ -1,0 +1,119 @@
+{
+  "gateway": {
+    "id": "6e0c6202b5ea05ec21d090b2d76abd5f1babca4e7bb12c3733dd57d91fdfd655",
+    "name": "/c01-reverify-20261222-gateway-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:14:15.384020541Z",
+    "finishedAt": "2026-12-22T07:14:15.10514991Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "6e0c6202b5ea",
+    "image": "sha256:beb071d6c599fb1e9d9c17aacd08dd928532b72a16ba4333937697806b207fa6",
+    "mounts": [],
+    "configuration": []
+  },
+  "document": {
+    "id": "73524f3787f4bdde87262681cf2ca46abb4226ba20b1eee74a6168f540a584c2",
+    "name": "/c01-reverify-20261222-document-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:14:15.620890085Z",
+    "finishedAt": "2026-12-22T07:14:15.118449252Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "73524f3787f4",
+    "image": "sha256:e3a9754275602177a4e3adc3400daa715d093d8a860ec66facc9178629180fd0",
+    "mounts": [],
+    "configuration": [
+      "TEST_HOOKS=true",
+      "MAX_ATTEMPTS=3",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "RETRY_BASE_MS=300"
+    ]
+  },
+  "worker": {
+    "id": "f63a1f575b96c09b213e1ab47e397b3805fd402ba2cff521659bdd7cbef2a370",
+    "name": "/c01-reverify-20261222-worker-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:14:14.140193952Z",
+    "finishedAt": "2026-12-22T07:14:05.2340215Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "f63a1f575b96",
+    "image": "sha256:9fc77ce34790190cfcf9f0dcda040ecbe2ae0c50a11b32c376c20846497c9667",
+    "mounts": [],
+    "configuration": [
+      "TEST_HOOKS=true",
+      "MAX_ATTEMPTS=3",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "RETRY_BASE_MS=300"
+    ]
+  },
+  "postgres": {
+    "id": "435c5bcf730a670fb82d25a8a144347d2a6cf418b5a90e7f514b0b28fe4037f7",
+    "name": "/c01-reverify-20261222-postgres-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:14:07.580613515Z",
+    "finishedAt": "2026-12-22T07:14:07.100067563Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "435c5bcf730a",
+    "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "mounts": [
+      {
+        "name": "c01-reverify-20261222_postgres-data",
+        "destination": "/var/lib/postgresql/data",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "rabbitmq": {
+    "id": "89a816e58607eb006a03b2ccb9fb046b48874081f29d3245d5b9620442c2ba7b",
+    "name": "/c01-reverify-20261222-rabbitmq-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:14:08.113156505Z",
+    "finishedAt": "2026-12-22T07:14:06.454379563Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "rabbitmq",
+    "image": "sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20",
+    "mounts": [
+      {
+        "name": "c01-reverify-20261222_rabbit-data",
+        "destination": "/var/lib/rabbitmq",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "runtimeVersions": {
+    "node": "v24.24.0",
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "rabbitmq": "4.2.9"
+  }
+}

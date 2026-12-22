@@ -1,0 +1,139 @@
+[
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 14:16:35 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "fa6340e66dd9",
+    "Image": "documentassistant-c01-test-document",
+    "Labels": "com.docker.compose.config-hash=d7603f097f57f4dc5213e0a423309cc9a68a9828170b35000ea43cd7a5ff56cb,com.docker.compose.container-number=1,com.docker.compose.depends_on=migrate:service_completed_successfully:false,rabbitmq:service_healthy:false,com.docker.compose.image=sha256:a36b13f06f7fa0601a9e0db579447dd9eb1cc0e5eefa1133daefd61ba858e8ac,com.docker.compose.project=documentassistant-c01-test,com.docker.compose.project.working_dir=<TARGET_ROOT>,com.docker.compose.service=document,desktop.docker.io/ports.scheme=v2,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=<TARGET_ROOT>\\compose.yaml,<TARGET_ROOT>\\compose.test.yaml,com.docker.compose.version=5.0.2",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-c01-test-document-1",
+    "Names": "documentassistant-c01-test-document-1",
+    "Networks": "documentassistant-c01-test_default",
+    "Ports": "",
+    "Project": "documentassistant-c01-test",
+    "Publishers": [],
+    "RunningFor": "About a minute ago",
+    "Service": "document",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 24 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 14:16:35 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "ed74283a49d5",
+    "Image": "documentassistant-c01-test-gateway",
+    "Labels": "com.docker.compose.config-hash=d1077ef611cd6c2dbc93b9c4936e6e78a914c6bf2a0ef8e77696f7b85814bd9a,com.docker.compose.container-number=1,com.docker.compose.depends_on=document:service_healthy:false,com.docker.compose.image=sha256:0261aa7cf90c0992fbb9f54d31c25e1525c2a905ec05c9be23071899cd961229,com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=<TARGET_ROOT>,com.docker.compose.version=5.0.2,com.docker.compose.project=documentassistant-c01-test,com.docker.compose.project.config_files=<TARGET_ROOT>\\compose.yaml,<TARGET_ROOT>\\compose.test.yaml,com.docker.compose.service=gateway,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/3000/tcp=127.0.0.1:28080",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-c01-test-gateway-1",
+    "Names": "documentassistant-c01-test-gateway-1",
+    "Networks": "documentassistant-c01-test_default",
+    "Ports": "127.0.0.1:28080->3000/tcp",
+    "Project": "documentassistant-c01-test",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 3000,
+        "PublishedPort": 28080,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "About a minute ago",
+    "Service": "gateway",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up About a minute (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 14:16:34 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "acf03f1fc3ac",
+    "Image": "postgres:17-bookworm",
+    "Labels": "com.docker.compose.image=sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8,com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=<TARGET_ROOT>,com.docker.compose.service=postgres,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/5432/tcp=127.0.0.1:57432,com.docker.compose.config-hash=fabe714d1a6955723e703d099a7833a34d94bb33dd97b177fb51c62cc3092079,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.project=documentassistant-c01-test,com.docker.compose.project.config_files=<TARGET_ROOT>\\compose.yaml,<TARGET_ROOT>\\compose.test.yaml,com.docker.compose.version=5.0.2",
+    "LocalVolumes": "1",
+    "Mounts": "documentassist…",
+    "Name": "documentassistant-c01-test-postgres-1",
+    "Names": "documentassistant-c01-test-postgres-1",
+    "Networks": "documentassistant-c01-test_default",
+    "Ports": "127.0.0.1:57432->5432/tcp",
+    "Project": "documentassistant-c01-test",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 5432,
+        "PublishedPort": 57432,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "About a minute ago",
+    "Service": "postgres",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 24 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 14:17:40 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "2b52b9373031",
+    "Image": "rabbitmq:4.2-management",
+    "Labels": "desktop.docker.io/ports.scheme=v2,com.docker.compose.config-hash=55950dbe756368293f615744bc4df737b87ee89950d5e4b1f53883f14f0c5553,com.docker.compose.depends_on=,com.docker.compose.service=rabbitmq,com.docker.compose.version=5.0.2,com.docker.compose.image=sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20,desktop.docker.io/ports/15672/tcp=127.0.0.1:17672,desktop.docker.io/ports/5672/tcp=127.0.0.1:57772,com.docker.compose.container-number=1,com.docker.compose.project=documentassistant-c01-test,com.docker.compose.project.config_files=<TARGET_ROOT>\\compose.yaml,<TARGET_ROOT>\\compose.test.yaml,com.docker.compose.project.working_dir=<TARGET_ROOT>,com.docker.compose.oneoff=False,com.docker.compose.replace=rabbitmq-1,org.opencontainers.image.version=24.04",
+    "LocalVolumes": "1",
+    "Mounts": "documentassist…",
+    "Name": "documentassistant-c01-test-rabbitmq-1",
+    "Names": "documentassistant-c01-test-rabbitmq-1",
+    "Networks": "documentassistant-c01-test_default",
+    "Ports": "127.0.0.1:57772->5672/tcp, 127.0.0.1:17672->15672/tcp",
+    "Project": "documentassistant-c01-test",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 5672,
+        "PublishedPort": 57772,
+        "Protocol": "tcp"
+      },
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 15672,
+        "PublishedPort": 17672,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "45 seconds ago",
+    "Service": "rabbitmq",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 24 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 14:16:35 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "4c97238622f3",
+    "Image": "documentassistant-c01-test-worker",
+    "Labels": "com.docker.compose.project=documentassistant-c01-test,com.docker.compose.project.config_files=<TARGET_ROOT>\\compose.yaml,<TARGET_ROOT>\\compose.test.yaml,com.docker.compose.service=worker,com.docker.compose.config-hash=8e9fb931baca2fe0a1646900ab13f13f36cbff24c4fb39e10e0422069bbdce8b,com.docker.compose.image=sha256:251778b7d8484759dc2dd711ffc69bf4c5724f02e2bfae5ba85f4be33bf2f35d,com.docker.compose.project.working_dir=<TARGET_ROOT>,com.docker.compose.version=5.0.2,desktop.docker.io/ports.scheme=v2,com.docker.compose.container-number=1,com.docker.compose.depends_on=migrate:service_completed_successfully:false,rabbitmq:service_healthy:false,com.docker.compose.oneoff=False",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-c01-test-worker-1",
+    "Names": "documentassistant-c01-test-worker-1",
+    "Networks": "documentassistant-c01-test_default",
+    "Ports": "",
+    "Project": "documentassistant-c01-test",
+    "Publishers": [],
+    "RunningFor": "About a minute ago",
+    "Service": "worker",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 18 seconds (healthy)"
+  }
+]

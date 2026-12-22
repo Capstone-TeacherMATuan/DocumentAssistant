@@ -1,0 +1,132 @@
+ Image documentassistant-c01-migrate Building 
+ Image documentassistant-c01-document Building 
+ Image documentassistant-c01-worker Building 
+ Image documentassistant-c01-gateway Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.10kB done
+#1 DONE 0.0s
+
+#2 [worker internal] load build definition from Dockerfile
+#2 transferring dockerfile: 566B 0.0s done
+#2 DONE 0.1s
+
+#3 [document internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 1.4s
+
+#4 [gateway internal] load .dockerignore
+#4 transferring context: 115B done
+#4 DONE 0.0s
+
+#5 [worker build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#5 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#5 DONE 0.0s
+
+#6 [migrate internal] load build context
+#6 transferring context: 136.93kB 0.1s done
+#6 transferring context: 136.93kB 0.1s done
+#6 DONE 0.1s
+
+#7 [worker build 3/8] COPY package*.json ./
+#7 CACHED
+
+#8 [worker build 4/8] RUN npm ci
+#8 CACHED
+
+#9 [worker build 2/8] WORKDIR /app
+#9 CACHED
+
+#10 [gateway build 5/8] COPY tsconfig.json ./
+#10 CACHED
+
+#11 [gateway build 6/8] COPY src ./src
+#11 DONE 0.0s
+
+#12 [migrate build 7/8] COPY migrations ./migrations
+#12 DONE 0.0s
+
+#13 [migrate build 8/8] RUN npm run build && npm prune --omit=dev
+#13 0.415 
+#13 0.415 > c01-backend-reliability-poc@0.1.0 build
+#13 0.415 > tsc -p tsconfig.json
+#13 0.415 
+#13 5.769 
+#13 5.769 removed 61 packages, and audited 105 packages in 4s
+#13 5.769 
+#13 5.770 33 packages are looking for funding
+#13 5.770   run `npm fund` for details
+#13 5.771 
+#13 5.771 found 0 vulnerabilities
+#13 5.772 npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+#13 5.772 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#13 5.772 npm warn install-scripts
+#13 5.772 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#13 DONE 5.8s
+
+#14 [gateway stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#14 CACHED
+
+#15 [worker stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#15 DONE 0.0s
+
+#16 [worker stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#16 DONE 0.1s
+
+#17 [gateway stage-1 6/6] COPY --chown=node:node package.json ./
+#17 DONE 0.1s
+
+#18 [gateway] exporting to image
+#18 exporting layers 0.1s done
+#18 exporting manifest sha256:65878d804dea78229da62260ce8a2766dee99346f7339afeeec2e6417f841d05 0.0s done
+#18 exporting config sha256:b5aea9358907fb8c036b13488508c77baa57affd96c43399ffc6c976ff982723 0.1s done
+#18 exporting attestation manifest sha256:8d98de56e112cb118903b679f6d5d7c94a14ced31666f9978ba257f1ca6f3de4
+#18 exporting attestation manifest sha256:8d98de56e112cb118903b679f6d5d7c94a14ced31666f9978ba257f1ca6f3de4 0.1s done
+#18 exporting manifest list sha256:9dc14a6eebb5e9df65e3887a2ae7fb80aeb255d5776694a8f71467f340796851 0.1s done
+#18 naming to docker.io/library/documentassistant-c01-gateway:latest 0.0s done
+#18 unpacking to docker.io/library/documentassistant-c01-gateway:latest 0.1s done
+#18 DONE 0.6s
+
+#19 [document] exporting to image
+#19 exporting layers 0.1s done
+#19 exporting manifest sha256:e233b58b28eda8b77c744656487d72f8d9a6de4b177f0d6e21e180b278492676 0.1s done
+#19 exporting config sha256:4358a7e4fb1598b3997099dbac54f2ac8db31a3cf928318b895494905e06d01d 0.1s done
+#19 exporting attestation manifest sha256:f16ede1729ee4984fb793bf7c640e41767c4fbc8dfb20ef6bb3104f4a1554055 0.1s done
+#19 exporting manifest list sha256:391ede013c37d93710bbe4a917652e261ec011bd56a0f799b5625c651d34c03b 0.1s done
+#19 naming to docker.io/library/documentassistant-c01-document:latest 0.0s done
+#19 unpacking to docker.io/library/documentassistant-c01-document:latest 0.1s done
+#19 DONE 0.6s
+
+#20 [worker] exporting to image
+#20 exporting layers 0.1s done
+#20 exporting manifest sha256:b223bc806df58ad6af24ccdc156f9ecefc1a05e7d04981ff6909a904bc101748 0.0s done
+#20 exporting config sha256:f18b6f814fd7ece79fa52a669c5cfa7a23620d1b1cc056f1751f4e8f15a9e7f4 0.1s done
+#20 exporting attestation manifest sha256:1dc2f89d5e348fbf87aacc7b9bfae94831595e3b60e69762a0cf92f42cdea03d 0.1s done
+#20 exporting manifest list sha256:85b973ceec7e1474997b9042eff7ea1290939370be9fb408ae195b7f112d2aff 0.1s done
+#20 naming to docker.io/library/documentassistant-c01-worker:latest 0.0s done
+#20 unpacking to docker.io/library/documentassistant-c01-worker:latest 0.1s done
+#20 DONE 0.6s
+
+#21 [migrate] exporting to image
+#21 exporting layers 0.2s done
+#21 exporting manifest sha256:22fc58a024dbf7e76c3451cdb028e20fd843927a76dd03f865e96c7bf330ef82 0.1s done
+#21 exporting config sha256:46668995c72a386a92bbc24dc7923fe945c02c5b5dfedd80437502ea30b31883 0.1s done
+#21 exporting attestation manifest sha256:6a056ca5730f43edb416fe2e4b45e093739215274611289edb49de6c9d05375a 0.1s done
+#21 exporting manifest list sha256:2216756250b2e36b6889ca3b1a4c66f879241d5dba8fbb31c2650ec7bc48b75f 0.1s done
+#21 naming to docker.io/library/documentassistant-c01-migrate:latest 0.0s done
+#21 unpacking to docker.io/library/documentassistant-c01-migrate:latest 0.1s done
+#21 DONE 0.7s
+
+#22 [worker] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [migrate] resolving provenance for metadata file
+#23 DONE 0.0s
+
+#24 [gateway] resolving provenance for metadata file
+#24 DONE 0.1s
+
+#25 [document] resolving provenance for metadata file
+#25 DONE 0.1s
+ Image documentassistant-c01-worker Built 
+ Image documentassistant-c01-document Built 
+ Image documentassistant-c01-gateway Built 
+ Image documentassistant-c01-migrate Built 

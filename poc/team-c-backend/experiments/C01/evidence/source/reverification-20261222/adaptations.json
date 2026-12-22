@@ -1,0 +1,10 @@
+{
+  "project": "c01-reverify-20261222",
+  "overrides": "evidence/reverification-20261222/compose.override.yaml",
+  "changes": [
+    "Compose project name and extra isolated-port override only",
+    "Evidence destinations only"
+  ],
+  "originalTestHash": "86c68946029e15d8938f9e72e908b5573892cae04f88ddb38d3873bb271e7dff",
+  "copiedTestHash": "7e5322929bf22a1c9cf2fa566d8c0b6f2dbfa117f731e19d58afb111e72e546b"
+}

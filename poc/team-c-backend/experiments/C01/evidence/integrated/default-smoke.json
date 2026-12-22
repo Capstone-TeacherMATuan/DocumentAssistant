@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-12-22T07:16:22.634Z",
+  "ready": true,
+  "accepted": {
+    "jobId": "d82c6371-e861-4d3f-9110-ad8206f830fd",
+    "status": "pending",
+    "correlationId": "default-smoke-e0add717-ce9d-4567-89d0-d435e9f2fd88"
+  },
+  "job": {
+    "jobId": "d82c6371-e861-4d3f-9110-ad8206f830fd",
+    "status": "completed",
+    "attempts": 1,
+    "maxAttempts": 3,
+    "lastError": null,
+    "correlationId": "default-smoke-e0add717-ce9d-4567-89d0-d435e9f2fd88",
+    "createdAt": "2026-12-22 07:16:22.460235+00",
+    "updatedAt": "2026-12-22 07:16:22.503668+00"
+  },
+  "result": {
+    "jobId": "d82c6371-e861-4d3f-9110-ad8206f830fd",
+    "result": {
+      "name": "default.txt",
+      "bytes": 25,
+      "lines": 1,
+      "words": 3,
+      "sha256": "b372110f0ba27830964e40d81ebc5069a2c80e2104d3b33ceafd481b468024f1",
+      "characters": 25
+    }
+  },
+  "disabledHookError": {
+    "error": {
+      "code": "TEST_HOOK_DISABLED",
+      "message": "Test hooks are disabled",
+      "correlationId": "default-smoke-e0add717-ce9d-4567-89d0-d435e9f2fd88"
+    }
+  }
+}

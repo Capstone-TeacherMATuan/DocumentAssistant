@@ -1,0 +1,25 @@
+
+> c01-backend-reliability-poc@0.1.0 test:integration
+> vitest run tests/integration.test.ts --reporter=verbose --reporter=json --outputFile=experiments/C01/evidence/target-20261222-consolidation-02/integration.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC01/TC08 normal processing, gateway routing and end-to-end trace 431ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 concurrent idempotency and conflicting reuse 319ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 duplicate broker delivery suppresses business side effects 264ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02 crash before result commit redelivers and recovers 2179ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC03 crash after commit before ACK suppresses redelivery 2358ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC04 timeout cancels processing and retries only to the limit 7422ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC05/TC06 repeated failures stop at limit and reach actual DLQ 2562ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC07 external SIGKILL during processing recovers after worker restart 6527ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 durable queued job survives RabbitMQ and Document Service restart 20589ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 PostgreSQL restart retains pending job and outbox 11857ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > validates API errors and serves OpenAPI 41ms
+
+ Test Files  1 passed (1)
+      Tests  11 passed (11)
+   Start at  14:30:30
+   Duration  57.41s (transform 63ms, setup 0ms, import 251ms, tests 56.80s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/evidence/target-20261222-consolidation-02/integration.json

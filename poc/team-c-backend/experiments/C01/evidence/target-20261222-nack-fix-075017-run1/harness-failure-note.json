@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-12-22T07:58:57.046Z",
+  "status": "FAIL",
+  "scope": "Verification harness service selection",
+  "unitPassed": 8,
+  "integrationPassed": 11,
+  "integrationFailed": 8,
+  "reason": "compose ps -a -q worker includes retained one-off peer containers. Legacy helper asserted exactly one ID, so probe setup/cleanup failed. Updated helper inspects labels and selects only the regular service; no application change was needed.",
+  "resolution": "Preserve this entire failed run and rerun all verification in a fresh project."
+}

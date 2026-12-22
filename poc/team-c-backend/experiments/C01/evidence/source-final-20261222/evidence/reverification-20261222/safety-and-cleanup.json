@@ -1,0 +1,529 @@
+{
+  "recordedAt": "2026-12-22T07:17:59.950Z",
+  "protectedFiles": [
+    {
+      "path": "src/broker.ts",
+      "before": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+      "after": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+      "unchanged": true
+    },
+    {
+      "path": "src/config.ts",
+      "before": "9137a7e9b811c42ecd68a8c915a03a195f16ed4bca8ea7bbdfaf1ef3f1b67825",
+      "after": "9137a7e9b811c42ecd68a8c915a03a195f16ed4bca8ea7bbdfaf1ef3f1b67825",
+      "unchanged": true
+    },
+    {
+      "path": "src/db.ts",
+      "before": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+      "after": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+      "unchanged": true
+    },
+    {
+      "path": "src/document.ts",
+      "before": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+      "after": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+      "unchanged": true
+    },
+    {
+      "path": "src/gateway.ts",
+      "before": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+      "after": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+      "unchanged": true
+    },
+    {
+      "path": "src/http.ts",
+      "before": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+      "after": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+      "unchanged": true
+    },
+    {
+      "path": "src/migrate.ts",
+      "before": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+      "after": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+      "unchanged": true
+    },
+    {
+      "path": "src/openapi.ts",
+      "before": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+      "after": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+      "unchanged": true
+    },
+    {
+      "path": "src/outbox.ts",
+      "before": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+      "after": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+      "unchanged": true
+    },
+    {
+      "path": "src/processing.ts",
+      "before": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+      "after": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+      "unchanged": true
+    },
+    {
+      "path": "src/worker.ts",
+      "before": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+      "after": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+      "unchanged": true
+    },
+    {
+      "path": "tests/integration.test.ts",
+      "before": "86c68946029e15d8938f9e72e908b5573892cae04f88ddb38d3873bb271e7dff",
+      "after": "86c68946029e15d8938f9e72e908b5573892cae04f88ddb38d3873bb271e7dff",
+      "unchanged": true
+    },
+    {
+      "path": "tests/unit.test.ts",
+      "before": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+      "after": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+      "unchanged": true
+    },
+    {
+      "path": "migrations/001_initial.sql",
+      "before": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+      "after": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+      "unchanged": true
+    },
+    {
+      "path": "compose.yaml",
+      "before": "eedb93ba64e5bcddf394f12e42c6fed84b1837f81927b9ade89dff017f6289d1",
+      "after": "eedb93ba64e5bcddf394f12e42c6fed84b1837f81927b9ade89dff017f6289d1",
+      "unchanged": true
+    },
+    {
+      "path": "compose.test.yaml",
+      "before": "b2bc4e23031e545aa44fad504392966c27a7836ffb54f87263c08cceee7bb889",
+      "after": "b2bc4e23031e545aa44fad504392966c27a7836ffb54f87263c08cceee7bb889",
+      "unchanged": true
+    },
+    {
+      "path": ".env.example",
+      "before": "39be3321924fc0217b2db8fdc82623b54243d00bd46e548e9faf91360cd41598",
+      "after": "39be3321924fc0217b2db8fdc82623b54243d00bd46e548e9faf91360cd41598",
+      "unchanged": true
+    },
+    {
+      "path": "Dockerfile",
+      "before": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+      "after": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+      "unchanged": true
+    },
+    {
+      "path": "package.json",
+      "before": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+      "after": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+      "unchanged": true
+    },
+    {
+      "path": "package-lock.json",
+      "before": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+      "after": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+      "unchanged": true
+    },
+    {
+      "path": "tsconfig.json",
+      "before": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+      "after": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+      "unchanged": true
+    },
+    {
+      "path": "vitest.config.ts",
+      "before": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1",
+      "after": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1",
+      "unchanged": true
+    },
+    {
+      "path": "README.md",
+      "before": "670483964c35e668bca57f1c56175d271b1013804e79cab706bab9686dde90cc",
+      "after": "670483964c35e668bca57f1c56175d271b1013804e79cab706bab9686dde90cc",
+      "unchanged": true
+    },
+    {
+      "path": "docs/C01-REPORT.md",
+      "before": "daf97a3dd6cb43f0c70969b7c4ee90169060b45640f2d7f004078450d1f05262",
+      "after": "daf97a3dd6cb43f0c70969b7c4ee90169060b45640f2d7f004078450d1f05262",
+      "unchanged": true
+    }
+  ],
+  "existingContainers": [
+    {
+      "name": "/c01-gateway-1",
+      "id": "00f11a4e79d231f0c48678eb9ac8cdfb0dd089fad73b7346e0ac17d619c33725",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "c01"
+    },
+    {
+      "name": "/c01-document-1",
+      "id": "a626d3fb867235c8bbe0eb97f8067b337c0096a4bad84aebdfed122be66ecac4",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "c01"
+    },
+    {
+      "name": "/c01-worker-1",
+      "id": "6f8535e13610a119a3769dec8bdfa14bf923c38396a8e809eb417e62ffbb7085",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "c01"
+    },
+    {
+      "name": "/c01-migrate-1",
+      "id": "f0edc6ecf34d6d91dd21cc7415c7d020b6de0db66bde204277c3b8cc67d4bd6f",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01"
+    },
+    {
+      "name": "/c01-rabbitmq-1",
+      "id": "cb41f2fc65d9fdecc15cb3b7e3928a115cb4f122e0e97144225509e3f8b996b7",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "c01"
+    },
+    {
+      "name": "/c01-postgres-1",
+      "id": "f2ef5ea24485bcd4f54f916581664490ce88cbe4590645e065ca92f1c0d43b45",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "c01"
+    },
+    {
+      "name": "/c01-test-rabbitmq-1",
+      "id": "7181c5adb293693e4339681cb773e09b7dcff18b8dcf15f6f64c63c16a49afa3",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "name": "/c01-test-gateway-1",
+      "id": "7db34afb775403a6a3c6a0107979619fb7abcef36f33cceec19a9f03ba2affaa",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "name": "/c01-test-worker-1",
+      "id": "13e221c161ca8922274d35e1b0a03cd360fb06e9b11cf43e7a8f749de0a8c0de",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "name": "/c01-test-document-1",
+      "id": "000444cbc022b47d91d3e4f4ea14e30de98d865be97cb7bfc70ca3bcae858b4a",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "name": "/c01-test-migrate-1",
+      "id": "5dee0024cd3eb1b891644dc6f09a145d67989e5f7591f7c30470c9813e628725",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "name": "/c01-test-postgres-1",
+      "id": "9755a269e4f9f6aee4752cee4afcd067d7e13b44c4361dc2305852f8d79bc73b",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "name": "/csl-task4-sentiment-1",
+      "id": "a11b11637332c73106d1994dde4fbc59102500a29ba7f1c4726519243d92147e",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "csl-task4"
+    },
+    {
+      "name": "/csl-task3-legacy-rabbitmq-1",
+      "id": "9aac4206782fc57c9b9926911ef4c95d574c2064e960d2d5dd24cc6d2f2a82d3",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "csl-task3-legacy"
+    },
+    {
+      "name": "/csl-task1-e2e-postgres-1",
+      "id": "60ee8b5d4a0f89d30090535681c4a281f024fa77cb4375b0d113137ba23bff0d",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "csl-task1-e2e"
+    },
+    {
+      "name": "/csl-task1-e2e-rabbitmq-1",
+      "id": "1a79061c4351c46b9e6e43175088072f1c87bdabe0db8cc16f80ea864507a33c",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "csl-task1-e2e"
+    },
+    {
+      "name": "/crypto-strategy-lab-postgres-1",
+      "id": "6703f5b9a36d6534bedf93670b78538ad811ff74bb0ef2aba7879482bdbd5056",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "crypto-strategy-lab"
+    },
+    {
+      "name": "/crypto-strategy-lab-rabbitmq-1",
+      "id": "a48ceaeea952bb9fb7f47beba36cbe6264c9379dee4c873847aa097846b568b5",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "crypto-strategy-lab"
+    },
+    {
+      "name": "/cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746-postgres-1",
+      "id": "2e81f90f679288a16a12dadc27a52698905a18d2e37381424f7019dbd93058b7",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746"
+    },
+    {
+      "name": "/supabase_studio_MultipleChoice",
+      "id": "29201178a636fa106b17a92400ca5b7ea862ddc470a853670cbae4902ea4f830",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_pg_meta_MultipleChoice",
+      "id": "2fdf916dd22993bcdd77eeb0471e5cf8c9f78d6fc809177a1efa01d6c8440777",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_edge_runtime_MultipleChoice",
+      "id": "ea89e63454f40ba5efa0add66df4835fce09880b679d63919ad2e7a472d4d5ec",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_storage_MultipleChoice",
+      "id": "c29fdd4377ba060c35c8547b8adc64fe8a0bf9c5a9494fda86b104e04b461f2c",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_rest_MultipleChoice",
+      "id": "a11c4f1f196e7086e57783b0aabdf24afdfba8a2c9191447ab9cdbd5b1513bcc",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_realtime_MultipleChoice",
+      "id": "546fd0753f95b64c1f7be079742c5a764f9ede6dfdda165b482942d3714eed27",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_inbucket_MultipleChoice",
+      "id": "286f8fd79069fb8dc24e7b0a14fdfca47bf498f08e4cdec167ccc7d7f193fba9",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_auth_MultipleChoice",
+      "id": "b68fbdbbd14410981cd3a21d398ac6a34427c0bedfe93376f0b932a088e713b7",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_kong_MultipleChoice",
+      "id": "212dbeb39677bc8aebeaf5a60d2cb64cf027fa83269f86d61c9897e98b6a327c",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_vector_MultipleChoice",
+      "id": "d8feae49e4480e3f08b3c790179a35ad0d04c0f41ccd7aa969e360d23bdb4ebf",
+      "stillExists": true,
+      "sameStartedAt": false,
+      "sameRestartCount": false,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_analytics_MultipleChoice",
+      "id": "144c356e64958be0bdcf01a3073ce9fc36a96234ae98f134c553982823bec5c4",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/supabase_db_MultipleChoice",
+      "id": "a9382ac34a6a609dc1821344c079e81a910cefda1bac5986523e7c3e0593e246",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "name": "/linkbox-blue-1",
+      "id": "bee0bfa1730be9d2eb5f41777a7cbb0c279affe15956119cbbeb972b4553a2c7",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "linkbox"
+    },
+    {
+      "name": "/linkbox-green-1",
+      "id": "b612972452f4712cfd67fb96d718a62cb837460f8677c486e2f3ea5dba7ca928",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "linkbox"
+    },
+    {
+      "name": "/linkbox-router-1",
+      "id": "25daeaab915eb562bfc5b0262688e15bb9fb87bbecd9a29bfdac81f8b89ce099",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": false,
+      "runningAfter": false,
+      "composeProject": "linkbox"
+    },
+    {
+      "name": "/edumanage-postgres",
+      "id": "c8273688d5bb37a0d79f84fcdbf6319f196cf24b500fe43bfd544665e01d1036",
+      "stillExists": true,
+      "sameStartedAt": true,
+      "sameRestartCount": true,
+      "runningBefore": true,
+      "runningAfter": true,
+      "composeProject": "edumanage"
+    }
+  ],
+  "existingC01ContainersUnchanged": true,
+  "allBaselineVolumesRetained": true,
+  "verificationVolumes": [
+    "c01-reverify-20261222_postgres-data",
+    "c01-reverify-20261222_rabbit-data"
+  ],
+  "cleanup": {
+    "command": [
+      "docker",
+      "compose",
+      "-p",
+      "c01-reverify-20261222",
+      "-f",
+      "compose.yaml",
+      "-f",
+      "compose.test.yaml",
+      "-f",
+      "evidence/reverification-20261222/compose.override.yaml",
+      "down",
+      "--remove-orphans"
+    ],
+    "exitCode": 0,
+    "output": " Container c01-reverify-20261222-worker-1 Stopping \n Container c01-reverify-20261222-gateway-1 Stopping \n Container c01-reverify-20261222-gateway-1 Stopped \n Container c01-reverify-20261222-gateway-1 Removing \n Container c01-reverify-20261222-worker-1 Stopped \n Container c01-reverify-20261222-worker-1 Removing \n Container c01-reverify-20261222-gateway-1 Removed \n Container c01-reverify-20261222-document-1 Stopping \n Container c01-reverify-20261222-worker-1 Removed \n Container c01-reverify-20261222-document-1 Stopped \n Container c01-reverify-20261222-document-1 Removing \n Container c01-reverify-20261222-document-1 Removed \n Container c01-reverify-20261222-rabbitmq-1 Stopping \n Container c01-reverify-20261222-migrate-1 Stopping \n Container c01-reverify-20261222-migrate-1 Stopped \n Container c01-reverify-20261222-migrate-1 Removing \n Container c01-reverify-20261222-migrate-1 Removed \n Container c01-reverify-20261222-postgres-1 Stopping \n Container c01-reverify-20261222-postgres-1 Stopped \n Container c01-reverify-20261222-postgres-1 Removing \n Container c01-reverify-20261222-postgres-1 Removed \n Container c01-reverify-20261222-rabbitmq-1 Stopped \n Container c01-reverify-20261222-rabbitmq-1 Removing \n Container c01-reverify-20261222-rabbitmq-1 Removed \n Network c01-reverify-20261222_default Removing \n Network c01-reverify-20261222_default Removed \n",
+    "removedContainerCount": 6,
+    "remainingContainerCount": 0,
+    "noVolumeRemoval": true
+  },
+  "gitStatus": "## No commits yet on poc/c01-backend-reliability\n?? .dockerignore\n?? .env.example\n?? .gitignore\n?? Dockerfile\n?? README.md\n?? compose.test.yaml\n?? compose.yaml\n?? docs/\n?? evidence/\n?? migrations/\n?? package-lock.json\n?? package.json\n?? scripts/\n?? src/\n?? tests/\n?? tsconfig.json\n?? vitest.config.ts\n"
+}

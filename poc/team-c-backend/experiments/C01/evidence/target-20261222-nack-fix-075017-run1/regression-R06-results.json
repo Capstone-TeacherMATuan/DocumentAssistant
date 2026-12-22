@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-22T07:57:50.243Z",
+  "project": "documentassistant-c01-verify-20261222-nack-fix-075017-run1",
+  "records": [
+    {
+      "name": "R06 Worker crash after durable retry before ACK coalesces redelivery",
+      "startedAt": "2026-12-22T07:57:49.670Z",
+      "status": "FAIL",
+      "data": {},
+      "error": "AssertionError [ERR_ASSERTION]: Expected one worker container\n\n3 !== 1\n\n    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async R06 (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:92:47)\n    at async probe (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:147:9)\n    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:132:8",
+      "finishedAt": "2026-12-22T07:57:50.243Z"
+    }
+  ]
+}

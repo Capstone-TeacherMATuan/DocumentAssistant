@@ -1,0 +1,534 @@
+{
+  "recordedAt": "2026-12-22T07:04:04.298Z",
+  "protectedFiles": {
+    "src/broker.ts": "c1946d1f0060ab83e80b859faccf8e45bcdcd8dbc7d0153e7a03e01787f7953a",
+    "src/config.ts": "9137a7e9b811c42ecd68a8c915a03a195f16ed4bca8ea7bbdfaf1ef3f1b67825",
+    "src/db.ts": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+    "src/document.ts": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+    "src/gateway.ts": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+    "src/http.ts": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+    "src/migrate.ts": "ebedb26be15e24f5cf0cf6bf6221e265af141f29699af6f62c469b6fb8634080",
+    "src/openapi.ts": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+    "src/outbox.ts": "c502663692692b387796e7ef81e159856e79256cb335933508dc67d8179a1314",
+    "src/processing.ts": "aaf7087849669544ab2a9e7131e21b2fa378e43dce6291ccebe43bc4aca70cc5",
+    "src/worker.ts": "f147c17c4e43ab76f322104bddfdbfd6b656491b886d536e721939d46fede63e",
+    "tests/integration.test.ts": "86c68946029e15d8938f9e72e908b5573892cae04f88ddb38d3873bb271e7dff",
+    "tests/unit.test.ts": "66e2e4ceb82a212a396ecb53667fd92e71096498b9d01f175f3eac5cd4b9d760",
+    "migrations/001_initial.sql": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+    "compose.yaml": "eedb93ba64e5bcddf394f12e42c6fed84b1837f81927b9ade89dff017f6289d1",
+    "compose.test.yaml": "b2bc4e23031e545aa44fad504392966c27a7836ffb54f87263c08cceee7bb889",
+    ".env.example": "39be3321924fc0217b2db8fdc82623b54243d00bd46e548e9faf91360cd41598",
+    "Dockerfile": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+    "package.json": "d9d1bc034f1662400735480384206e34ab3c62307f4365001ecbb4b19763ba26",
+    "package-lock.json": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+    "tsconfig.json": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+    "vitest.config.ts": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1",
+    "README.md": "670483964c35e668bca57f1c56175d271b1013804e79cab706bab9686dde90cc",
+    "docs/C01-REPORT.md": "daf97a3dd6cb43f0c70969b7c4ee90169060b45640f2d7f004078450d1f05262"
+  },
+  "containers": [
+    {
+      "id": "00f11a4e79d231f0c48678eb9ac8cdfb0dd089fad73b7346e0ac17d619c33725",
+      "name": "/c01-gateway-1",
+      "imageId": "sha256:e60a80da63e18da9e7023d53b152f65068020992a355a5f998d1c69ea7163f51",
+      "startedAt": "2026-12-22T06:03:42.648350311Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "c01",
+      "mounts": []
+    },
+    {
+      "id": "a626d3fb867235c8bbe0eb97f8067b337c0096a4bad84aebdfed122be66ecac4",
+      "name": "/c01-document-1",
+      "imageId": "sha256:fc486cdea322e48a9b230140855a671711a6d4760042785abb12e8265f34a5fb",
+      "startedAt": "2026-12-22T06:03:37.034746565Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "c01",
+      "mounts": []
+    },
+    {
+      "id": "6f8535e13610a119a3769dec8bdfa14bf923c38396a8e809eb417e62ffbb7085",
+      "name": "/c01-worker-1",
+      "imageId": "sha256:0f9f2a269e2be9d1f12a5fc4db69e5a498509c99e8f16858987f3268fe64448f",
+      "startedAt": "2026-12-22T06:03:37.036685094Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "c01",
+      "mounts": []
+    },
+    {
+      "id": "f0edc6ecf34d6d91dd21cc7415c7d020b6de0db66bde204277c3b8cc67d4bd6f",
+      "name": "/c01-migrate-1",
+      "imageId": "sha256:0dccd60bc29f1d819eabd5b0bd547c25fa5c05cd184575f5fbff81ed36fbd023",
+      "startedAt": "2026-12-22T06:03:34.885999737Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01",
+      "mounts": []
+    },
+    {
+      "id": "cb41f2fc65d9fdecc15cb3b7e3928a115cb4f122e0e97144225509e3f8b996b7",
+      "name": "/c01-rabbitmq-1",
+      "imageId": "sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20",
+      "startedAt": "2026-12-22T06:03:31.207118617Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "c01",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "c01_rabbit-data",
+          "destination": "/var/lib/rabbitmq"
+        }
+      ]
+    },
+    {
+      "id": "f2ef5ea24485bcd4f54f916581664490ce88cbe4590645e065ca92f1c0d43b45",
+      "name": "/c01-postgres-1",
+      "imageId": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+      "startedAt": "2026-12-22T06:03:31.198827218Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "c01",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "c01_postgres-data",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "id": "7181c5adb293693e4339681cb773e09b7dcff18b8dcf15f6f64c63c16a49afa3",
+      "name": "/c01-test-rabbitmq-1",
+      "imageId": "sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20",
+      "startedAt": "2026-12-22T06:02:47.95061805Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01-test",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "c01-test_rabbit-data",
+          "destination": "/var/lib/rabbitmq"
+        }
+      ]
+    },
+    {
+      "id": "7db34afb775403a6a3c6a0107979619fb7abcef36f33cceec19a9f03ba2affaa",
+      "name": "/c01-test-gateway-1",
+      "imageId": "sha256:49540f888063d0c179939484782606f4f76117f3e07ed17fbe6831734d07ea54",
+      "startedAt": "2026-12-22T06:02:04.890601838Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01-test",
+      "mounts": []
+    },
+    {
+      "id": "13e221c161ca8922274d35e1b0a03cd360fb06e9b11cf43e7a8f749de0a8c0de",
+      "name": "/c01-test-worker-1",
+      "imageId": "sha256:cb39f971edd451be4b3fd51b6a7163f24408bcca342899a3bba6769420e9c1b1",
+      "startedAt": "2026-12-22T06:02:54.01191632Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01-test",
+      "mounts": []
+    },
+    {
+      "id": "000444cbc022b47d91d3e4f4ea14e30de98d865be97cb7bfc70ca3bcae858b4a",
+      "name": "/c01-test-document-1",
+      "imageId": "sha256:5ba469ec9d981dc9addb97516b7f61ccb98224dd48c631280e4df0658dddbbdc",
+      "startedAt": "2026-12-22T06:02:47.490094944Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01-test",
+      "mounts": []
+    },
+    {
+      "id": "5dee0024cd3eb1b891644dc6f09a145d67989e5f7591f7c30470c9813e628725",
+      "name": "/c01-test-migrate-1",
+      "imageId": "sha256:5d2852e6dcd26635f4841df850bd8cf59534575a239f84854c1d47d0f8c875c4",
+      "startedAt": "2026-12-22T06:02:55.53607076Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01-test",
+      "mounts": []
+    },
+    {
+      "id": "9755a269e4f9f6aee4752cee4afcd067d7e13b44c4361dc2305852f8d79bc73b",
+      "name": "/c01-test-postgres-1",
+      "imageId": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+      "startedAt": "2026-12-22T06:02:47.635873915Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "c01-test",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "c01-test_postgres-data",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "id": "a11b11637332c73106d1994dde4fbc59102500a29ba7f1c4726519243d92147e",
+      "name": "/csl-task4-sentiment-1",
+      "imageId": "sha256:d8b315bfbed96a15e39fb497b454e94364f3e865d8830dc20c9fe64941ba14b9",
+      "startedAt": "2026-12-12T13:13:23.89484006Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "csl-task4",
+      "mounts": [
+        {
+          "type": "bind",
+          "destination": "/model"
+        }
+      ]
+    },
+    {
+      "id": "9aac4206782fc57c9b9926911ef4c95d574c2064e960d2d5dd24cc6d2f2a82d3",
+      "name": "/csl-task3-legacy-rabbitmq-1",
+      "imageId": "sha256:183272aa2ff82718cabeef343de8d9a900931ea65fda4e563fed2a6d9efde578",
+      "startedAt": "2026-12-12T10:38:29.568755394Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "csl-task3-legacy",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "csl-task3-legacy_rabbitmq-data",
+          "destination": "/var/lib/rabbitmq"
+        }
+      ]
+    },
+    {
+      "id": "60ee8b5d4a0f89d30090535681c4a281f024fa77cb4375b0d113137ba23bff0d",
+      "name": "/csl-task1-e2e-postgres-1",
+      "imageId": "sha256:837bed18782820fe967067cb5328b02b0d9992c1be9a37ee0c9c492cfc03af3b",
+      "startedAt": "2026-12-12T10:38:10.078947936Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "csl-task1-e2e",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "csl-task1-e2e_postgres-data",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "id": "1a79061c4351c46b9e6e43175088072f1c87bdabe0db8cc16f80ea864507a33c",
+      "name": "/csl-task1-e2e-rabbitmq-1",
+      "imageId": "sha256:183272aa2ff82718cabeef343de8d9a900931ea65fda4e563fed2a6d9efde578",
+      "startedAt": "2026-12-12T10:38:10.075421229Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "csl-task1-e2e",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "csl-task1-e2e_rabbitmq-data",
+          "destination": "/var/lib/rabbitmq"
+        }
+      ]
+    },
+    {
+      "id": "6703f5b9a36d6534bedf93670b78538ad811ff74bb0ef2aba7879482bdbd5056",
+      "name": "/crypto-strategy-lab-postgres-1",
+      "imageId": "sha256:837bed18782820fe967067cb5328b02b0d9992c1be9a37ee0c9c492cfc03af3b",
+      "startedAt": "2026-12-16T13:29:11.922626136Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "crypto-strategy-lab",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "crypto-strategy-lab_postgres-data",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "id": "a48ceaeea952bb9fb7f47beba36cbe6264c9379dee4c873847aa097846b568b5",
+      "name": "/crypto-strategy-lab-rabbitmq-1",
+      "imageId": "sha256:183272aa2ff82718cabeef343de8d9a900931ea65fda4e563fed2a6d9efde578",
+      "startedAt": "2026-12-16T13:29:11.92479977Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "crypto-strategy-lab",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "crypto-strategy-lab_rabbitmq-data",
+          "destination": "/var/lib/rabbitmq"
+        }
+      ]
+    },
+    {
+      "id": "2e81f90f679288a16a12dadc27a52698905a18d2e37381424f7019dbd93058b7",
+      "name": "/cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746-postgres-1",
+      "imageId": "sha256:aa6cb33cf4c19c765cefcf48d96176258800870a9a1e930ad126200f9d825139",
+      "startedAt": "2026-11-29T06:21:40.619493147Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746_pgdata",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "id": "29201178a636fa106b17a92400ca5b7ea862ddc470a853670cbae4902ea4f830",
+      "name": "/supabase_studio_MultipleChoice",
+      "imageId": "sha256:eb29ced479f45757accecd4ff3d81ad4abd5e91ebea3d48f7d1b9e682a2fdad3",
+      "startedAt": "2026-12-22T05:51:28.076187752Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "supabase_edge_runtime_MultipleChoice",
+          "destination": "/root/.cache/deno"
+        },
+        {
+          "type": "bind",
+          "destination": "/MAY/Temp/MultipleChoice/supabase/functions"
+        },
+        {
+          "type": "bind",
+          "destination": "/MAY/Temp/MultipleChoice/supabase/snippets"
+        }
+      ]
+    },
+    {
+      "id": "2fdf916dd22993bcdd77eeb0471e5cf8c9f78d6fc809177a1efa01d6c8440777",
+      "name": "/supabase_pg_meta_MultipleChoice",
+      "imageId": "sha256:39adce2ebf7f435eff58fde29a2445bc019202b88d170db754041fac3428e6d1",
+      "startedAt": "2026-12-22T05:51:28.11158902Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "ea89e63454f40ba5efa0add66df4835fce09880b679d63919ad2e7a472d4d5ec",
+      "name": "/supabase_edge_runtime_MultipleChoice",
+      "imageId": "sha256:2b418245cc8298f109df3c905cfe9508f0ecc71a2e3a2aabcc495d893839d502",
+      "startedAt": "2026-11-25T12:38:18.347135636Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": [
+        {
+          "type": "bind",
+          "destination": "/MAY/Temp/MultipleChoice/supabase/functions"
+        },
+        {
+          "type": "volume",
+          "name": "supabase_edge_runtime_MultipleChoice",
+          "destination": "/root/.cache/deno"
+        }
+      ]
+    },
+    {
+      "id": "c29fdd4377ba060c35c8547b8adc64fe8a0bf9c5a9494fda86b104e04b461f2c",
+      "name": "/supabase_storage_MultipleChoice",
+      "imageId": "sha256:f18e8e2ee36387418a4df1f55c1bfd8a0ee0c3e9be394f67f27eb1f0f424a068",
+      "startedAt": "2026-12-22T05:51:28.206668448Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "supabase_storage_MultipleChoice",
+          "destination": "/mnt"
+        }
+      ]
+    },
+    {
+      "id": "a11c4f1f196e7086e57783b0aabdf24afdfba8a2c9191447ab9cdbd5b1513bcc",
+      "name": "/supabase_rest_MultipleChoice",
+      "imageId": "sha256:b574528fe109c8343c1247155734d03df8c34b462f342dca0ccc20244fc36ef9",
+      "startedAt": "2026-12-22T05:51:28.12523971Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "546fd0753f95b64c1f7be079742c5a764f9ede6dfdda165b482942d3714eed27",
+      "name": "/supabase_realtime_MultipleChoice",
+      "imageId": "sha256:d7592d8b5dc9dff915ffe4494b32b55cd3e3453f8a60a36ca24e0a97d46b600d",
+      "startedAt": "2026-12-22T05:51:28.134581857Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "286f8fd79069fb8dc24e7b0a14fdfca47bf498f08e4cdec167ccc7d7f193fba9",
+      "name": "/supabase_inbucket_MultipleChoice",
+      "imageId": "sha256:ed9b00c609e77e99c79b93f1178255ebc271868920f2c69a8d166bd5634ed10d",
+      "startedAt": "2026-12-22T05:51:28.15234974Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "b68fbdbbd14410981cd3a21d398ac6a34427c0bedfe93376f0b932a088e713b7",
+      "name": "/supabase_auth_MultipleChoice",
+      "imageId": "sha256:ba8c0c82c574756c835c696df2a2c698020cc408a42034013d3712e34de7964d",
+      "startedAt": "2026-12-22T05:51:35.198560603Z",
+      "running": true,
+      "restartCount": 5,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "212dbeb39677bc8aebeaf5a60d2cb64cf027fa83269f86d61c9897e98b6a327c",
+      "name": "/supabase_kong_MultipleChoice",
+      "imageId": "sha256:1b53405d8680a09d6f44494b7990bf7da2ea43f84a258c59717d4539abf09f6d",
+      "startedAt": "2026-12-22T05:51:28.173825103Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "d8feae49e4480e3f08b3c790179a35ad0d04c0f41ccd7aa969e360d23bdb4ebf",
+      "name": "/supabase_vector_MultipleChoice",
+      "imageId": "sha256:5dcf67db0ee378caa87f3395cb9484ebe3e97bb0334d119f2ac33116e00c5773",
+      "startedAt": "2026-12-22T07:03:06.861328573Z",
+      "running": true,
+      "restartCount": 80,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "144c356e64958be0bdcf01a3073ce9fc36a96234ae98f134c553982823bec5c4",
+      "name": "/supabase_analytics_MultipleChoice",
+      "imageId": "sha256:a82f96c8845c1bcab128cfe17b4e325943ab949b657e9629a0bcc66f1d363179",
+      "startedAt": "2026-12-22T05:51:28.291540263Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": []
+    },
+    {
+      "id": "a9382ac34a6a609dc1821344c079e81a910cefda1bac5986523e7c3e0593e246",
+      "name": "/supabase_db_MultipleChoice",
+      "imageId": "sha256:3866d94d8426927e8db3f1c5d790752292bfbe27b5f1f46e199ae1b7d3c1710b",
+      "startedAt": "2026-12-22T05:51:28.171401226Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "MultipleChoice",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "supabase_db_MultipleChoice",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ]
+    },
+    {
+      "id": "bee0bfa1730be9d2eb5f41777a7cbb0c279affe15956119cbbeb972b4553a2c7",
+      "name": "/linkbox-blue-1",
+      "imageId": "sha256:46bde42ea41f44d81c7b88a69d33891164390ed20e85b087f5816e3f15d22ca3",
+      "startedAt": "2026-11-14T12:25:37.229620847Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "linkbox",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "linkbox_data",
+          "destination": "/data"
+        }
+      ]
+    },
+    {
+      "id": "b612972452f4712cfd67fb96d718a62cb837460f8677c486e2f3ea5dba7ca928",
+      "name": "/linkbox-green-1",
+      "imageId": "sha256:bbde93c1a8ff14fd620d957317b688ac2dec05f901b7252a532a2a3c1219b8be",
+      "startedAt": "2026-11-14T12:23:44.429194971Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "linkbox",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "linkbox_data",
+          "destination": "/data"
+        }
+      ]
+    },
+    {
+      "id": "25daeaab915eb562bfc5b0262688e15bb9fb87bbecd9a29bfdac81f8b89ce099",
+      "name": "/linkbox-router-1",
+      "imageId": "sha256:45e105e45d7406863814c0b3965d24f97fe0e2670aeb51b7c48acc99919d702c",
+      "startedAt": "2026-11-14T12:21:58.53223856Z",
+      "running": false,
+      "restartCount": 0,
+      "composeProject": "linkbox",
+      "mounts": []
+    },
+    {
+      "id": "c8273688d5bb37a0d79f84fcdbf6319f196cf24b500fe43bfd544665e01d1036",
+      "name": "/edumanage-postgres",
+      "imageId": "sha256:3a82e1f56c8f0f5616a11103ac3d47e632c3938698946a7ad26da0df1334744a",
+      "startedAt": "2026-12-22T05:51:28.156775121Z",
+      "running": true,
+      "restartCount": 0,
+      "composeProject": "edumanage",
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "edumanage_edumanage_postgres_data",
+          "destination": "/var/lib/postgresql"
+        }
+      ]
+    }
+  ],
+  "volumes": [
+    "astronagent_casdoor-logs",
+    "astronagent_casdoor-mysql-data",
+    "astronagent_minio_data",
+    "astronagent_mysql_data",
+    "astronagent_nginx_logs",
+    "astronagent_postgres_data",
+    "astronagent_redis_data",
+    "c01-test_postgres-data",
+    "c01-test_rabbit-data",
+    "c01_postgres-data",
+    "c01_rabbit-data",
+    "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746_pgdata",
+    "crypto-strategy-lab_postgres-data",
+    "crypto-strategy-lab_rabbitmq-data",
+    "csl-task1-e2e_postgres-data",
+    "csl-task1-e2e_rabbitmq-data",
+    "csl-task3-legacy_rabbitmq-data",
+    "demoelasticsearch_elasticsearch-data",
+    "demoelasticsearch_es-data",
+    "edumanage_edumanage_postgres_data",
+    "jenkins_home",
+    "k3d-microservice-demo-images",
+    "k3d-yas-cluster-images",
+    "linkbox_data",
+    "optibot-audit_caddy_config",
+    "optibot-audit_caddy_data",
+    "optibot-trivy-cache",
+    "supabase_db_MultipleChoice",
+    "supabase_edge_runtime_MultipleChoice",
+    "supabase_storage_MultipleChoice",
+    "yas_postgres",
+    "yas_redis"
+  ]
+}

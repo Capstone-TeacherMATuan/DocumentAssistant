@@ -1,0 +1,10 @@
+{
+  "status": "ISSUE FOUND",
+  "criterion": "FAIL: universal bounded requeue",
+  "unresolved": true,
+  "jobId": "58bb208e-301f-4a99-8697-728405a7b172",
+  "attemptsWhileLocked": 0,
+  "deliveryCount": 6,
+  "resultCountWhileLocked": 0,
+  "resultCountAfterUnlock": 1
+}

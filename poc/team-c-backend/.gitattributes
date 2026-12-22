@@ -1,0 +1,18 @@
+# Preserve C01 source and evidence bytes so recorded SHA-256 values survive checkout.
+# These patterns do not apply to C02–C07.
+/src/** -text
+/tests/** -text
+/migrations/** -text
+/scripts/** -text
+/docs/** -text
+/experiments/C01/** -text
+/*.json -text
+/*.yaml -text
+/*.ts -text
+/README.md -text
+/report.md -text
+/.env.example -text
+/.dockerignore -text
+/.gitignore -text
+/Dockerfile -text
+/.gitattributes -text

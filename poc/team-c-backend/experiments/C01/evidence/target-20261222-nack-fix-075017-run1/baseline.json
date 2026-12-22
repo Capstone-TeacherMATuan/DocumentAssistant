@@ -1,0 +1,551 @@
+{
+  "recordedAt": "2026-12-22T07:54:37.655Z",
+  "project": "documentassistant-c01-verify-20261222-nack-fix-075017-run1",
+  "protectedFiles": {
+    "src/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/broker.ts": "38c489bdaeb30d31c2cdc5a7ac5f014846e7cd5de57fd51c71e40be055456c36",
+    "src/config.ts": "7da34fb9eec7214f07db9f8a334802aee08060e8b381397d80371595ebe349e2",
+    "src/contention.ts": "9636821f08c85719efd64e7c285f1bbb2c8ca09165e7daab0ca7129eaa06207d",
+    "src/db.ts": "fc0ba30f49e1c988853a744ee13986acc5d09e5d99f4117d1a26e1659cd08a31",
+    "src/document.ts": "10d9d3e1a803fd43ef3be7217e029f7b827396fbb26dc0809694e8943ed5a677",
+    "src/gateway.ts": "938e913ba2b4c5b501797288dac7926f7d82ad4f385d83426a17a0f5565b157b",
+    "src/http.ts": "3b4d51c572714e26ba050be09a4c6a96fccbeb32596281f288d07d82c824282d",
+    "src/migrate.ts": "65fe6ccff89bb01a40685f95e038d17295c254f2553d6e3e8fa18d8523a79381",
+    "src/openapi.ts": "2aab0f47252c57205df5c6975703c299fc7f470b208f1f0bcfb855d84b9ebfde",
+    "src/outbox.ts": "78db0cf110929cc16e512d13d40923cb05570364ae3aee98c63a520bda4568ef",
+    "src/processing.ts": "c79a47b933a4c5d6927c131bb9a9be9d48ab3e01577596a9efda8a7da4c0641b",
+    "src/worker.ts": "abfa5e450847bf3139c7ad2fb7e78b3b639948b785af6353c6c0697f102aae89",
+    "tests/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/contention.integration.test.ts": "04377cf719bfaa7ba5c4928ebe1507ba0b561d481a3748b4895bc2c0d94d560c",
+    "tests/integration.test.ts": "15ebd80114a4afadcfa0176271af4e73233e6ceb911bf7c472bc2a9ce7288e9c",
+    "tests/unit.test.ts": "d8ee082464f48b37bfe04cf806e7c9270b8f1e797b489e8d2e8b40d810880429",
+    "migrations/001_initial.sql": "0f743e47965e0dd587bc333f9a4c121ddc09d30326c404246c88e7a9e9c330dc",
+    "migrations/002_contention_recovery.sql": "d464a1b3ddc63aecd5b30683c2ecd1eedf82a487af3cab3ac3011d650c2828d2",
+    "Dockerfile": "45e3c7049936c575b229abed9fc6839fb2ea32c96b7c5cd4416a8d7d08837870",
+    "compose.yaml": "1a4a981668f57096c8cd57d46346d8e8b8b7ed9765a31c8e6fa7364088cf02be",
+    "compose.test.yaml": "ffcae9e2f00b8867ceae1f3dedc9924f7ef5018fdd7bd7df568a151a3f11e58b",
+    ".env.example": "2e31f8a2d5c199769ba05ccccb9547a221e11a78dfcda5f0e6f91eafa2324b15",
+    "package.json": "399d811087037642fff9a8c629acbc43b788651fe0e1a9ba0c72fdbdbc1a1fe0",
+    "package-lock.json": "f21dc8c639b56bdc880d124deb002e6b6c408bebddc34818c25a7dfeeb7edd4f",
+    "tsconfig.json": "1a7bcbd12816519fea835e76992ca8a0ddb5629c0b6cf78da156d973881f5bf7",
+    "vitest.config.ts": "9b8b97945d577bf6172368ffeb560bba26893dab29227288584f3536da4286d1"
+  },
+  "containers": [
+    {
+      "id": "6f0afe150343ea68687b824a07bce791dc6cdc967c096e6b28cd2709ec93cb2f",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-02-rabbitmq-1",
+      "startedAt": "2026-12-22T07:33:51.994402663Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-02"
+    },
+    {
+      "id": "31f523e92370234044853b48cc00df3d1a9e66ae2d2807126f8f6695763e3c35",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-02-gateway-1",
+      "startedAt": "2026-12-22T07:34:00.834379266Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-02"
+    },
+    {
+      "id": "881213a2014b4e795acc5021f2126325d4fb0cd1a2eb16eb156f92ed4ab1123f",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-02-document-1",
+      "startedAt": "2026-12-22T07:34:00.90412901Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-02"
+    },
+    {
+      "id": "0ff48d5578d15cd73c7d233036f220ad534a70f38c74278d047b1a09c04535f4",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-02-worker-1",
+      "startedAt": "2026-12-22T07:33:58.75373654Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-02"
+    },
+    {
+      "id": "b5d40a826931146868d058c409f9df24b73f056a60be19ba1061789062d70344",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-02-migrate-1",
+      "startedAt": "2026-12-22T07:34:12.568697211Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-02"
+    },
+    {
+      "id": "b3532d82d11cfe08ff62d21c0444ca7fa1df0466eda4249c3a9d094e736bf6d2",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-02-postgres-1",
+      "startedAt": "2026-12-22T07:33:50.921082556Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-02"
+    },
+    {
+      "id": "dc1675b3cd2c7b510ba8e50f1188c08c34c3f889b4196714a198355918d9bbfa",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-01-gateway-1",
+      "startedAt": "0001-01-01T00:00:00Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-01"
+    },
+    {
+      "id": "22ffd18a387fec912857ee5d07c0a401f6c8d1ad4fb4cb26ef3f87709be093ed",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-01-document-1",
+      "startedAt": "0001-01-01T00:00:00Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-01"
+    },
+    {
+      "id": "5831acb3cae44752722df5ebfe486ed5c14cbe6b8e09d96a3a502f0d70846ae9",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-01-worker-1",
+      "startedAt": "0001-01-01T00:00:00Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-01"
+    },
+    {
+      "id": "a18077bebde3ef43f872e7d75b1c0eeab8893c5fe202a4db9fcb04293370727f",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-01-migrate-1",
+      "startedAt": "0001-01-01T00:00:00Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-01"
+    },
+    {
+      "id": "2fb257131258e56d2174a5de676481d5fa48de2c4e9d2f407bce7950d50388b1",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-01-postgres-1",
+      "startedAt": "2026-12-22T07:28:54.941549806Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-01"
+    },
+    {
+      "id": "89b1c1b47195623b598a0085b301e4b59d268996100c56fadc915a918b7295f0",
+      "name": "/documentassistant-c01-verify-20261222-consolidation-01-rabbitmq-1",
+      "startedAt": "0001-01-01T00:00:00Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-verify-20261222-consolidation-01"
+    },
+    {
+      "id": "2b52b9373031fa8791594cd3960691e9fbe93c653bf73a2a2aeefeaaa8589b84",
+      "name": "/documentassistant-c01-test-rabbitmq-1",
+      "startedAt": "2026-12-22T07:18:01.327807707Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-test"
+    },
+    {
+      "id": "ed74283a49d5b946d894ad0e888f873e111788c00b4fb3ef7deba118d5702fe3",
+      "name": "/documentassistant-c01-test-gateway-1",
+      "startedAt": "2026-12-22T07:16:47.022714964Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-test"
+    },
+    {
+      "id": "fa6340e66dd92ab5c683ac46226afecf9acccf9959c1c6c00a6a8a35c3edfb90",
+      "name": "/documentassistant-c01-test-document-1",
+      "startedAt": "2026-12-22T07:18:00.751219784Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-test"
+    },
+    {
+      "id": "4c97238622f397957c47f4fe6f35430eba6ecf32c6af06ddef8530839630a08e",
+      "name": "/documentassistant-c01-test-worker-1",
+      "startedAt": "2026-12-22T07:18:07.391918777Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-test"
+    },
+    {
+      "id": "fb90e805d02bff298fa200f239c9978393a81e69e8d50bbdde9fd758dfcb0c1b",
+      "name": "/documentassistant-c01-test-migrate-1",
+      "startedAt": "2026-12-22T07:18:08.852752032Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-test"
+    },
+    {
+      "id": "acf03f1fc3ac1560fd10d6bcee72331cb8f1b60f7f524de0185544e6cbf74254",
+      "name": "/documentassistant-c01-test-postgres-1",
+      "startedAt": "2026-12-22T07:18:00.976817608Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01-test"
+    },
+    {
+      "id": "93559d86f5ffd9bff576b0b5f14a799dec9897c39d858ef872985f9a94182b6e",
+      "name": "/documentassistant-c01-gateway-1",
+      "startedAt": "2026-12-22T07:15:52.149214631Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01"
+    },
+    {
+      "id": "d325b69e3e455cdc34bae5fc41810638ee1a9633247cdd459509ae3019868818",
+      "name": "/documentassistant-c01-document-1",
+      "startedAt": "2026-12-22T07:15:46.393875273Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01"
+    },
+    {
+      "id": "eeac4e7157a959c3869d3b5ce6f6e6570fe469c1ced2879d4673bab06f3551c4",
+      "name": "/documentassistant-c01-worker-1",
+      "startedAt": "2026-12-22T07:15:46.395645007Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01"
+    },
+    {
+      "id": "332ae6492e1b9d3331abbebe55e61cf2b58b6cd3b24dd1bc43881226d2e06cf9",
+      "name": "/documentassistant-c01-migrate-1",
+      "startedAt": "2026-12-22T07:15:43.594064885Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01"
+    },
+    {
+      "id": "368d85ff5a592dc91ffaa3e6653085cf7cfe0446a6368e81eaa62132d56d9ad5",
+      "name": "/documentassistant-c01-postgres-1",
+      "startedAt": "2026-12-22T07:15:39.835535446Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01"
+    },
+    {
+      "id": "08885e3b3780fc72790ddd9054ca4f5f0239b26d4739e1f468d8726ce4f74ba2",
+      "name": "/documentassistant-c01-rabbitmq-1",
+      "startedAt": "2026-12-22T07:15:39.845476008Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "documentassistant-c01"
+    },
+    {
+      "id": "00f11a4e79d231f0c48678eb9ac8cdfb0dd089fad73b7346e0ac17d619c33725",
+      "name": "/c01-gateway-1",
+      "startedAt": "2026-12-22T07:54:26.718618278Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "c01"
+    },
+    {
+      "id": "a626d3fb867235c8bbe0eb97f8067b337c0096a4bad84aebdfed122be66ecac4",
+      "name": "/c01-document-1",
+      "startedAt": "2026-12-22T07:54:26.648229658Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "c01"
+    },
+    {
+      "id": "6f8535e13610a119a3769dec8bdfa14bf923c38396a8e809eb417e62ffbb7085",
+      "name": "/c01-worker-1",
+      "startedAt": "2026-12-22T07:54:26.666740588Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "c01"
+    },
+    {
+      "id": "f0edc6ecf34d6d91dd21cc7415c7d020b6de0db66bde204277c3b8cc67d4bd6f",
+      "name": "/c01-migrate-1",
+      "startedAt": "2026-12-22T06:03:34.885999737Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01"
+    },
+    {
+      "id": "cb41f2fc65d9fdecc15cb3b7e3928a115cb4f122e0e97144225509e3f8b996b7",
+      "name": "/c01-rabbitmq-1",
+      "startedAt": "2026-12-22T06:03:31.207118617Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01"
+    },
+    {
+      "id": "f2ef5ea24485bcd4f54f916581664490ce88cbe4590645e065ca92f1c0d43b45",
+      "name": "/c01-postgres-1",
+      "startedAt": "2026-12-22T06:03:31.198827218Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01"
+    },
+    {
+      "id": "7181c5adb293693e4339681cb773e09b7dcff18b8dcf15f6f64c63c16a49afa3",
+      "name": "/c01-test-rabbitmq-1",
+      "startedAt": "2026-12-22T06:02:47.95061805Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "id": "7db34afb775403a6a3c6a0107979619fb7abcef36f33cceec19a9f03ba2affaa",
+      "name": "/c01-test-gateway-1",
+      "startedAt": "2026-12-22T06:02:04.890601838Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "id": "13e221c161ca8922274d35e1b0a03cd360fb06e9b11cf43e7a8f749de0a8c0de",
+      "name": "/c01-test-worker-1",
+      "startedAt": "2026-12-22T06:02:54.01191632Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "id": "000444cbc022b47d91d3e4f4ea14e30de98d865be97cb7bfc70ca3bcae858b4a",
+      "name": "/c01-test-document-1",
+      "startedAt": "2026-12-22T06:02:47.490094944Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "id": "5dee0024cd3eb1b891644dc6f09a145d67989e5f7591f7c30470c9813e628725",
+      "name": "/c01-test-migrate-1",
+      "startedAt": "2026-12-22T06:02:55.53607076Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "id": "9755a269e4f9f6aee4752cee4afcd067d7e13b44c4361dc2305852f8d79bc73b",
+      "name": "/c01-test-postgres-1",
+      "startedAt": "2026-12-22T06:02:47.635873915Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "c01-test"
+    },
+    {
+      "id": "a11b11637332c73106d1994dde4fbc59102500a29ba7f1c4726519243d92147e",
+      "name": "/csl-task4-sentiment-1",
+      "startedAt": "2026-12-12T13:13:23.89484006Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "csl-task4"
+    },
+    {
+      "id": "9aac4206782fc57c9b9926911ef4c95d574c2064e960d2d5dd24cc6d2f2a82d3",
+      "name": "/csl-task3-legacy-rabbitmq-1",
+      "startedAt": "2026-12-12T10:38:29.568755394Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "csl-task3-legacy"
+    },
+    {
+      "id": "60ee8b5d4a0f89d30090535681c4a281f024fa77cb4375b0d113137ba23bff0d",
+      "name": "/csl-task1-e2e-postgres-1",
+      "startedAt": "2026-12-12T10:38:10.078947936Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "csl-task1-e2e"
+    },
+    {
+      "id": "1a79061c4351c46b9e6e43175088072f1c87bdabe0db8cc16f80ea864507a33c",
+      "name": "/csl-task1-e2e-rabbitmq-1",
+      "startedAt": "2026-12-12T10:38:10.075421229Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "csl-task1-e2e"
+    },
+    {
+      "id": "6703f5b9a36d6534bedf93670b78538ad811ff74bb0ef2aba7879482bdbd5056",
+      "name": "/crypto-strategy-lab-postgres-1",
+      "startedAt": "2026-12-16T13:29:11.922626136Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "crypto-strategy-lab"
+    },
+    {
+      "id": "a48ceaeea952bb9fb7f47beba36cbe6264c9379dee4c873847aa097846b568b5",
+      "name": "/crypto-strategy-lab-rabbitmq-1",
+      "startedAt": "2026-12-16T13:29:11.92479977Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "crypto-strategy-lab"
+    },
+    {
+      "id": "2e81f90f679288a16a12dadc27a52698905a18d2e37381424f7019dbd93058b7",
+      "name": "/cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746-postgres-1",
+      "startedAt": "2026-11-29T06:21:40.619493147Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746"
+    },
+    {
+      "id": "29201178a636fa106b17a92400ca5b7ea862ddc470a853670cbae4902ea4f830",
+      "name": "/supabase_studio_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.773468761Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "2fdf916dd22993bcdd77eeb0471e5cf8c9f78d6fc809177a1efa01d6c8440777",
+      "name": "/supabase_pg_meta_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.829927062Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "ea89e63454f40ba5efa0add66df4835fce09880b679d63919ad2e7a472d4d5ec",
+      "name": "/supabase_edge_runtime_MultipleChoice",
+      "startedAt": "2026-11-25T12:38:18.347135636Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "c29fdd4377ba060c35c8547b8adc64fe8a0bf9c5a9494fda86b104e04b461f2c",
+      "name": "/supabase_storage_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.752940784Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "a11c4f1f196e7086e57783b0aabdf24afdfba8a2c9191447ab9cdbd5b1513bcc",
+      "name": "/supabase_rest_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.801614476Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "546fd0753f95b64c1f7be079742c5a764f9ede6dfdda165b482942d3714eed27",
+      "name": "/supabase_realtime_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.79286589Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "286f8fd79069fb8dc24e7b0a14fdfca47bf498f08e4cdec167ccc7d7f193fba9",
+      "name": "/supabase_inbucket_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.811999159Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "b68fbdbbd14410981cd3a21d398ac6a34427c0bedfe93376f0b932a088e713b7",
+      "name": "/supabase_auth_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:34.722247075Z",
+      "restartCount": 5,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "212dbeb39677bc8aebeaf5a60d2cb64cf027fa83269f86d61c9897e98b6a327c",
+      "name": "/supabase_kong_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.686147043Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "d8feae49e4480e3f08b3c790179a35ad0d04c0f41ccd7aa969e360d23bdb4ebf",
+      "name": "/supabase_vector_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.763227847Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "144c356e64958be0bdcf01a3073ce9fc36a96234ae98f134c553982823bec5c4",
+      "name": "/supabase_analytics_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.731661554Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "a9382ac34a6a609dc1821344c079e81a910cefda1bac5986523e7c3e0593e246",
+      "name": "/supabase_db_MultipleChoice",
+      "startedAt": "2026-12-22T07:54:26.742968536Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "MultipleChoice"
+    },
+    {
+      "id": "bee0bfa1730be9d2eb5f41777a7cbb0c279affe15956119cbbeb972b4553a2c7",
+      "name": "/linkbox-blue-1",
+      "startedAt": "2026-11-14T12:25:37.229620847Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "linkbox"
+    },
+    {
+      "id": "b612972452f4712cfd67fb96d718a62cb837460f8677c486e2f3ea5dba7ca928",
+      "name": "/linkbox-green-1",
+      "startedAt": "2026-11-14T12:23:44.429194971Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "linkbox"
+    },
+    {
+      "id": "25daeaab915eb562bfc5b0262688e15bb9fb87bbecd9a29bfdac81f8b89ce099",
+      "name": "/linkbox-router-1",
+      "startedAt": "2026-11-14T12:21:58.53223856Z",
+      "restartCount": 0,
+      "running": false,
+      "composeProject": "linkbox"
+    },
+    {
+      "id": "c8273688d5bb37a0d79f84fcdbf6319f196cf24b500fe43bfd544665e01d1036",
+      "name": "/edumanage-postgres",
+      "startedAt": "2026-12-22T07:54:26.816034317Z",
+      "restartCount": 0,
+      "running": true,
+      "composeProject": "edumanage"
+    }
+  ],
+  "volumes": [
+    "astronagent_casdoor-logs",
+    "astronagent_casdoor-mysql-data",
+    "astronagent_minio_data",
+    "astronagent_mysql_data",
+    "astronagent_nginx_logs",
+    "astronagent_postgres_data",
+    "astronagent_redis_data",
+    "c01-reverify-20261222_postgres-data",
+    "c01-reverify-20261222_rabbit-data",
+    "c01-test_postgres-data",
+    "c01-test_rabbit-data",
+    "c01_postgres-data",
+    "c01_rabbit-data",
+    "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746_pgdata",
+    "crypto-strategy-lab_postgres-data",
+    "crypto-strategy-lab_rabbitmq-data",
+    "csl-task1-e2e_postgres-data",
+    "csl-task1-e2e_rabbitmq-data",
+    "csl-task3-legacy_rabbitmq-data",
+    "demoelasticsearch_elasticsearch-data",
+    "demoelasticsearch_es-data",
+    "documentassistant-c01-test_postgres-data",
+    "documentassistant-c01-test_rabbit-data",
+    "documentassistant-c01-verify-20261222-consolidation-01_postgres-data",
+    "documentassistant-c01-verify-20261222-consolidation-01_rabbit-data",
+    "documentassistant-c01-verify-20261222-consolidation-02_postgres-data",
+    "documentassistant-c01-verify-20261222-consolidation-02_rabbit-data",
+    "documentassistant-c01_postgres-data",
+    "documentassistant-c01_rabbit-data",
+    "edumanage_edumanage_postgres_data",
+    "jenkins_home",
+    "k3d-microservice-demo-images",
+    "k3d-yas-cluster-images",
+    "linkbox_data",
+    "optibot-audit_caddy_config",
+    "optibot-audit_caddy_data",
+    "optibot-trivy-cache",
+    "supabase_db_MultipleChoice",
+    "supabase_edge_runtime_MultipleChoice",
+    "supabase_storage_MultipleChoice",
+    "yas_postgres",
+    "yas_redis"
+  ]
+}

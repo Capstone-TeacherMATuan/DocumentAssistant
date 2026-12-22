@@ -1,0 +1,119 @@
+{
+  "gateway": {
+    "id": "31f523e92370234044853b48cc00df3d1a9e66ae2d2807126f8f6695763e3c35",
+    "name": "/documentassistant-c01-verify-20261222-consolidation-02-gateway-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:34:00.834379266Z",
+    "finishedAt": "2026-12-22T07:34:00.410490033Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "31f523e92370",
+    "image": "sha256:baa52e1f951322c421a6ef180a59f427d5e62995f829d05678be31b377c70df4",
+    "mounts": [],
+    "configuration": []
+  },
+  "document": {
+    "id": "881213a2014b4e795acc5021f2126325d4fb0cd1a2eb16eb156f92ed4ab1123f",
+    "name": "/documentassistant-c01-verify-20261222-consolidation-02-document-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:34:00.90412901Z",
+    "finishedAt": "2026-12-22T07:34:00.435693055Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "881213a2014b",
+    "image": "sha256:a4b37c4efab7e30b6f89214ac294b3ebb45ad6586c6e6fbd75835f840b290bc0",
+    "mounts": [],
+    "configuration": [
+      "MAX_ATTEMPTS=3",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "RETRY_BASE_MS=300",
+      "TEST_HOOKS=true"
+    ]
+  },
+  "worker": {
+    "id": "0ff48d5578d15cd73c7d233036f220ad534a70f38c74278d047b1a09c04535f4",
+    "name": "/documentassistant-c01-verify-20261222-consolidation-02-worker-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:33:58.75373654Z",
+    "finishedAt": "2026-12-22T07:33:48.030740315Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "0ff48d5578d1",
+    "image": "sha256:6192239a91588e439ec5ff79a57bc1c45e891df29028d693c2182fef446d2985",
+    "mounts": [],
+    "configuration": [
+      "MAX_ATTEMPTS=3",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "RETRY_BASE_MS=300",
+      "TEST_HOOKS=true"
+    ]
+  },
+  "postgres": {
+    "id": "b3532d82d11cfe08ff62d21c0444ca7fa1df0466eda4249c3a9d094e736bf6d2",
+    "name": "/documentassistant-c01-verify-20261222-consolidation-02-postgres-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:33:50.921082556Z",
+    "finishedAt": "2026-12-22T07:33:50.362438054Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "b3532d82d11c",
+    "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "mounts": [
+      {
+        "name": "documentassistant-c01-verify-20261222-consolidation-02_postgres-data",
+        "destination": "/var/lib/postgresql/data",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "rabbitmq": {
+    "id": "6f0afe150343ea68687b824a07bce791dc6cdc967c096e6b28cd2709ec93cb2f",
+    "name": "/documentassistant-c01-verify-20261222-consolidation-02-rabbitmq-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T07:33:51.994402663Z",
+    "finishedAt": "2026-12-22T07:33:49.333081625Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "rabbitmq",
+    "image": "sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20",
+    "mounts": [
+      {
+        "name": "documentassistant-c01-verify-20261222-consolidation-02_rabbit-data",
+        "destination": "/var/lib/rabbitmq",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "runtimeVersions": {
+    "node": "v24.24.0",
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "rabbitmq": "4.2.9"
+  }
+}

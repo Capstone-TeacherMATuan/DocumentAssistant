@@ -1,0 +1,124 @@
+{
+  "gateway": {
+    "oneoff": false,
+    "id": "c2694ac5dc6d46b408c17229d8fc9a9ef537da9fbeb7061b1b84e449a2532901",
+    "name": "/documentassistant-c01-verify-20261222-nack-fix-075017-run3-gateway-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T08:10:12.485947854Z",
+    "finishedAt": "2026-12-22T08:10:12.183702926Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "c2694ac5dc6d",
+    "image": "sha256:7d0507a2a248d0f24adfdd4b23fea0576d41a70434281f00f50ded6d45ed5853",
+    "mounts": [],
+    "configuration": []
+  },
+  "document": {
+    "oneoff": false,
+    "id": "271bba3f87aaccdbd41b5c0a1c1228e8e939dd08610c785d9f81fa22f533caaa",
+    "name": "/documentassistant-c01-verify-20261222-nack-fix-075017-run3-document-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T08:10:12.590182061Z",
+    "finishedAt": "2026-12-22T08:10:12.195421978Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "unless-stopped",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "271bba3f87aa",
+    "image": "sha256:ed8e2f0719b6f403fa2cf0c6370fe1113070ce6413e8ee45b39b6bc0fc18d230",
+    "mounts": [],
+    "configuration": [
+      "TEST_HOOKS=true",
+      "PROCESSING_TIMEOUT_MS=2000",
+      "RETRY_BASE_MS=300",
+      "MAX_ATTEMPTS=3"
+    ]
+  },
+  "worker": {
+    "oneoff": false,
+    "id": "27f929f15929a6aafc344e16f5af969c6cc68a59dc14750302745be60c770785",
+    "name": "/documentassistant-c01-verify-20261222-nack-fix-075017-run3-worker-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T08:10:11.187328003Z",
+    "finishedAt": "2026-12-22T08:10:02.389287762Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "27f929f15929",
+    "image": "sha256:abc923250b09e1e4a58faf9d4661d39fc907e9784eb02d65c81f2f57f191a4e3",
+    "mounts": [],
+    "configuration": [
+      "PROCESSING_TIMEOUT_MS=2000",
+      "MAX_ATTEMPTS=3",
+      "RETRY_BASE_MS=300",
+      "TEST_HOOKS=true"
+    ]
+  },
+  "postgres": {
+    "oneoff": false,
+    "id": "8a10d25503ab085df041634a0f79435a589edcf97fa20cbba5317c59e462c1b5",
+    "name": "/documentassistant-c01-verify-20261222-nack-fix-075017-run3-postgres-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T08:10:04.612397464Z",
+    "finishedAt": "2026-12-22T08:10:04.230687021Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "8a10d25503ab",
+    "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "mounts": [
+      {
+        "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3_postgres-data",
+        "destination": "/var/lib/postgresql/data",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "rabbitmq": {
+    "oneoff": false,
+    "id": "8d0bbdca358dd35a7637b1fa96fe06f8b102d79de26c82e2f669bde7bee242a6",
+    "name": "/documentassistant-c01-verify-20261222-nack-fix-075017-run3-rabbitmq-1",
+    "state": "running",
+    "running": true,
+    "exitCode": 0,
+    "startedAt": "2026-12-22T08:10:05.083090679Z",
+    "finishedAt": "2026-12-22T08:10:03.622162778Z",
+    "restartCount": 0,
+    "restartPolicy": {
+      "Name": "no",
+      "MaximumRetryCount": 0
+    },
+    "hostname": "rabbitmq",
+    "image": "sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20",
+    "mounts": [
+      {
+        "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3_rabbit-data",
+        "destination": "/var/lib/rabbitmq",
+        "type": "volume"
+      }
+    ],
+    "configuration": []
+  },
+  "runtimeVersions": {
+    "node": "v24.24.0",
+    "postgres": "17.12 (Debian 17.12-1.pgdg12+1)",
+    "rabbitmq": "4.2.9"
+  }
+}

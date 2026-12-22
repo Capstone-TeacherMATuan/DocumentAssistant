@@ -1,0 +1,3 @@
+# Historical source snapshot
+
+Captured on 22 December 2026. These files preserve the original evidence and scripts byte for byte, including historical paths, failed preliminary probes and the unresolved NACK finding. Do not run archived scripts: their relative evidence paths and Docker project names belong to the historical run. Use ../../verification/README.md for the adapted target-only harness. No original credential values were discovered; connection URLs in captured command evidence were already redacted by the source harness. Synthetic local demonstration defaults in original scripts are not deployment credentials.

@@ -1,0 +1,6 @@
+2026-12-22T08:00:35.100837463Z {"level":30,"time":1797926435100,"service":"worker.js","msg":"worker consuming"}
+2026-12-22T08:00:37.181916449Z {"level":30,"time":1797926437181,"service":"worker.js","msg":"worker consuming"}
+2026-12-22T08:00:37.206762208Z {"level":30,"time":1797926437206,"service":"worker.js","jobId":"b3c264f3-d115-4bc9-9694-44ac68afbeb7","correlationId":"reverify-5239a252-ebc1-42b0-9ef5-5c3656889712","generation":0,"version":0,"redelivered":false,"msg":"contention_delivery"}
+2026-12-22T08:00:37.212432896Z {"level":30,"time":1797926437212,"service":"worker.js","jobId":"b3c264f3-d115-4bc9-9694-44ac68afbeb7","correlationId":"reverify-5239a252-ebc1-42b0-9ef5-5c3656889712","generation":0,"retry":1,"backoff":300,"msg":"contention_scheduled"}
+2026-12-22T08:00:37.602565763Z {"level":30,"time":1797926437601,"service":"worker.js","jobId":"b3c264f3-d115-4bc9-9694-44ac68afbeb7","correlationId":"reverify-5239a252-ebc1-42b0-9ef5-5c3656889712","redelivered":false,"generation":0,"msg":"delivery"}
+2026-12-22T08:00:37.608551676Z {"level":30,"time":1797926437608,"service":"worker.js","jobId":"b3c264f3-d115-4bc9-9694-44ac68afbeb7","correlationId":"reverify-5239a252-ebc1-42b0-9ef5-5c3656889712","status":"completed","msg":"duplicate_suppressed"}

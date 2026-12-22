@@ -1,0 +1,195 @@
+ Image c01-test-migrate Building 
+ Image c01-test-document Building 
+ Image c01-test-worker Building 
+ Image c01-test-gateway Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.90kB done
+#1 DONE 0.0s
+
+#2 [worker internal] load build definition from Dockerfile
+#2 transferring dockerfile: 566B done
+#2 DONE 0.0s
+
+#3 [worker internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 1.5s
+
+#4 [worker internal] load .dockerignore
+#4 transferring context: 77B done
+#4 DONE 0.0s
+
+#5 [gateway internal] load build context
+#5 transferring context: 109.54kB 0.0s done
+#5 DONE 0.0s
+
+#6 [document build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#6 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#6 DONE 0.0s
+
+#7 [migrate build 2/8] WORKDIR /app
+#7 CACHED
+
+#8 [document build 3/8] COPY package*.json ./
+#8 DONE 0.0s
+
+#9 [document build 4/8] RUN npm ci
+#9 7.454 
+#9 7.454 added 165 packages, and audited 166 packages in 7s
+#9 7.455 
+#9 7.455 51 packages are looking for funding
+#9 7.455   run `npm fund` for details
+#9 7.456 
+#9 7.456 found 0 vulnerabilities
+#9 7.457 npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+#9 7.457 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#9 7.457 npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+#9 7.457 npm warn install-scripts
+#9 7.457 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#9 7.459 npm notice
+#9 7.459 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#9 7.459 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#9 7.459 npm notice To update run: npm install -g npm@12.2.3
+#9 7.459 npm notice
+#9 DONE 7.7s
+
+#10 [gateway build 5/8] COPY tsconfig.json ./
+#10 DONE 0.1s
+
+#11 [gateway build 6/8] COPY src ./src
+#11 DONE 0.0s
+
+#12 [document build 7/8] COPY migrations ./migrations
+#12 DONE 0.0s
+
+#13 [gateway build 8/8] RUN npm run build && npm prune --omit=dev
+#13 0.259 
+#13 0.259 > c01-backend-reliability-poc@0.1.0 build
+#13 0.259 > tsc -p tsconfig.json
+#13 0.259 
+#13 4.270 
+#13 4.270 removed 61 packages, and audited 105 packages in 3s
+#13 4.270 
+#13 4.270 33 packages are looking for funding
+#13 4.270   run `npm fund` for details
+#13 4.271 
+#13 4.271 found 0 vulnerabilities
+#13 4.273 npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+#13 4.273 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#13 4.273 npm warn install-scripts
+#13 4.273 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#13 DONE 4.3s
+
+#14 [gateway stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#14 DONE 0.4s
+
+#15 [gateway stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#15 DONE 0.1s
+
+#16 [gateway stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#16 DONE 0.1s
+
+#17 [gateway stage-1 6/6] COPY --chown=node:node package.json ./
+#17 DONE 0.1s
+
+#18 [gateway] exporting to image
+#18 exporting layers
+#18 exporting layers 1.2s done
+#18 exporting manifest sha256:24c5f8dfd2edbbe46eb98c7a8b1892f89f0b19f98c467860b434e12b17b7dcde 0.0s done
+#18 exporting config sha256:84d590bafaf4a624d59bd52f262c573522465521bb2887e2219b5c3e9a581a61 0.1s done
+#18 exporting attestation manifest sha256:a530d7d49235d5b0c77d238f179115746059bee629f903ce937b684858b0f6a0
+#18 exporting attestation manifest sha256:a530d7d49235d5b0c77d238f179115746059bee629f903ce937b684858b0f6a0 0.1s done
+#18 exporting manifest list sha256:49540f888063d0c179939484782606f4f76117f3e07ed17fbe6831734d07ea54 0.0s done
+#18 naming to docker.io/library/c01-test-gateway:latest 0.0s done
+#18 unpacking to docker.io/library/c01-test-gateway:latest
+#18 unpacking to docker.io/library/c01-test-gateway:latest 0.7s done
+#18 DONE 2.2s
+
+#19 [worker] exporting to image
+#19 exporting layers 1.2s done
+#19 exporting manifest sha256:c00f72438a829f2dadba1742a0b931ab73100c845226d068ee4650c4b486efda 0.0s done
+#19 exporting config sha256:c85f4dfa08a913cd9d2f705bfaab9ca9efdd2e38511927edde01b3f9210e467c 0.1s done
+#19 exporting attestation manifest sha256:a52b7aabb98428163938d56d86277087dc5b6bab18f783107875336cdce6196e 0.1s done
+#19 exporting manifest list sha256:cb39f971edd451be4b3fd51b6a7163f24408bcca342899a3bba6769420e9c1b1 0.0s done
+#19 naming to docker.io/library/c01-test-worker:latest 0.0s done
+#19 unpacking to docker.io/library/c01-test-worker:latest 0.7s done
+#19 DONE 2.2s
+
+#20 [migrate] exporting to image
+#20 exporting layers 1.2s done
+#20 exporting manifest sha256:e5b2e8c5309f5c27f76d5c61f94587fd8206ad5ec76e87e5c631a94be78b0a80 0.0s done
+#20 exporting config sha256:bcadef6b91ad789ffaddd6b1028f6f803bb9a52dee70952da1f9bbce93eb05c3 0.1s done
+#20 exporting attestation manifest sha256:7cefdb1a69e2b254d7a30336b90b4b7db01506d0170705edc38585ac8cb83aea 0.1s done
+#20 exporting manifest list sha256:5d2852e6dcd26635f4841df850bd8cf59534575a239f84854c1d47d0f8c875c4 0.0s done
+#20 naming to docker.io/library/c01-test-migrate:latest 0.0s done
+#20 unpacking to docker.io/library/c01-test-migrate:latest 0.7s done
+#20 DONE 2.3s
+
+#21 [document] exporting to image
+#21 exporting layers 1.2s done
+#21 exporting manifest sha256:140d04904699cff666c8ca393347d1ff6ee793c2cdddc7009f35e38e978d6001 0.1s done
+#21 exporting config sha256:6ad1730ce025feec378039282b041fa5de0c5572c17596c21bec1f40635161ce 0.0s done
+#21 exporting attestation manifest sha256:8a37cb0fa4eff01a02816421c7a649db4d2203198f32d2804c27e45e667c739c 0.1s done
+#21 exporting manifest list sha256:5ba469ec9d981dc9addb97516b7f61ccb98224dd48c631280e4df0658dddbbdc 0.0s done
+#21 naming to docker.io/library/c01-test-document:latest done
+#21 unpacking to docker.io/library/c01-test-document:latest 0.7s done
+#21 DONE 2.3s
+
+#22 [gateway] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [worker] resolving provenance for metadata file
+#23 DONE 0.1s
+
+#24 [migrate] resolving provenance for metadata file
+#24 DONE 0.1s
+
+#25 [document] resolving provenance for metadata file
+#25 DONE 0.0s
+ Image c01-test-worker Built 
+ Image c01-test-migrate Built 
+ Image c01-test-document Built 
+ Image c01-test-gateway Built 
+ Container c01-test-postgres-1 Running 
+ Container c01-test-rabbitmq-1 Recreate 
+ Container c01-test-migrate-1 Recreate 
+ Container c01-test-migrate-1 Recreated 
+ Container c01-test-rabbitmq-1 Recreated 
+ Container c01-test-worker-1 Recreate 
+ Container c01-test-document-1 Recreate 
+ Container c01-test-document-1 Recreated 
+ Container c01-test-gateway-1 Recreate 
+ Container c01-test-worker-1 Recreated 
+ Container c01-test-gateway-1 Recreated 
+ Container c01-test-rabbitmq-1 Starting 
+ Container c01-test-postgres-1 Waiting 
+ Container c01-test-rabbitmq-1 Started 
+ Container c01-test-postgres-1 Healthy 
+ Container c01-test-migrate-1 Starting 
+ Container c01-test-migrate-1 Started 
+ Container c01-test-migrate-1 Waiting 
+ Container c01-test-rabbitmq-1 Waiting 
+ Container c01-test-rabbitmq-1 Waiting 
+ Container c01-test-migrate-1 Waiting 
+ Container c01-test-migrate-1 Exited 
+ Container c01-test-migrate-1 Exited 
+ Container c01-test-rabbitmq-1 Healthy 
+ Container c01-test-rabbitmq-1 Healthy 
+ Container c01-test-document-1 Starting 
+ Container c01-test-worker-1 Starting 
+ Container c01-test-document-1 Started 
+ Container c01-test-document-1 Waiting 
+ Container c01-test-worker-1 Started 
+ Container c01-test-document-1 Healthy 
+ Container c01-test-gateway-1 Starting 
+ Container c01-test-gateway-1 Started 
+ Container c01-test-document-1 Waiting 
+ Container c01-test-worker-1 Waiting 
+ Container c01-test-gateway-1 Waiting 
+ Container c01-test-postgres-1 Waiting 
+ Container c01-test-rabbitmq-1 Waiting 
+ Container c01-test-migrate-1 Waiting 
+ Container c01-test-postgres-1 Healthy 
+ Container c01-test-migrate-1 Exited 
+ Container c01-test-rabbitmq-1 Healthy 
+ Container c01-test-worker-1 Healthy 
+ Container c01-test-document-1 Healthy 
+ Container c01-test-gateway-1 Healthy 

@@ -1,0 +1,15 @@
+
+> c01-backend-reliability-poc@0.1.0 test
+> vitest run tests/unit.test.ts --reporter=default --reporter=json --outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run3/unit.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/unit.test.ts (8 tests) 74ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  15:05:10
+   Duration  1.00s (transform 64ms, setup 0ms, import 721ms, tests 74ms, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/evidence/target-20261222-nack-fix-075017-run3/unit.json

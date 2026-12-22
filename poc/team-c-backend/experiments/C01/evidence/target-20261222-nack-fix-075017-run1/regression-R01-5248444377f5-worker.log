@@ -1,0 +1,7 @@
+2026-12-22T07:56:41.604986163Z {"level":30,"time":1797926201604,"service":"worker.js","msg":"worker consuming"}
+2026-12-22T07:56:45.697350985Z {"level":30,"time":1797926205697,"service":"worker.js","correlationId":"13aabba1-cb58-49f9-b82f-f3271c962711","method":"GET","path":"/ready","status":200,"msg":"request"}
+2026-12-22T07:56:48.359851534Z {"level":30,"time":1797926208359,"service":"worker.js","msg":"worker consuming"}
+2026-12-22T07:56:48.386122307Z {"level":30,"time":1797926208385,"service":"worker.js","jobId":"efa1b728-3980-431e-a6fc-3d675b77a4f5","correlationId":"reverify-273b99f6-970a-4101-8ac3-a3a3003e7e37","generation":0,"version":0,"redelivered":false,"msg":"contention_delivery"}
+2026-12-22T07:56:48.393672930Z {"level":30,"time":1797926208393,"service":"worker.js","jobId":"efa1b728-3980-431e-a6fc-3d675b77a4f5","correlationId":"reverify-273b99f6-970a-4101-8ac3-a3a3003e7e37","generation":0,"retry":1,"backoff":300,"msg":"contention_scheduled"}
+2026-12-22T07:56:48.711664656Z {"level":30,"time":1797926208711,"service":"worker.js","jobId":"efa1b728-3980-431e-a6fc-3d675b77a4f5","correlationId":"reverify-273b99f6-970a-4101-8ac3-a3a3003e7e37","redelivered":false,"generation":0,"msg":"delivery"}
+2026-12-22T07:56:48.717322133Z {"level":30,"time":1797926208716,"service":"worker.js","jobId":"efa1b728-3980-431e-a6fc-3d675b77a4f5","correlationId":"reverify-273b99f6-970a-4101-8ac3-a3a3003e7e37","status":"completed","msg":"duplicate_suppressed"}

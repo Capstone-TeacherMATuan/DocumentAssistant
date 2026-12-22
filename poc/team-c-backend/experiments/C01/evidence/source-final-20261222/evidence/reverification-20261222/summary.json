@@ -1,0 +1,159 @@
+{
+  "recordedAt": "2026-12-22T07:17:59.958Z",
+  "automated": {
+    "unitPassed": 7,
+    "unitFailed": 0,
+    "integrationPassed": 11,
+    "integrationFailed": 0
+  },
+  "independent": [
+    {
+      "scenario": "I01 happy path and persisted result",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:31.561Z",
+      "finishedAt": "2026-12-22T07:12:32.481Z",
+      "jobId": "6563c5b1-f7cf-4d40-9e6b-18b987bd3e52",
+      "correlationId": "reverify-0ece5ed0-5552-4c42-9237-fab53131348a",
+      "finalStatus": "completed",
+      "attempts": 1,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I02 concurrent HTTP idempotency and duplicate delivery",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:32.483Z",
+      "finishedAt": "2026-12-22T07:12:33.636Z",
+      "jobId": "80641bbd-142d-4eae-8321-28caab6eadcf",
+      "correlationId": "reverify-74be3a7e-f26d-4dd6-b7bc-60b07fee72e7",
+      "finalStatus": "completed",
+      "attempts": 1,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I03 transient timeout, successful retry, stale duplicate cannot skip backoff",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:33.638Z",
+      "finishedAt": "2026-12-22T07:12:42.154Z",
+      "jobId": "25a78811-d369-47e4-b7ab-8eaf97cdaa46",
+      "correlationId": "reverify-23b508b5-9162-4c1c-81dc-02daec5bf794",
+      "finalStatus": "completed",
+      "attempts": 2,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I04 permanent failure, bounded attempts, actual persistent DLQ metadata",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:42.155Z",
+      "finishedAt": "2026-12-22T07:12:47.252Z",
+      "jobId": "66664677-9e5e-4abb-a689-aac9e0bf9e21",
+      "correlationId": "reverify-75cc20ad-e546-4c89-a2a9-0cd5fd8201f0",
+      "finalStatus": "failed",
+      "attempts": 3,
+      "resultCount": 0
+    },
+    {
+      "scenario": "I05 crash before result commit inspected while worker remains stopped",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:47.254Z",
+      "finishedAt": "2026-12-22T07:12:52.650Z",
+      "jobId": "bfc6fc15-0c8e-4ab1-820d-1e9e04e0465b",
+      "correlationId": "reverify-16bcf3f7-5a12-4e51-8aea-abf808c8472a",
+      "finalStatus": "completed",
+      "attempts": 2,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I06 crash after commit before ACK inspected while worker remains stopped",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:52.652Z",
+      "finishedAt": "2026-12-22T07:12:58.869Z",
+      "jobId": "9a9fc8ed-b54f-4ff8-a5ab-929f0010f5f9",
+      "correlationId": "reverify-d54aa1b2-2dc7-414b-be91-8b0cd9df2415",
+      "finalStatus": "completed",
+      "attempts": 1,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I07 result insert blocked: broker retains unACKed delivery until commit",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:12:58.871Z",
+      "finishedAt": "2026-12-22T07:13:09.327Z",
+      "jobId": "eb10357d-8ab4-4c17-98e1-737d09f9e452",
+      "correlationId": "reverify-04433219-2475-46be-b484-0bbbad298400",
+      "finalStatus": "completed",
+      "attempts": 1,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I08 external SIGKILL at blocked result insert: no loss or duplicate effect",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:13:09.330Z",
+      "finishedAt": "2026-12-22T07:13:24.073Z",
+      "jobId": "8590b855-6491-498a-b09a-f0e67b4fac94",
+      "correlationId": "reverify-962bf2e0-b570-456e-9183-c63bf3c771f1",
+      "finalStatus": "completed",
+      "attempts": 2,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I09 retry transaction blocked: failed delivery stays unACKed until durable retry intent",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:13:24.076Z",
+      "finishedAt": "2026-12-22T07:13:34.348Z",
+      "jobId": "74bd37b4-2a9b-452e-a6d3-9554a4a36df0",
+      "correlationId": "reverify-5f28129e-98e8-4008-acf7-28931c406740",
+      "finalStatus": "failed",
+      "attempts": 3,
+      "resultCount": 0
+    },
+    {
+      "scenario": "I10 NACK lock contention requeues without duplicate work, resumes on lock release",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:13:34.350Z",
+      "finishedAt": "2026-12-22T07:13:43.380Z",
+      "jobId": "e1a9f8b1-bc2e-476b-bbd7-a1e7a273829f",
+      "correlationId": "reverify-f6d3a625-45b1-4cfc-96d7-f224a58bb17e",
+      "finalStatus": "completed",
+      "attempts": 1,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I11 three confirmed jobs survive broker restart and container replacement",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:13:43.383Z",
+      "finishedAt": "2026-12-22T07:14:05.010Z",
+      "jobId": "e4d11511-b163-4689-a15f-668863156e43",
+      "correlationId": "reverify-af9faa8a-cfd7-4871-8568-3bef9d4a1cf4"
+    },
+    {
+      "scenario": "I12 broker offline, unpublished outbox survives database and service restarts",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:14:05.014Z",
+      "finishedAt": "2026-12-22T07:14:21.236Z",
+      "jobId": "898a24bf-e806-4bbf-9c70-01fa25f45352",
+      "correlationId": "reverify-b243aae5-3242-468d-8076-6186764d9cfa",
+      "finalStatus": "completed",
+      "attempts": 1,
+      "resultCount": 1
+    },
+    {
+      "scenario": "I13 malformed envelope reaches DLQ and does not loop in work queue",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:14:21.239Z",
+      "finishedAt": "2026-12-22T07:14:23.381Z"
+    },
+    {
+      "scenario": "I14 database and queue consistency after all probes",
+      "status": "PASS",
+      "startedAt": "2026-12-22T07:14:23.384Z",
+      "finishedAt": "2026-12-22T07:14:24.138Z"
+    }
+  ],
+  "globalBoundedRequeue": "FAIL: lock-contention NACK has no finite cap; observed six redeliveries with attempts zero",
+  "safety": {
+    "sourceUnchanged": true,
+    "existingC01Unchanged": true,
+    "noVolumesDeleted": true,
+    "temporaryContainersRemoved": true
+  }
+}

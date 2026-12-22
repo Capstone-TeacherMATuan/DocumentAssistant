@@ -1,0 +1,123 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.37kB done
+#1 DONE 0.0s
+
+#2 [gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 566B 0.1s done
+#2 DONE 0.3s
+
+#3 [gateway internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 1.8s
+
+#4 [gateway internal] load .dockerignore
+#4 transferring context: 115B done
+#4 DONE 0.0s
+
+#5 [document internal] load build context
+#5 transferring context: 599B done
+#5 DONE 0.0s
+
+#6 [migrate build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#6 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#6 DONE 0.0s
+
+#7 [document stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#7 CACHED
+
+#8 [document build 6/8] COPY src ./src
+#8 CACHED
+
+#9 [document build 4/8] RUN npm ci
+#9 CACHED
+
+#10 [document stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#10 CACHED
+
+#11 [document stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#11 CACHED
+
+#12 [document build 7/8] COPY migrations ./migrations
+#12 CACHED
+
+#13 [document build 5/8] COPY tsconfig.json ./
+#13 CACHED
+
+#14 [document build 2/8] WORKDIR /app
+#14 CACHED
+
+#15 [document build 3/8] COPY package*.json ./
+#15 CACHED
+
+#16 [document build 8/8] RUN npm run build && npm prune --omit=dev
+#16 CACHED
+
+#17 [migrate stage-1 6/6] COPY --chown=node:node package.json ./
+#17 CACHED
+
+#18 [gateway] exporting to image
+#18 exporting layers 0.0s done
+#18 exporting manifest sha256:e4d134f2c65217ffddfcd4639c7b36a6601fba7f4be031a0ab6dfed24a2deb3b 0.0s done
+#18 exporting config sha256:07b9f1ca3d6dd88beac656aa018d5c0027bbab0de9f8ed042d7b2eaf2c67c13f
+#18 exporting config sha256:07b9f1ca3d6dd88beac656aa018d5c0027bbab0de9f8ed042d7b2eaf2c67c13f 0.1s done
+#18 exporting attestation manifest sha256:4a0038c0a02fa77e358844a5dd63d7acc2440ec20dc15f9f5db2b347f10a426c
+#18 exporting attestation manifest sha256:4a0038c0a02fa77e358844a5dd63d7acc2440ec20dc15f9f5db2b347f10a426c 0.1s done
+#18 exporting manifest list sha256:e870109c3d16bdea9ee73e298459f6562eed4d6e483ec627ddc34ee6961d7ee6
+#18 exporting manifest list sha256:e870109c3d16bdea9ee73e298459f6562eed4d6e483ec627ddc34ee6961d7ee6 0.1s done
+#18 naming to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-gateway:latest 0.0s done
+#18 unpacking to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-gateway:latest
+#18 unpacking to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-gateway:latest 0.0s done
+#18 DONE 0.5s
+
+#19 [migrate] exporting to image
+#19 exporting layers done
+#19 exporting manifest sha256:012220224268463e8b12fc434d71620d2a72378f124b0595f468c0ded1244909 0.1s done
+#19 exporting config sha256:92002a2eaf3a3bcee9f1c9abd2b176e6380d5013ab9661e5a2d8f79a1ed6ef81 0.1s done
+#19 exporting attestation manifest sha256:9e542e1f3087c182292c8d2d90357f1a30749b59902c6f8b2e45fbb4b0fce77d 0.1s done
+#19 exporting manifest list sha256:4f9944ba1b13831b3812299e54a3710ae73b04db108038719dc7ed6cd432cba5 0.1s done
+#19 naming to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-migrate:latest 0.0s done
+#19 unpacking to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-migrate:latest 0.0s done
+#19 DONE 0.5s
+
+#20 [document] exporting to image
+#20 exporting layers done
+#20 exporting manifest sha256:5ba32532d12da137acb2d4da29f3c9805cdfef1c88f151980633326909c5fbf8 0.1s done
+#20 exporting config sha256:5bce67df75e7f62c92257cd917ee9c0f35d1ca1f6c9806ad78e71541d7120e95 0.1s done
+#20 exporting attestation manifest sha256:c19584c2f98bbff8b83887e8fd55f7c71e9595bfa58528d98c9f777381bec58e 0.1s done
+#20 exporting manifest list sha256:b4645cb4d836b4d73cf6551856abc72c7450d1e37a9eb3570a9a510afcad4a07 0.1s done
+#20 naming to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-document:latest 0.0s done
+#20 unpacking to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-document:latest 0.0s done
+#20 DONE 0.5s
+
+#21 [worker] exporting to image
+#21 exporting layers done
+#21 exporting manifest sha256:3a5043700e719aace7a89bc25ad60c568b09cc41da772bf65730b9d1ab862029 0.1s done
+#21 exporting config sha256:6e9aca7b30f58c32669fd7e2e808cfb2acd76a8827c95ef717faa0dff59c0b43 0.1s done
+#21 exporting attestation manifest sha256:c134145228ea2ecb945046036c7b3aa6e5538401eafa1624dbac237bd17cd862 0.1s done
+#21 exporting manifest list sha256:b4e168721388e1049ce45ec4fcaa646b383447470518dcfd386a86d093ae6c9d 0.1s done
+#21 naming to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-worker:latest 0.0s done
+#21 unpacking to docker.io/library/documentassistant-c01-verify-20261222-consolidation-01-worker:latest 0.0s done
+#21 DONE 0.5s
+
+#22 [migrate] resolving provenance for metadata file
+#22 ...
+
+#23 [document] resolving provenance for metadata file
+#23 DONE 0.2s
+
+#24 [gateway] resolving provenance for metadata file
+#24 DONE 0.1s
+
+#22 [migrate] resolving provenance for metadata file
+#22 DONE 0.2s
+
+#25 [worker] resolving provenance for metadata file
+#25 DONE 0.0s
+ Image documentassistant-c01-verify-20261222-consolidation-01-migrate Building 
+ Image documentassistant-c01-verify-20261222-consolidation-01-document Building 
+ Image documentassistant-c01-verify-20261222-consolidation-01-worker Building 
+ Image documentassistant-c01-verify-20261222-consolidation-01-gateway Building 
+ Image documentassistant-c01-verify-20261222-consolidation-01-gateway Built 
+ Image documentassistant-c01-verify-20261222-consolidation-01-migrate Built 
+ Image documentassistant-c01-verify-20261222-consolidation-01-worker Built 
+ Image documentassistant-c01-verify-20261222-consolidation-01-document Built 

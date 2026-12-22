@@ -1,0 +1,7 @@
+services:
+  postgres:
+    ports: !override ["127.0.0.1:38432:5432"]
+  rabbitmq:
+    ports: !override ["127.0.0.1:38772:5672", "127.0.0.1:38672:15672"]
+  gateway:
+    ports: !override ["127.0.0.1:38080:3000"]

@@ -1,0 +1,276 @@
+
+> c01-backend-reliability-poc@0.1.0 test:integration
+> vitest run tests/integration.test.ts tests/contention.integration.test.ts --reporter=verbose --reporter=json --outputFile=experiments/C01/evidence/target-20261222-nack-fix-075017-run1/integration.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC01/TC08 normal processing, gateway routing and end-to-end trace 317ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 concurrent idempotency and conflicting reuse 263ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC03 duplicate broker delivery suppresses business side effects 255ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02 crash before result commit redelivers and recovers 1930ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC03 crash after commit before ACK suppresses redelivery 1523ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC04 timeout cancels processing and retries only to the limit 7272ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC05/TC06 repeated failures stop at limit and reach actual DLQ 2525ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC02/TC07 external SIGKILL during processing recovers after worker restart 5665ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 durable queued job survives RabbitMQ and Document Service restart 21334ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > TC07 PostgreSQL restart retains pending job and outbox 13070ms
+ ✓ tests/integration.test.ts > real PostgreSQL + RabbitMQ + service failure acceptance > validates API errors and serves OpenAPI 22ms
+ × tests/contention.integration.test.ts > independent Docker contention regression > R01 verifies real containers and durable database/broker state 14841ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+2 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R02 verifies real containers and durable database/broker state 13316ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+2 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R03 verifies real containers and durable database/broker state 7415ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R04 verifies real containers and durable database/broker state 14864ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R05 verifies real containers and durable database/broker state 20038ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R06 verifies real containers and durable database/broker state 3232ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R07 verifies real containers and durable database/broker state 3641ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ × tests/contention.integration.test.ts > independent Docker contention regression > R08 verifies real containers and durable database/broker state 13062ms
+   → Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  8 failed | 11 passed (19)
+   Start at  14:55:39
+   Duration  148.02s (transform 60ms, setup 0ms, import 197ms, tests 147.19s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/evidence/target-20261222-nack-fix-075017-run1/integration.json
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 8 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R01 verifies real containers and durable database/broker state
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R02 verifies real containers and durable database/broker state
+Error: Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+2 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ ❯ container experiments/C01/verification/probe-lib.mjs:92:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 1, killed: false, signal: null, cmd: 'C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs', stdout: 'PASS: R01 two actual workers respect active ownership and complete once\n', stderr: 'node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: Expected one worker container\r\n\r\n2 !== 1\r\n\r\n    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)\r\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\r\n    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {\r\n  generatedMessage: false,\r\n  code: \'ERR_ASSERTION\',\r\n  actual: 2,\r\n  expected: 1,\r\n  operator: \'strictEqual\',\r\n  diff: \'simple\'\r\n}\r\n\r\nNode.js v24.11.0\r\n' }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R03 verifies real containers and durable database/broker state
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R04 verifies real containers and durable database/broker state
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R05 verifies real containers and durable database/broker state
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R06 verifies real containers and durable database/broker state
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R07 verifies real containers and durable database/broker state
+ FAIL  tests/contention.integration.test.ts > independent Docker contention regression > R08 verifies real containers and durable database/broker state
+Error: Command failed: C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected one worker container
+
+3 !== 1
+
+    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 3,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.11.0
+
+ ❯ container experiments/C01/verification/probe-lib.mjs:92:10
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 1, killed: false, signal: null, cmd: 'C:\Program Files\nodejs\node.exe experiments/C01/verification/contention-probes.mjs', stdout: 'FAIL: R03 actual owner SIGKILL releases ownership and peer recovers\nAssertionError [ERR_ASSERTION]: Expected one worker container\n\n3 !== 1\n\n    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async R03 (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:54:48)\n    at async probe (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:147:9)\n    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:132:8\n', stderr: 'node:internal/modules/run_main:107\r\n    triggerUncaughtException(\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: Expected one worker container\r\n\r\n3 !== 1\r\n\r\n    at container (file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/probe-lib.mjs:92:10)\r\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\r\n    at async file:///D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C01/verification/contention-probes.mjs:135:57 {\r\n  generatedMessage: false,\r\n  code: \'ERR_ASSERTION\',\r\n  actual: 3,\r\n  expected: 1,\r\n  operator: \'strictEqual\',\r\n  diff: \'simple\'\r\n}\r\n\r\nNode.js v24.11.0\r\n' }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "criterion": "Bounded application contention scheduling and durable recovery",
+  "unresolved": false,
+  "jobId": "093be5b5-92a0-4470-97e7-de3bee1a87ce",
+  "contentionDeliveries": 4,
+  "scheduledRetries": 3,
+  "brokerRedeliveries": 0,
+  "processingAttempts": 0,
+  "parkedRetries": 3,
+  "resultCountWhileLocked": 0,
+  "resultCountAfterUnlock": 1
+}

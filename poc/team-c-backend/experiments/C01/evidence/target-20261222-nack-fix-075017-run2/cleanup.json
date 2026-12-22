@@ -1,0 +1,6 @@
+{
+  "recordedAt": "2026-12-22T08:04:06.298Z",
+  "project": "documentassistant-c01-verify-20261222-nack-fix-075017-run2",
+  "action": "Stopped only this verification project; all containers/volumes retained",
+  "noVolumeDeletion": true
+}
