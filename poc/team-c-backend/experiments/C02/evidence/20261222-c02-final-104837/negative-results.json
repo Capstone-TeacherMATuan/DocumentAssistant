@@ -1,0 +1,518 @@
+{
+  "recordedAt": "2026-12-22T10:51:08.246Z",
+  "negativeCases": 71,
+  "unauthorizedSuccesses": 0,
+  "records": [
+    {
+      "id": "N01 missing credentials",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N02 invalid credentials",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N03 malformed credentials",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N04 expired session",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N05 revoked session",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N06 locked existing session",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N07 locked login",
+      "status": 401,
+      "expected": 401,
+      "code": "INVALID_CREDENTIALS",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N08 unlock does not resurrect revoked token",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N09 wrong password",
+      "status": 401,
+      "expected": 401,
+      "code": "INVALID_CREDENTIALS",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N10 unknown account",
+      "status": 401,
+      "expected": 401,
+      "code": "INVALID_CREDENTIALS",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N11 weak password",
+      "status": 400,
+      "expected": 400,
+      "code": "VALIDATION_ERROR",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N12 duplicate account",
+      "status": 409,
+      "expected": 409,
+      "code": "CONFLICT",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N13 role escalation at registration",
+      "status": 400,
+      "expected": 400,
+      "code": "VALIDATION_ERROR",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N14 cross tenant membership",
+      "status": 403,
+      "expected": 403,
+      "code": "TENANT_ACCESS_DENIED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N15 manipulated tenant ID",
+      "status": 403,
+      "expected": 403,
+      "code": "TENANT_ACCESS_DENIED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N16 cross tenant document ID",
+      "status": 404,
+      "expected": 404,
+      "code": "RESOURCE_NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N17 cross tenant job",
+      "status": 404,
+      "expected": 404,
+      "code": "RESOURCE_NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N18 cross tenant result",
+      "status": 404,
+      "expected": 404,
+      "code": "RESOURCE_NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N19 no membership",
+      "status": 403,
+      "expected": 403,
+      "code": "TENANT_ACCESS_DENIED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N20 member administration",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N21 member invites",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N22 member invitation revoke",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N23 role escalation",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N24 member revoke",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N25 member lock",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N26 document ownership edit",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N27 document ownership delete",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N28 forged role claims",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N29 tenant/owner body injection",
+      "status": 400,
+      "expected": 400,
+      "code": "VALIDATION_ERROR",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N30 viewer create",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N31 viewer edit",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N32 viewer delete",
+      "status": 403,
+      "expected": 403,
+      "code": "FORBIDDEN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N33 revoked membership",
+      "status": 403,
+      "expected": 403,
+      "code": "TENANT_ACCESS_DENIED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N34 final admin revoke",
+      "status": 409,
+      "expected": 409,
+      "code": "LAST_ADMIN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N35 final admin demotion",
+      "status": 409,
+      "expected": 409,
+      "code": "LAST_ADMIN",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N36 expired invite",
+      "status": 400,
+      "expected": 400,
+      "code": "INVITATION_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N37 revoked invite",
+      "status": 400,
+      "expected": 400,
+      "code": "INVITATION_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N38 invitation replay",
+      "status": 400,
+      "expected": 400,
+      "code": "INVITATION_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N39 wrong account invite",
+      "status": 400,
+      "expected": 400,
+      "code": "INVITATION_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N40 concurrent replay loser",
+      "status": 400,
+      "expected": 400,
+      "code": "INVITATION_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N41 invite admin role",
+      "status": 400,
+      "expected": 400,
+      "code": "VALIDATION_ERROR",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N42 cross tenant invitation revoke",
+      "status": 404,
+      "expected": 404,
+      "code": "INVITATION_NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N43 debt document create",
+      "status": 402,
+      "expected": 402,
+      "code": "DEBT_RESTRICTED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N44 debt invitation",
+      "status": 402,
+      "expected": 402,
+      "code": "DEBT_RESTRICTED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N45 debt permissions",
+      "status": 402,
+      "expected": 402,
+      "code": "DEBT_RESTRICTED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N46 debt invitation acceptance",
+      "status": 402,
+      "expected": 402,
+      "code": "DEBT_RESTRICTED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N47 idempotency conflict",
+      "status": 409,
+      "expected": 409,
+      "code": "IDEMPOTENCY_CONFLICT",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N48 unscoped job",
+      "status": 404,
+      "expected": 404,
+      "code": "NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N49 unscoped result",
+      "status": 404,
+      "expected": 404,
+      "code": "NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N50 unscoped submission",
+      "status": 404,
+      "expected": 404,
+      "code": "NOT_FOUND",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N51 linking requires local session",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N52 OAuth state",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N53 OAuth cookie binding",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N54 OAuth transaction expiry",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N55 OAuth bad-nonce",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N56 OAuth bad-audience",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N57 OAuth bad-issuer",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N58 OAuth expired",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N59 OAuth bad-signature",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N60 OAuth bad-pkce",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N61 unsafe automatic email linking",
+      "status": 409,
+      "expected": 409,
+      "code": "EXPLICIT_LINK_REQUIRED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N62 OAuth link account switch",
+      "status": 401,
+      "expected": 401,
+      "code": "OIDC_LINK_SESSION_CHANGED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N63 link revoked session",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N64 duplicate provider identity",
+      "status": 409,
+      "expected": 409,
+      "code": "IDENTITY_ALREADY_LINKED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N65 OAuth callback replay",
+      "status": 400,
+      "expected": 400,
+      "code": "OIDC_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N66 locked provider identity",
+      "status": 401,
+      "expected": 401,
+      "code": "UNAUTHENTICATED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N67 fake tenant",
+      "status": 403,
+      "expected": 403,
+      "code": "TENANT_ACCESS_DENIED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N68 malformed tenant",
+      "status": 400,
+      "expected": 400,
+      "code": "VALIDATION_ERROR",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N69 unknown invite",
+      "status": 400,
+      "expected": 400,
+      "code": "INVITATION_INVALID",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N70 tenant admin cannot globally lock multi-tenant account",
+      "status": 403,
+      "expected": 403,
+      "code": "LOCK_SCOPE_DENIED",
+      "unauthorizedSuccess": false
+    },
+    {
+      "id": "N71 revoked secondary membership",
+      "status": 403,
+      "expected": 403,
+      "code": "TENANT_ACCESS_DENIED",
+      "unauthorizedSuccess": false
+    }
+  ],
+  "positiveCases": [
+    "P01",
+    "P02",
+    "P03 lock/unlock/new login",
+    "P04 registration",
+    "P05 viewer read",
+    "P06 reinvitation",
+    "P07 invitation acceptance",
+    "P08 one concurrent acceptance",
+    "P09 debt read remains allowed",
+    "P10 explicit OIDC link and provider login",
+    "P11 multi tenant membership/revocation",
+    "P12 Swagger/audit"
+  ]
+}

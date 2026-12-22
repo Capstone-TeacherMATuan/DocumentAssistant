@@ -1,0 +1,168 @@
+[
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 17:50:25 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "59c4f924d964",
+    "Image": "documentassistant-20261222-c02-final-104837-document",
+    "Labels": "desktop.docker.io/ports.scheme=v2,com.docker.compose.config-hash=31c23c5acca74f20ef34310cc49e32ba8faa6572736abc82b0773975380c1be6,com.docker.compose.depends_on=rabbitmq:service_healthy:false,migrate:service_completed_successfully:false,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\compose.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.c02.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.oidc-test.yaml,com.docker.compose.service=document,com.docker.compose.version=5.0.2,com.docker.compose.container-number=1,com.docker.compose.image=sha256:20e9975a089a1ff64411eecbfe3571719d04f940a4a0175531b08d52b4f57227,com.docker.compose.project=documentassistant-20261222-c02-final-104837,com.docker.compose.project.working_dir=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-20261222-c02-final-104837-document-1",
+    "Names": "documentassistant-20261222-c02-final-104837-document-1",
+    "Networks": "documentassistant-20261222-c02-final-104837_default",
+    "Ports": "",
+    "Project": "documentassistant-20261222-c02-final-104837",
+    "Publishers": [],
+    "RunningFor": "43 seconds ago",
+    "Service": "document",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 31 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 17:50:26 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "7e50b6ae9344",
+    "Image": "documentassistant-20261222-c02-final-104837-gateway",
+    "Labels": "com.docker.compose.project=documentassistant-20261222-c02-final-104837,com.docker.compose.project.config_files=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\compose.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.c02.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.oidc-test.yaml,com.docker.compose.depends_on=document:service_healthy:false,com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend,com.docker.compose.service=gateway,com.docker.compose.version=5.0.2,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/3000/tcp=127.0.0.1:48080,com.docker.compose.config-hash=0c03d5388a1350826f0fa9d44ec556dfff56ce0ac6332d60fbd6846305d8608b,com.docker.compose.container-number=1,com.docker.compose.image=sha256:3e205d5c4cd12d4cfdb5efa3b24e6e6c134a7f373e5257495e3d31a65d9bcd69",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-20261222-c02-final-104837-gateway-1",
+    "Names": "documentassistant-20261222-c02-final-104837-gateway-1",
+    "Networks": "documentassistant-20261222-c02-final-104837_default",
+    "Ports": "127.0.0.1:48080->3000/tcp",
+    "Project": "documentassistant-20261222-c02-final-104837",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 3000,
+        "PublishedPort": 48080,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "42 seconds ago",
+    "Service": "gateway",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 25 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 17:50:24 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "f403736bbed6",
+    "Image": "documentassistant-20261222-c02-final-104837-oidc",
+    "Labels": "com.docker.compose.project.config_files=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\compose.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.c02.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.oidc-test.yaml,com.docker.compose.project.working_dir=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend,com.docker.compose.service=oidc,com.docker.compose.version=5.0.2,desktop.docker.io/ports/3000/tcp=127.0.0.1:48081,com.docker.compose.config-hash=43f01befe58a73b004d59309e0861387dc2fbd0c429a7bb7f923410d152ea1a5,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:e471bc054a333005800ab91c61093d6b0591699d45a28a99ff49e6f1e2f805f2,com.docker.compose.oneoff=False,com.docker.compose.project=documentassistant-20261222-c02-final-104837,desktop.docker.io/ports.scheme=v2",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-20261222-c02-final-104837-oidc-1",
+    "Names": "documentassistant-20261222-c02-final-104837-oidc-1",
+    "Networks": "documentassistant-20261222-c02-final-104837_default",
+    "Ports": "127.0.0.1:48081->3000/tcp",
+    "Project": "documentassistant-20261222-c02-final-104837",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 3000,
+        "PublishedPort": 48081,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "44 seconds ago",
+    "Service": "oidc",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 41 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 17:50:24 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "642d89bcc50e",
+    "Image": "postgres:17-bookworm",
+    "Labels": "com.docker.compose.config-hash=74fbd5fd409353990c715f646039a6ad379a827aad90be1542a9c51d4536866f,com.docker.compose.container-number=1,com.docker.compose.depends_on=,com.docker.compose.image=sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8,com.docker.compose.project=documentassistant-20261222-c02-final-104837,com.docker.compose.project.config_files=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\compose.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.c02.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.oidc-test.yaml,com.docker.compose.project.working_dir=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend,desktop.docker.io/ports/5432/tcp=127.0.0.1:48432,com.docker.compose.oneoff=False,com.docker.compose.service=postgres,com.docker.compose.version=5.0.2,desktop.docker.io/ports.scheme=v2",
+    "LocalVolumes": "1",
+    "Mounts": "documentassist…",
+    "Name": "documentassistant-20261222-c02-final-104837-postgres-1",
+    "Names": "documentassistant-20261222-c02-final-104837-postgres-1",
+    "Networks": "documentassistant-20261222-c02-final-104837_default",
+    "Ports": "127.0.0.1:48432->5432/tcp",
+    "Project": "documentassistant-20261222-c02-final-104837",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 5432,
+        "PublishedPort": 48432,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "44 seconds ago",
+    "Service": "postgres",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 41 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 17:50:24 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "89012299f67a",
+    "Image": "rabbitmq:4.2-management",
+    "Labels": "com.docker.compose.version=5.0.2,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/5672/tcp=127.0.0.1:48772,org.opencontainers.image.version=24.04,com.docker.compose.config-hash=ddbf32a90f527817cc6f1e13b15c1b2b795388c2288eea7152ad30308156478f,com.docker.compose.depends_on=,com.docker.compose.image=sha256:576aeaa75079aaa056cbec02de01327105d9c4dac6ab5281fc837993d0dacc20,com.docker.compose.oneoff=False,com.docker.compose.project.config_files=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\compose.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.c02.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.oidc-test.yaml,com.docker.compose.project.working_dir=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend,com.docker.compose.service=rabbitmq,desktop.docker.io/ports/15672/tcp=127.0.0.1:48672,com.docker.compose.container-number=1,com.docker.compose.project=documentassistant-20261222-c02-final-104837",
+    "LocalVolumes": "1",
+    "Mounts": "documentassist…",
+    "Name": "documentassistant-20261222-c02-final-104837-rabbitmq-1",
+    "Names": "documentassistant-20261222-c02-final-104837-rabbitmq-1",
+    "Networks": "documentassistant-20261222-c02-final-104837_default",
+    "Ports": "127.0.0.1:48772->5672/tcp, 127.0.0.1:48672->15672/tcp",
+    "Project": "documentassistant-20261222-c02-final-104837",
+    "Publishers": [
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 5672,
+        "PublishedPort": 48772,
+        "Protocol": "tcp"
+      },
+      {
+        "URL": "127.0.0.1",
+        "TargetPort": 15672,
+        "PublishedPort": 48672,
+        "Protocol": "tcp"
+      }
+    ],
+    "RunningFor": "44 seconds ago",
+    "Service": "rabbitmq",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 41 seconds (healthy)"
+  },
+  {
+    "Command": "\"docker-entrypoint.s…\"",
+    "CreatedAt": "2026-12-22 17:50:25 +0700 +07",
+    "ExitCode": 0,
+    "Health": "healthy",
+    "ID": "0b72c7db2800",
+    "Image": "documentassistant-20261222-c02-final-104837-worker",
+    "Labels": "com.docker.compose.oneoff=False,com.docker.compose.project.working_dir=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend,com.docker.compose.version=5.0.2,desktop.docker.io/ports.scheme=v2,com.docker.compose.project=documentassistant-20261222-c02-final-104837,com.docker.compose.project.config_files=D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\compose.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.c02.yaml,D:\\MAY\\Temp\\DocumentAssistant\\poc\\team-c-backend\\experiments\\C02\\compose.oidc-test.yaml,com.docker.compose.service=worker,com.docker.compose.config-hash=7da4e93b2dc6c46d872d558b4bd9884eb097cdd9f6c24d2680ff956149b4cad2,com.docker.compose.container-number=1,com.docker.compose.depends_on=rabbitmq:service_healthy:false,migrate:service_completed_successfully:false,com.docker.compose.image=sha256:f9b309c85cbdc48247cbfa2de80d86fe0815d94ee5ef78cd8b73ccfe8227b555",
+    "LocalVolumes": "0",
+    "Mounts": "",
+    "Name": "documentassistant-20261222-c02-final-104837-worker-1",
+    "Names": "documentassistant-20261222-c02-final-104837-worker-1",
+    "Networks": "documentassistant-20261222-c02-final-104837_default",
+    "Ports": "",
+    "Project": "documentassistant-20261222-c02-final-104837",
+    "Publishers": [],
+    "RunningFor": "43 seconds ago",
+    "Service": "worker",
+    "Size": "0B",
+    "State": "running",
+    "Status": "Up 31 seconds (healthy)"
+  }
+]

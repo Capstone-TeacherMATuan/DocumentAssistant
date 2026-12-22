@@ -1,0 +1,418 @@
+{
+  "recordedAt": "2026-12-22T10:49:26.247Z",
+  "project": "documentassistant-20261222-c02-final-104837",
+  "existingContainers": [
+    {
+      "id": "d4505932247d",
+      "name": "documentassistant-20261222-c02-084101-gateway-1"
+    },
+    {
+      "id": "ce0b2b0796ba",
+      "name": "documentassistant-20261222-c02-084101-document-1"
+    },
+    {
+      "id": "e212c99234c2",
+      "name": "documentassistant-20261222-c02-084101-worker-1"
+    },
+    {
+      "id": "46f1aec03f79",
+      "name": "documentassistant-20261222-c02-084101-migrate-1"
+    },
+    {
+      "id": "e414fc36d6a4",
+      "name": "documentassistant-20261222-c02-084101-postgres-1"
+    },
+    {
+      "id": "f781c2b34ba8",
+      "name": "documentassistant-20261222-c02-084101-rabbitmq-1"
+    },
+    {
+      "id": "86258b3fdbb1",
+      "name": "documentassistant-20261222-c02-084101-oidc-1"
+    },
+    {
+      "id": "8d0bbdca358d",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-rabbitmq-1"
+    },
+    {
+      "id": "25e2f9a19a52",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-crash-peer"
+    },
+    {
+      "id": "13557c7d439f",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-normal-peer"
+    },
+    {
+      "id": "c2694ac5dc6d",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-gateway-1"
+    },
+    {
+      "id": "27f929f15929",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-worker-1"
+    },
+    {
+      "id": "271bba3f87aa",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-document-1"
+    },
+    {
+      "id": "033f90ff0671",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-migrate-1"
+    },
+    {
+      "id": "8a10d25503ab",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run3-postgres-1"
+    },
+    {
+      "id": "fe0c62a78736",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-crash-peer"
+    },
+    {
+      "id": "67242336ca29",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-normal-peer"
+    },
+    {
+      "id": "0ef5f9b1a525",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-rabbitmq-1"
+    },
+    {
+      "id": "61bf027044b0",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-gateway-1"
+    },
+    {
+      "id": "bc6bd33b84f1",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-worker-1"
+    },
+    {
+      "id": "5f78ad967cd3",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-document-1"
+    },
+    {
+      "id": "df494ad80528",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-migrate-1"
+    },
+    {
+      "id": "18aa75f71b3b",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run2-postgres-1"
+    },
+    {
+      "id": "d4c0d40c4f24",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-crash-peer"
+    },
+    {
+      "id": "5248444377f5",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-normal-peer"
+    },
+    {
+      "id": "c3bf2449492e",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-rabbitmq-1"
+    },
+    {
+      "id": "a711532154e4",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-gateway-1"
+    },
+    {
+      "id": "3da37acf3905",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-document-1"
+    },
+    {
+      "id": "19ed4a7634fe",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-worker-1"
+    },
+    {
+      "id": "2be0674d49ca",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-migrate-1"
+    },
+    {
+      "id": "73dcb1663c99",
+      "name": "documentassistant-c01-verify-20261222-nack-fix-075017-run1-postgres-1"
+    },
+    {
+      "id": "6f0afe150343",
+      "name": "documentassistant-c01-verify-20261222-consolidation-02-rabbitmq-1"
+    },
+    {
+      "id": "31f523e92370",
+      "name": "documentassistant-c01-verify-20261222-consolidation-02-gateway-1"
+    },
+    {
+      "id": "881213a2014b",
+      "name": "documentassistant-c01-verify-20261222-consolidation-02-document-1"
+    },
+    {
+      "id": "0ff48d5578d1",
+      "name": "documentassistant-c01-verify-20261222-consolidation-02-worker-1"
+    },
+    {
+      "id": "b5d40a826931",
+      "name": "documentassistant-c01-verify-20261222-consolidation-02-migrate-1"
+    },
+    {
+      "id": "b3532d82d11c",
+      "name": "documentassistant-c01-verify-20261222-consolidation-02-postgres-1"
+    },
+    {
+      "id": "dc1675b3cd2c",
+      "name": "documentassistant-c01-verify-20261222-consolidation-01-gateway-1"
+    },
+    {
+      "id": "22ffd18a387f",
+      "name": "documentassistant-c01-verify-20261222-consolidation-01-document-1"
+    },
+    {
+      "id": "5831acb3cae4",
+      "name": "documentassistant-c01-verify-20261222-consolidation-01-worker-1"
+    },
+    {
+      "id": "a18077bebde3",
+      "name": "documentassistant-c01-verify-20261222-consolidation-01-migrate-1"
+    },
+    {
+      "id": "2fb257131258",
+      "name": "documentassistant-c01-verify-20261222-consolidation-01-postgres-1"
+    },
+    {
+      "id": "89b1c1b47195",
+      "name": "documentassistant-c01-verify-20261222-consolidation-01-rabbitmq-1"
+    },
+    {
+      "id": "2b52b9373031",
+      "name": "documentassistant-c01-test-rabbitmq-1"
+    },
+    {
+      "id": "ed74283a49d5",
+      "name": "documentassistant-c01-test-gateway-1"
+    },
+    {
+      "id": "fa6340e66dd9",
+      "name": "documentassistant-c01-test-document-1"
+    },
+    {
+      "id": "4c97238622f3",
+      "name": "documentassistant-c01-test-worker-1"
+    },
+    {
+      "id": "fb90e805d02b",
+      "name": "documentassistant-c01-test-migrate-1"
+    },
+    {
+      "id": "acf03f1fc3ac",
+      "name": "documentassistant-c01-test-postgres-1"
+    },
+    {
+      "id": "93559d86f5ff",
+      "name": "documentassistant-c01-gateway-1"
+    },
+    {
+      "id": "d325b69e3e45",
+      "name": "documentassistant-c01-document-1"
+    },
+    {
+      "id": "eeac4e7157a9",
+      "name": "documentassistant-c01-worker-1"
+    },
+    {
+      "id": "332ae6492e1b",
+      "name": "documentassistant-c01-migrate-1"
+    },
+    {
+      "id": "368d85ff5a59",
+      "name": "documentassistant-c01-postgres-1"
+    },
+    {
+      "id": "08885e3b3780",
+      "name": "documentassistant-c01-rabbitmq-1"
+    },
+    {
+      "id": "00f11a4e79d2",
+      "name": "c01-gateway-1"
+    },
+    {
+      "id": "a626d3fb8672",
+      "name": "c01-document-1"
+    },
+    {
+      "id": "6f8535e13610",
+      "name": "c01-worker-1"
+    },
+    {
+      "id": "f0edc6ecf34d",
+      "name": "c01-migrate-1"
+    },
+    {
+      "id": "cb41f2fc65d9",
+      "name": "c01-rabbitmq-1"
+    },
+    {
+      "id": "f2ef5ea24485",
+      "name": "c01-postgres-1"
+    },
+    {
+      "id": "7181c5adb293",
+      "name": "c01-test-rabbitmq-1"
+    },
+    {
+      "id": "7db34afb7754",
+      "name": "c01-test-gateway-1"
+    },
+    {
+      "id": "13e221c161ca",
+      "name": "c01-test-worker-1"
+    },
+    {
+      "id": "000444cbc022",
+      "name": "c01-test-document-1"
+    },
+    {
+      "id": "5dee0024cd3e",
+      "name": "c01-test-migrate-1"
+    },
+    {
+      "id": "9755a269e4f9",
+      "name": "c01-test-postgres-1"
+    },
+    {
+      "id": "a11b11637332",
+      "name": "csl-task4-sentiment-1"
+    },
+    {
+      "id": "9aac4206782f",
+      "name": "csl-task3-legacy-rabbitmq-1"
+    },
+    {
+      "id": "60ee8b5d4a0f",
+      "name": "csl-task1-e2e-postgres-1"
+    },
+    {
+      "id": "1a79061c4351",
+      "name": "csl-task1-e2e-rabbitmq-1"
+    },
+    {
+      "id": "6703f5b9a36d",
+      "name": "crypto-strategy-lab-postgres-1"
+    },
+    {
+      "id": "a48ceaeea952",
+      "name": "crypto-strategy-lab-rabbitmq-1"
+    },
+    {
+      "id": "2e81f90f6792",
+      "name": "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746-postgres-1"
+    },
+    {
+      "id": "29201178a636",
+      "name": "supabase_studio_MultipleChoice"
+    },
+    {
+      "id": "2fdf916dd229",
+      "name": "supabase_pg_meta_MultipleChoice"
+    },
+    {
+      "id": "ea89e63454f4",
+      "name": "supabase_edge_runtime_MultipleChoice"
+    },
+    {
+      "id": "c29fdd4377ba",
+      "name": "supabase_storage_MultipleChoice"
+    },
+    {
+      "id": "a11c4f1f196e",
+      "name": "supabase_rest_MultipleChoice"
+    },
+    {
+      "id": "546fd0753f95",
+      "name": "supabase_realtime_MultipleChoice"
+    },
+    {
+      "id": "286f8fd79069",
+      "name": "supabase_inbucket_MultipleChoice"
+    },
+    {
+      "id": "b68fbdbbd144",
+      "name": "supabase_auth_MultipleChoice"
+    },
+    {
+      "id": "212dbeb39677",
+      "name": "supabase_kong_MultipleChoice"
+    },
+    {
+      "id": "d8feae49e448",
+      "name": "supabase_vector_MultipleChoice"
+    },
+    {
+      "id": "144c356e6495",
+      "name": "supabase_analytics_MultipleChoice"
+    },
+    {
+      "id": "a9382ac34a6a",
+      "name": "supabase_db_MultipleChoice"
+    },
+    {
+      "id": "bee0bfa1730b",
+      "name": "linkbox-blue-1"
+    },
+    {
+      "id": "b612972452f4",
+      "name": "linkbox-green-1"
+    },
+    {
+      "id": "25daeaab915e",
+      "name": "linkbox-router-1"
+    },
+    {
+      "id": "c8273688d5bb",
+      "name": "edumanage-postgres"
+    }
+  ],
+  "volumes": [
+    "astronagent_casdoor-logs",
+    "astronagent_casdoor-mysql-data",
+    "astronagent_minio_data",
+    "astronagent_mysql_data",
+    "astronagent_nginx_logs",
+    "astronagent_postgres_data",
+    "astronagent_redis_data",
+    "c01-reverify-20261222_postgres-data",
+    "c01-reverify-20261222_rabbit-data",
+    "c01-test_postgres-data",
+    "c01-test_rabbit-data",
+    "c01_postgres-data",
+    "c01_rabbit-data",
+    "cachepol-f3-20261129t061943z-81a0c9b0033a43c685f05f314e924746_pgdata",
+    "crypto-strategy-lab_postgres-data",
+    "crypto-strategy-lab_rabbitmq-data",
+    "csl-task1-e2e_postgres-data",
+    "csl-task1-e2e_rabbitmq-data",
+    "csl-task3-legacy_rabbitmq-data",
+    "demoelasticsearch_elasticsearch-data",
+    "demoelasticsearch_es-data",
+    "documentassistant-20261222-c02-084101_postgres-data",
+    "documentassistant-20261222-c02-084101_rabbit-data",
+    "documentassistant-c01-test_postgres-data",
+    "documentassistant-c01-test_rabbit-data",
+    "documentassistant-c01-verify-20261222-consolidation-01_postgres-data",
+    "documentassistant-c01-verify-20261222-consolidation-01_rabbit-data",
+    "documentassistant-c01-verify-20261222-consolidation-02_postgres-data",
+    "documentassistant-c01-verify-20261222-consolidation-02_rabbit-data",
+    "documentassistant-c01-verify-20261222-nack-fix-075017-run1_postgres-data",
+    "documentassistant-c01-verify-20261222-nack-fix-075017-run1_rabbit-data",
+    "documentassistant-c01-verify-20261222-nack-fix-075017-run2_postgres-data",
+    "documentassistant-c01-verify-20261222-nack-fix-075017-run2_rabbit-data",
+    "documentassistant-c01-verify-20261222-nack-fix-075017-run3_postgres-data",
+    "documentassistant-c01-verify-20261222-nack-fix-075017-run3_rabbit-data",
+    "documentassistant-c01_postgres-data",
+    "documentassistant-c01_rabbit-data",
+    "edumanage_edumanage_postgres_data",
+    "jenkins_home",
+    "k3d-microservice-demo-images",
+    "k3d-yas-cluster-images",
+    "linkbox_data",
+    "optibot-audit_caddy_config",
+    "optibot-audit_caddy_data",
+    "optibot-trivy-cache",
+    "supabase_db_MultipleChoice",
+    "supabase_edge_runtime_MultipleChoice",
+    "supabase_storage_MultipleChoice",
+    "yas_postgres",
+    "yas_redis"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "recordedAt": "2026-12-22T11:03:11.079Z",
+  "branch": "poc-team-c",
+  "syncedBase": "228c939",
+  "finalRun": "20261222-c02-lockscope-110037",
+  "files": [
+    {
+      "path": "package.json",
+      "sha256": "ef9ea85d32b65e9a4ce5fb0e816b0d892da931d2051058ebf7519e38fe63eddd",
+      "bytes": 1183
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "ebe656f9c011f8d2a2bbb20b3d2186f2948d045b7f22ca26a64a31c3d4c3bc73",
+      "bytes": 109226
+    },
+    {
+      "path": "src/migrate.ts",
+      "sha256": "bd208816ffe9d8a09c8fbda8ac2621de8dc56fde1d052809444abac3c15b9333",
+      "bytes": 1027
+    },
+    {
+      "path": "migrations/003_c02_identity.sql",
+      "sha256": "1e0e9d190ba1d61f10090877c12ba74c37f03c8abc8ff705c8cfbb8552ec25ed",
+      "bytes": 2388
+    },
+    {
+      "path": "tests/c02.unit.test.ts",
+      "sha256": "9e5051ba7dfea01f5fc45916312a238e071a8a194b199c32d41023c62cada1ef",
+      "bytes": 1075
+    },
+    {
+      "path": "tests/c02.integration.test.ts",
+      "sha256": "7127a0c3e4c104f47a43d4d42072ba630db7859050beb2b89aa9b6d8430fdbc6",
+      "bytes": 20362
+    },
+    {
+      "path": "experiments/C02/compose.c02.yaml",
+      "sha256": "320b0cd3c31b33ea503864205ee6a4341da1f06af078956a8981765fa802d353",
+      "bytes": 624
+    },
+    {
+      "path": "experiments/C02/compose.oidc-test.yaml",
+      "sha256": "30eac9b6a12422c0b3ac893b0883e346fd30ba000dade11aa2570cead432c1be",
+      "bytes": 503
+    },
+    {
+      "path": "experiments/C01/verification/setup.mjs",
+      "sha256": "7889487d3e06b1cab5a23c3c041948daeb91166a3c560079f3ff6e4fc79e3dd7",
+      "bytes": 2264
+    },
+    {
+      "path": "src/c02/fixtures.ts",
+      "sha256": "12230c1a48ec055e2760402ad34abe37229d265c85f8f598b56627f025de1c69",
+      "bytes": 1290
+    },
+    {
+      "path": "src/c02/mock-provider.ts",
+      "sha256": "2e68acdd14a3d270c383d13d1f2dc0693177801cb865b7cad81fc0116de2e78a",
+      "bytes": 2695
+    },
+    {
+      "path": "src/c02/oidc.ts",
+      "sha256": "97cfbe84f4049d0952c9ee6ec00a73a838d554b66273b9a7314c5c1f705e7314",
+      "bytes": 5055
+    },
+    {
+      "path": "src/c02/openapi.ts",
+      "sha256": "3188b84db9b70bbfe54a99728cbf83e5743b88f65b505953e128e83261fe6726",
+      "bytes": 4175
+    },
+    {
+      "path": "src/c02/security.ts",
+      "sha256": "ad3ad6da11d530c69639be8119f3303c3ea45e1efb49aea63566ed30e0773374",
+      "bytes": 1172
+    },
+    {
+      "path": "src/c02/server.ts",
+      "sha256": "4d798dab95139deea71a3fc8279abae1c70e458b92376dcb849136901406ff15",
+      "bytes": 15751
+    },
+    {
+      "path": "src/c02/store.ts",
+      "sha256": "ce723d3b4fd72dd6b05d117c0fb5cee83abe520bb7cac084a58199302f62b163",
+      "bytes": 799
+    },
+    {
+      "path": "experiments/C02/verification/audit.mjs",
+      "sha256": "bfcf9807876f5467c2ac763fdea136e7c556f9fb1634618d8954586b5401cfb8",
+      "bytes": 4045
+    },
+    {
+      "path": "experiments/C02/verification/c01-regression.mjs",
+      "sha256": "521193582835b2e132ff71d78039fb592d8c6e3fbe034b7740bf1fc2dc3029d0",
+      "bytes": 202
+    },
+    {
+      "path": "experiments/C02/verification/run.mjs",
+      "sha256": "7614f1a7d752fa55109ce5f4082c6e36eb4f71c97bae09a4d4d7fdd509bbe31b",
+      "bytes": 5306
+    }
+  ],
+  "assertions": {
+    "scryptN131072": true,
+    "negativeCases": 72,
+    "distinctNegativeIds": 72,
+    "unauthorizedSuccesses": 0,
+    "requiredAuditPresent": true
+  },
+  "note": "C02 profile/tests built and executed from this target workspace. Final lock-scope correction is covered by N72. No source dependency on the former standalone repository; no real credentials are captured."
+}

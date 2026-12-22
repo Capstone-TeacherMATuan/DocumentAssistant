@@ -16,3 +16,6 @@
 /.gitignore -text
 /Dockerfile -text
 /.gitattributes -text
+
+# Preserve C02 artifacts independently of C01 evidence.
+/experiments/C02/** -text

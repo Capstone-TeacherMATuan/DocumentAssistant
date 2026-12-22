@@ -1,0 +1,167 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.75kB done
+#1 DONE 0.0s
+
+#2 [oidc internal] load build definition from Dockerfile
+#2 transferring dockerfile: 566B done
+#2 DONE 0.0s
+
+#3 [worker internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 1.6s
+
+#4 [oidc internal] load .dockerignore
+#4 transferring context: 115B done
+#4 DONE 0.0s
+
+#5 [gateway internal] load build context
+#5 transferring context: 145.93kB 0.0s done
+#5 DONE 0.0s
+
+#6 [migrate build 1/8] FROM docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202
+#6 resolve docker.io/library/node:24-bookworm-slim@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 0.0s done
+#6 DONE 0.0s
+
+#7 [gateway build 2/8] WORKDIR /app
+#7 CACHED
+
+#8 [migrate build 3/8] COPY package*.json ./
+#8 DONE 0.0s
+
+#9 [gateway build 4/8] RUN npm ci
+#9 8.783 
+#9 8.783 added 168 packages, and audited 169 packages in 8s
+#9 8.783 
+#9 8.783 54 packages are looking for funding
+#9 8.784   run `npm fund` for details
+#9 8.787 
+#9 8.787 found 0 vulnerabilities
+#9 8.791 npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+#9 8.791 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#9 8.791 npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+#9 8.791 npm warn install-scripts
+#9 8.791 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#9 8.795 npm notice
+#9 8.795 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#9 8.795 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#9 8.795 npm notice To update run: npm install -g npm@12.2.3
+#9 8.795 npm notice
+#9 DONE 9.1s
+
+#10 [oidc build 5/8] COPY tsconfig.json ./
+#10 DONE 0.1s
+
+#11 [worker build 6/8] COPY src ./src
+#11 DONE 0.0s
+
+#12 [gateway build 7/8] COPY migrations ./migrations
+#12 DONE 0.0s
+
+#13 [oidc build 8/8] RUN npm run build && npm prune --omit=dev
+#13 0.332 
+#13 0.332 > c01-backend-reliability-poc@0.1.0 build
+#13 0.332 > tsc -p tsconfig.json
+#13 0.332 
+#13 7.635 
+#13 7.635 removed 61 packages, and audited 108 packages in 5s
+#13 7.635 
+#13 7.635 36 packages are looking for funding
+#13 7.635   run `npm fund` for details
+#13 7.638 
+#13 7.638 found 0 vulnerabilities
+#13 7.640 npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+#13 7.640 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#13 7.640 npm warn install-scripts
+#13 7.640 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#13 DONE 7.7s
+
+#14 [oidc stage-1 3/6] COPY --from=build --chown=node:node /app/node_modules ./node_modules
+#14 DONE 0.9s
+
+#15 [document stage-1 4/6] COPY --from=build --chown=node:node /app/dist ./dist
+#15 DONE 0.1s
+
+#16 [oidc stage-1 5/6] COPY --from=build --chown=node:node /app/migrations ./migrations
+#16 DONE 0.1s
+
+#17 [oidc stage-1 6/6] COPY --chown=node:node package.json ./
+#17 DONE 0.1s
+
+#18 [worker] exporting to image
+#18 exporting layers
+#18 exporting layers 1.6s done
+#18 exporting manifest sha256:adab520c622ce0b9ca2c385c2cff4a3612b79b94af8af91303b4e60e3e770753 0.1s done
+#18 exporting config sha256:020b40b73322a8f0c1e0080bc201a1662b33e2c3585004ee6b881b2cba26d0a9
+#18 exporting config sha256:020b40b73322a8f0c1e0080bc201a1662b33e2c3585004ee6b881b2cba26d0a9 0.1s done
+#18 exporting attestation manifest sha256:f903e4762b5f3e5954303a7f762359daff83395a509f51d56d482268c49b26da
+#18 exporting attestation manifest sha256:f903e4762b5f3e5954303a7f762359daff83395a509f51d56d482268c49b26da 0.2s done
+#18 exporting manifest list sha256:196bffbf4304ad2bcab1ca50a0db0ae834b7f7e1ee13fe7794ba4cc8e7a4c41a
+#18 exporting manifest list sha256:196bffbf4304ad2bcab1ca50a0db0ae834b7f7e1ee13fe7794ba4cc8e7a4c41a 0.1s done
+#18 naming to docker.io/library/documentassistant-20261222-c02-084101-worker:latest 0.0s done
+#18 unpacking to docker.io/library/documentassistant-20261222-c02-084101-worker:latest
+#18 unpacking to docker.io/library/documentassistant-20261222-c02-084101-worker:latest 1.4s done
+#18 DONE 3.7s
+
+#19 [migrate] exporting to image
+#19 exporting layers 1.6s done
+#19 exporting manifest sha256:8866f477feb5e1acf2e78eac940080d558bd86429e662b1f339500a4e9ea6941 0.1s done
+#19 exporting config sha256:8fa679578d7d8a1f0b80f0b10fe144fcec0fafc5d9a69d8e4df180b31d3a1b6c 0.1s done
+#19 exporting attestation manifest sha256:b40f3f53bd2c175b0c8f5db4b0f5abd4a2dfded7e34a54997fe15fe88fd5a524 0.2s done
+#19 exporting manifest list sha256:e441696fe9017c17a0ed72abafcb0fc53d375f1a0e157752840750c6ca83e311 0.1s done
+#19 naming to docker.io/library/documentassistant-20261222-c02-084101-migrate:latest 0.0s done
+#19 unpacking to docker.io/library/documentassistant-20261222-c02-084101-migrate:latest 1.4s done
+#19 DONE 3.7s
+
+#20 [gateway] exporting to image
+#20 exporting layers 1.6s done
+#20 exporting manifest sha256:d97572ded85e3363732c21044861d3a91fc0a6d840f84cb303e1abda4add6d42 0.1s done
+#20 exporting config sha256:e610c2794de8beacbfabbbe3121cf88e19f86e60a0fee27e89719160cd1432fe 0.1s done
+#20 exporting attestation manifest sha256:8632ecb887f9c281573e68b893dcc74c276e719fbcc111c9ba444bd574d7d842 0.2s done
+#20 exporting manifest list sha256:22c7054130a3b6a8a0ad24a32b3967513a55843b36f3ed220040dff2c8b4645f 0.1s done
+#20 naming to docker.io/library/documentassistant-20261222-c02-084101-gateway:latest 0.0s done
+#20 unpacking to docker.io/library/documentassistant-20261222-c02-084101-gateway:latest 1.4s done
+#20 DONE 3.7s
+
+#21 [oidc] exporting to image
+#21 exporting layers 1.6s done
+#21 exporting manifest sha256:3fc6b251cd20e48002a3d4347be27251e2d843df27e72511faeee6e6b80f7e30 0.1s done
+#21 exporting config sha256:0ab864758fa6227170cf08361838c6143a57fdc0e933edd5a874ae6613601a34 0.1s done
+#21 exporting attestation manifest sha256:c73da1da163652953682e9500806a10346653bc9a747678e427143df7c26704d 0.2s done
+#21 exporting manifest list sha256:852194175c64247e9cebda3687d188ef13a972d59ffdc14199b3273672c947f2 0.1s done
+#21 naming to docker.io/library/documentassistant-20261222-c02-084101-oidc:latest 0.0s done
+#21 unpacking to docker.io/library/documentassistant-20261222-c02-084101-oidc:latest 1.4s done
+#21 DONE 3.7s
+
+#22 [document] exporting to image
+#22 exporting layers 1.6s done
+#22 exporting manifest sha256:123369513f9002a767ee0627a8d524c14f83c857c0c441556eaf2536c05d8810 0.1s done
+#22 exporting config sha256:96b160a3e1b7f8c0957acc26cad133d28a49c04d6fb9ae0d8432fa85e7ec0609 0.1s done
+#22 exporting attestation manifest sha256:357773a88dbcfd173ca410423054ac74de628ee547b5e1ef01d025d5ea6b6a16 0.2s done
+#22 exporting manifest list sha256:f9fa86912ca02f8ad9acb996549db60659675df2c5bac59cb07e4312cdc5c447 0.1s done
+#22 naming to docker.io/library/documentassistant-20261222-c02-084101-document:latest 0.0s done
+#22 unpacking to docker.io/library/documentassistant-20261222-c02-084101-document:latest 1.4s done
+#22 DONE 3.7s
+
+#23 [worker] resolving provenance for metadata file
+#23 DONE 0.3s
+
+#24 [oidc] resolving provenance for metadata file
+#24 DONE 0.2s
+
+#25 [migrate] resolving provenance for metadata file
+#25 DONE 0.3s
+
+#26 [document] resolving provenance for metadata file
+#26 DONE 0.0s
+
+#27 [gateway] resolving provenance for metadata file
+#27 DONE 0.1s
+ Image documentassistant-20261222-c02-084101-oidc Building 
+ Image documentassistant-20261222-c02-084101-migrate Building 
+ Image documentassistant-20261222-c02-084101-document Building 
+ Image documentassistant-20261222-c02-084101-worker Building 
+ Image documentassistant-20261222-c02-084101-gateway Building 
+ Image documentassistant-20261222-c02-084101-migrate Built 
+ Image documentassistant-20261222-c02-084101-oidc Built 
+ Image documentassistant-20261222-c02-084101-worker Built 
+ Image documentassistant-20261222-c02-084101-document Built 
+ Image documentassistant-20261222-c02-084101-gateway Built 

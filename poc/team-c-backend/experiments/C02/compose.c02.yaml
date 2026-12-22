@@ -1,0 +1,15 @@
+services:
+  postgres:
+    ports: !override ["127.0.0.1:48432:5432"]
+  rabbitmq:
+    ports: !override ["127.0.0.1:48772:5672", "127.0.0.1:48672:15672"]
+  gateway:
+    command: [node, dist/src/c02/server.js]
+    ports: !override ["127.0.0.1:48080:3000"]
+    environment:
+      DATABASE_URL: postgres://c01:${POSTGRES_PASSWORD:-c01-local-only}@postgres:5432/c01
+      DOCUMENT_URL: http://document:3000
+      C02_PUBLIC_URL: http://localhost:48080
+      C02_OIDC_ISSUER: ${C02_OIDC_ISSUER:-https://accounts.google.com}
+      C02_OIDC_CLIENT_ID: ${C02_OIDC_CLIENT_ID:-}
+      C02_OIDC_CLIENT_SECRET: ${C02_OIDC_CLIENT_SECRET:-}

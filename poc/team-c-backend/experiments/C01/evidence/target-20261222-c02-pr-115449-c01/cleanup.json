@@ -1,0 +1,6 @@
+{
+  "recordedAt": "2026-12-22T12:01:54.609Z",
+  "project": "documentassistant-c01-verify-20261222-c02-pr-115449-c01",
+  "action": "Stopped only this verification project; all containers/volumes retained",
+  "noVolumeDeletion": true
+}

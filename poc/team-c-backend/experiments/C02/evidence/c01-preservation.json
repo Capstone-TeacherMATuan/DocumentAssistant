@@ -1,0 +1,6 @@
+{
+  "recordedAt": "2026-12-22T11:01:49.237Z",
+  "checkedFiles": 295,
+  "changedFiles": [],
+  "note": "Byte comparison to Git index for all tracked historical C01 evidence plus original migrations and critical C01 processing/queue/API/Compose files. New C01 compatibility-run output is retained separately."
+}

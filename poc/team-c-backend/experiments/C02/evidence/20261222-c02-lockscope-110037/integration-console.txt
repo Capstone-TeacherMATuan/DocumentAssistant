@@ -1,0 +1,80 @@
+
+> c01-backend-reliability-poc@0.1.0 test:c02
+> vitest run tests/c02.integration.test.ts --reporter=verbose --reporter=json --outputFile=experiments/C02/evidence/20261222-c02-lockscope-110037/integration.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > P01 legitimate document/job/result reads and owner updates 42ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > P02 tenant-scoped idempotency and same-tenant replay 48ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N01 missing credentials 8ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N02 invalid opaque credentials 9ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N03 malformed credentials 7ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N04 expired session 534ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N05 logout revokes session 443ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N06 locked account invalidates existing session 872ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N09 wrong password 531ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N10 unknown account 550ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N11 weak registration password 10ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N12 duplicate registration 545ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N13 registration cannot assign admin 8ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N14 cross-tenant document route 12ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N15 tenant path manipulation 10ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N16 resource tenant mismatch 12ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N17 cross-tenant job ID 10ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N18 cross-tenant result ID 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N19 account without membership 492ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N20 member cannot list members 12ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N21 member cannot invite 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N22 member cannot revoke invitation 9ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N23 member cannot change roles 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N24 member cannot revoke admin 9ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N25 member cannot lock admin 10ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N26 member cannot edit others document 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N27 member cannot delete others document 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N28 role header is untrusted 10ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N29 body cannot assign owner/tenant 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N30 viewer cannot write 65ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N33 membership revoke affects existing token 50ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N34 last admin revoke 13ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N35 last admin demotion 11ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N36 expired invitation 572ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N37 revoked invitation 594ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N38 reused invitation 620ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N39 wrong-account invitation 556ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N40 concurrent invitation acceptance 593ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N41 invitation role escalation 12ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N42 cross-tenant invitation revoke 534ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N43 debt create/invite/roles deny consistently 47ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N46 debt prevents accepting a grant 530ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N47 same-tenant conflicting idempotency key 30ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N48 legacy unscoped routes are closed 21ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N51 unauthenticated linking 8ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N52 invalid OAuth state 52ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N53 missing OAuth browser binding 18ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N54 expired OAuth transaction 22ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N55 provider bad-nonce 54ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N56 provider bad-audience 30ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N57 provider bad-issuer 23ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N58 provider expired 25ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N59 provider bad-signature 31ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N60 provider bad-pkce 22ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N61 same email never auto-links 27ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N62 linking callback cannot switch user 23ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N63 logout during linking invalidates flow 675ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > P10 explicit OIDC link and provider login 66ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N64 duplicate provider identity cannot link to another local user 27ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N65 callback replay 30ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N66 locked external identity denied 467ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N67 nonexistent tenant denied 10ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N68 invalid tenant identifier 7ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > N69 invalid invitation token 7ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > P11 multiple tenant memberships preserve original access 84ms
+ ✓ tests/c02.integration.test.ts > C02 real PostgreSQL tenant security > P12 Swagger and required audit events exist without secret fields 13ms
+
+ Test Files  1 passed (1)
+      Tests  66 passed (66)
+   Start at  18:01:44
+   Duration  12.87s (transform 88ms, setup 0ms, import 187ms, tests 12.33s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C02/evidence/20261222-c02-lockscope-110037/integration.json

@@ -1,0 +1,17 @@
+services:
+  gateway:
+    environment:
+      C02_OIDC_MODE: mock
+      C02_OIDC_ISSUER: http://oidc:3000
+      C02_OIDC_CLIENT_ID: c02-local-client
+      C02_OIDC_CLIENT_SECRET: ""
+  oidc:
+    build: .
+    command: [node, dist/src/c02/mock-provider.js]
+    init: true
+    ports: ["127.0.0.1:48081:3000"]
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://localhost:3000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 3s
+      timeout: 3s
+      retries: 30

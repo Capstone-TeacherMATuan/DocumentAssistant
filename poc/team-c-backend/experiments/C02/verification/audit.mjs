@@ -1,0 +1,20 @@
+import {readFile,writeFile,readdir,stat,access} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import path from 'node:path';
+const base='experiments/C02/evidence';
+const files=[];
+const sha=b=>createHash('sha256').update(b).digest('hex');
+for(const rel0 of (await readdir(base,{recursive:true})).sort()){
+ const rel=rel0.replaceAll(String.fromCharCode(92),'/');if(rel==='manifest.md')continue;
+ const p=base+'/'+rel;if(!(await stat(p)).isFile())continue;
+ const b=await readFile(p),text=b.toString('utf8');let json=null;try{json=JSON.parse(text);}catch{}
+ let purpose=/negative-results/.test(rel)?'Distinct negative case outcomes and unauthorized-success counts':/audit-events/.test(rel)?'Persisted safe security audit records':/integration.json/.test(rel)?'Vitest real PostgreSQL/HTTP/OIDC integration outcomes':/unit.json/.test(rel)?'Unit runner outcomes':/summary/.test(rel)?'Executed acceptance summary':/fixtures/.test(rel)?'Synthetic tenant/user fixture identifiers, without password':/commands/.test(rel)?'Actual commands, timestamps, exit statuses':/services/.test(rel)?'Raw container startup/runtime logs':/baseline/.test(rel)?'Pre-existing container/volume inventory':/containers|health/.test(rel)?'Final service health snapshot':/cleanup|stop/.test(rel)?'Isolated stop and volume preservation':/openapi/.test(rel)?'Exported OpenAPI schema':/version/.test(rel)?'Execution environment versions':/blocker|preflight/.test(rel)?'Resolved preflight blocker':/source|integrity/.test(rel)?'Source integrity and retained evidence checks':'Build/configuration/test command output';
+ let status=json?.status==='BLOCKED'?'BLOCKED — resolved before fresh verification':json?.numTotalTests!==undefined?(json.numFailedTests?'FAIL':'PASS')+' — '+json.numPassedTests+'/'+json.numTotalTests+' test groups':json?.negativeCases!==undefined?(json.unauthorizedSuccesses===0?'PASS':'FAIL')+' — '+json.negativeCases+' negative checks; '+json.unauthorizedSuccesses+' unauthorized successes':'RETAINED — readable artifact; result interpreted with run ledger';
+ if(json?.integrationFailed===0)status='PASS — local executed scope; real Google/production NOT VERIFIED';
+ if(/credential|token|private key/i.test(purpose)){} // Descriptions only; never infer a secret from a field name.
+ if(/-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----|\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[A-Z0-9]{16})\b/.test(text))throw Error('Credential-like pattern in evidence '+rel);
+ files.push({path:rel,purpose,status,sha256:sha(b),date:json?.recordedAt??(json?.startTime?new Date(json.startTime).toISOString():'2026-12-22'),scenario:/negative|integration|audit/.test(rel)?'N01–N72 / P01–P12':/unit/.test(rel)?'C02 password/token/RBAC units':'Environment/setup/provenance',origin:rel.includes('final-')?'C02 final stronger-scrypt run':rel.startsWith('20261222-c02-084101')?'C02 initial run':'C02 verification provenance'});
+}
+const rows=['# C02 evidence manifest','','Generated '+new Date().toISOString()+'. Relative paths below are within this directory. SHA-256 covers retained bytes. This manifest excludes its own recursive hash. Initial and final runs remain separate; neither is a real Google verification. Credentials, raw session/invitation tokens and provider private keys are excluded.','','| Artifact | Purpose | Origin | Date | Scenario | Status | SHA-256 |','|---|---|---|---|---|---|---|',...files.map(f=>'| ['+f.path+']('+f.path+') | '+f.purpose+' | '+f.origin+' | '+f.date+' | '+f.scenario+' | '+f.status+' | '+f.sha256+' |'),'','C01 compatibility raw evidence is retained in its own experiment directory; see c01-regression-summary.json here for relative links and measured outcomes. C01 historical artifacts are unchanged. C02 source/profile/tests and documentation are separate from evidence; inspect source-integrity.json for their captured hashes.',''];
+await writeFile(base+'/manifest.md',rows.join('\n'));
+console.log(JSON.stringify({evidenceArtifacts:files.length,credentialPatternCheck:'PASS'}));

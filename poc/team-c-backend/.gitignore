@@ -8,3 +8,4 @@ coverage/
 !experiments/C01/evidence/**/recovery.log
 !experiments/C01/evidence/**/existing-recovery.log
 !experiments/C01/evidence/**/*.log
+!experiments/C02/evidence/**/*.log

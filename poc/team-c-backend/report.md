@@ -44,3 +44,11 @@ C01 is feasible for the tested local reliability scenarios: normal completion/tr
 - [Integration review notes](docs/C01-INTEGRATION.md)
 
 No commit or push was performed. This implementation working tree belongs on a PR targeting poc; the formal report must follow the separate docs workflow.
+
+## C02 — Identity and multi-tenant ACL
+
+C02 reuses C01 PostgreSQL/RabbitMQ/Worker behind a separately selected authenticated Gateway. Migration 003 adds local identities, sessions, memberships, expiring invitations, external identity links, safe audit and tenant-owned document/job mappings. [ACL matrix](docs/C02-ACL-MATRIX.md) defines provisional tenant-wide reads, member-owner mutation and admin controls; debt is simulated pending C03.
+
+Executed final C02 verification: 3 unit tests and 66 integration groups passed, containing 72 distinct negative checks and 12 positive workflow groups; zero unauthorized successes. Swagger and required audit generation passed (131 audit rows). Explicit code/PKCE/state/nonce/signature/claim/account-linking behavior passed against a controlled local provider. Real Google, production controls/SLOs and A03/B04/C03 contracts remain NOT VERIFIED. C01 compatibility rerun passed 8 units, 19 integrations and all 14 independent probes, with zero failures; [raw summary](experiments/C01/evidence/target-20261222-c02-regression-104837/summary.json).
+
+[Technical report](docs/C02-REPORT.md), [provider notes](docs/C02-PROVIDER-NOTES.md) and [C02 evidence](experiments/C02/README.md). This is local feasibility evidence, not a production security certification. Historical C01 evidence and C03–C07 implementation are preserved.

@@ -6,7 +6,7 @@ try {
   await client.query('BEGIN');
   await client.query("SELECT pg_advisory_xact_lock(102204)");
   await client.query('CREATE TABLE IF NOT EXISTS schema_migrations (version text PRIMARY KEY, applied_at timestamptz NOT NULL DEFAULT now())');
-  for (const [version, file] of [['001', '001_initial.sql'], ['002', '002_contention_recovery.sql']]) {
+  for (const [version, file] of [['001', '001_initial.sql'], ['002', '002_contention_recovery.sql'], ['003', '003_c02_identity.sql']]) {
     const existing = await client.query('SELECT version FROM schema_migrations WHERE version=$1', [version]);
     if (!existing.rowCount) {
       await client.query(await readFile('migrations/' + file, 'utf8'));
@@ -14,7 +14,7 @@ try {
     }
   }
   await client.query('COMMIT');
-  console.log('Migrations 001–002 applied or already current');
+  console.log('Migrations 001–003 applied or already current');
 } catch (error) {
   await client.query('ROLLBACK');
   throw error;

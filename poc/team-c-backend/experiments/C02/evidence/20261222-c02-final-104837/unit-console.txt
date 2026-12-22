@@ -1,0 +1,16 @@
+
+> c01-backend-reliability-poc@0.1.0 test:c02:unit
+> vitest run tests/c02.unit.test.ts --reporter=default --reporter=json --outputFile=experiments/C02/evidence/20261222-c02-final-104837/unit.json
+
+
+ RUN  v4.1.12 D:/MAY/Temp/DocumentAssistant/poc/team-c-backend
+
+ ✓ tests/c02.unit.test.ts (3 tests) 1446ms
+     ✓ uses independent scrypt salts and verifies only the correct password  1441ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  17:49:57
+   Duration  1.88s (transform 55ms, setup 0ms, import 87ms, tests 1.45s, environment 0ms)
+
+JSON report written to D:/MAY/Temp/DocumentAssistant/poc/team-c-backend/experiments/C02/evidence/20261222-c02-final-104837/unit.json

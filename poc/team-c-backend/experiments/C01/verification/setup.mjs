@@ -14,7 +14,7 @@ for (const row of run(['ps','-a','--format','json']).trim().split(/\r?\n/).filte
 const volumes=run(['volume','ls','--format','{{.Name}}']).trim().split(/\r?\n/).filter(Boolean);
 if(volumes.some(v=>v.startsWith(project+'_')))throw new Error('Existing project volumes; choose a new C01_RUN_ID');
 const protectedFiles={};
-for (const p of [...(await readdir('src')).map(n=>'src/'+n),...(await readdir('tests')).map(n=>'tests/'+n),...(await readdir('migrations')).map(n=>'migrations/'+n),'Dockerfile','compose.yaml','compose.test.yaml','.env.example','package.json','package-lock.json','tsconfig.json','vitest.config.ts']) protectedFiles[p]=createHash('sha256').update(await readFile(p)).digest('hex');
+for (const p of [...(await readdir('src',{recursive:true,withFileTypes:true})).filter(d=>d.isFile()).map(d=>(d.parentPath+'/'+d.name).replaceAll(String.fromCharCode(92),'/')),...(await readdir('tests')).map(n=>'tests/'+n),...(await readdir('migrations')).map(n=>'migrations/'+n),'Dockerfile','compose.yaml','compose.test.yaml','.env.example','package.json','package-lock.json','tsconfig.json','vitest.config.ts']) protectedFiles[p]=createHash('sha256').update(await readFile(p)).digest('hex');
 await mkdir(root,{recursive:true});
 await writeFile(root+'/baseline.json',JSON.stringify({recordedAt:new Date().toISOString(),project,protectedFiles,containers:existing,volumes},null,2));
 await writeFile(root+'/compose.override.yaml','services:\n  postgres:\n    ports: !override ["127.0.0.1:38432:5432"]\n  rabbitmq:\n    ports: !override ["127.0.0.1:38772:5672", "127.0.0.1:38672:15672"]\n  gateway:\n    ports: !override ["127.0.0.1:38080:3000"]\n');
