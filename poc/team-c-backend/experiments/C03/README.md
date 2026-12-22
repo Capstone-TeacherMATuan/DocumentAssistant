@@ -1,10 +1,15 @@
 # C03 — Gói dịch vụ, quota, thanh toán và nhắc nợ
 
-VNPay, MoMo và ZaloPay sandbox cùng Webhook Mailbox đã được bổ sung. Xem [hướng dẫn sandbox và kết quả](sandbox-integration.md). Các số đo dưới đây ghi lại giai đoạn mock trước đó.
+Tính đến **23/12/2026**, VNPay đã PASS thanh toán NCB và hủy qua IPN thật. ZaloPay AppID 2554 đã PASS thanh toán ATM qua Query Order và kiểm tra trang kết quả. MoMo đã PASS checkout và xác minh ca Visa thất bại, còn thanh toán thành công chờ ví MoMo Test. Kết quả từ chối do ngân hàng của VNPay/ZaloPay và callback thật của MoMo/ZaloPay còn mở.
 
-PoC P0 chạy trên FastAPI và PostgreSQL 16. Checkout, callback, refund và đối soát dùng nhà cung cấp mock tại chỗ. Khoản nợ lưu minh chứng synthetic và lịch nhắc trong DB. Triển khai và bằng chứng ban đầu do Claude thực hiện. Codex review, giới hạn quyền truy cập và hoàn thiện tài liệu.
+- [Kết quả kiểm thử và số đo](TEST_RESULTS.md)
+- [Blocker và việc còn lại](KNOWN_ISSUES.md)
+- [Hướng dẫn CLI tạo đơn khi sẵn sàng thử](sandbox-integration.md)
+- [Tiêu chí nghiệm thu và truy vết FR](traceability.md)
 
-## Chạy từ thư mục gốc của repo
+PoC P0 chạy trên FastAPI và PostgreSQL 16. Stack `c03-sandbox` dùng provider Sandbox cùng Webhook Mailbox. Stack `c03-poc` dùng mock cho bộ regression và các phép đo đồng thời. Khoản nợ sử dụng minh chứng synthetic và lưu lịch nhắc trong DB.
+
+## Chạy bộ kiểm thử local từ thư mục gốc
 
 Cần Docker Desktop chạy Linux containers và Docker Compose. Stack `c03-poc` dùng volume riêng, không mở cổng ra host. Bộ pytest dựng lại public schema của DB C03. Chạy các lệnh theo thứ tự và chỉ dùng DB thử nghiệm.
 
@@ -22,7 +27,7 @@ docker compose -f $c03 down
 
 `down` giữ volume để kiểm tra lại sau. `.env.example` chỉ cần khi muốn thay đổi tham số mock. Nếu tạo `.env` cạnh file Compose, truyền `--env-file poc/team-c-backend/experiments/C03/.env` vào các lệnh Compose.
 
-## Nghiệm thu
+## Bằng chứng nghiệm thu local
 
 | Thử nghiệm | Kết quả quan sát |
 | --- | --- |
@@ -38,7 +43,7 @@ Mốc môi trường và phiên bản có trong [log môi trường](evidence/01
 
 - [ADR](adr.md) mô tả lựa chọn công nghệ, khóa giao dịch và giới hạn của các dependency thay thế.
 - [Sơ đồ trạng thái](states.md) mô tả vòng đời gói, thanh toán và khoản nợ.
-- [So sánh nhà cung cấp](provider-matrix.md) ghi tài liệu chính thức và điều kiện sandbox. Sau khi có key vẫn cần triển khai adapter và nghiệm thu sandbox cho từng cổng.
+- [So sánh nhà cung cấp](provider-matrix.md) ghi khả năng theo tài liệu và phạm vi đã kiểm chứng trên Sandbox.
 - [Ma trận truy vết 34 FR](traceability.md) chỉ rõ phần đã thử, phần mô phỏng và phần để sau.
 - [Nghiệm thu và đánh giá Claude](review.md) ghi các lỗi được sửa và điểm trước khi chỉnh sửa.
 

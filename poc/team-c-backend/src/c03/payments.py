@@ -30,6 +30,7 @@ from .common import (
 )
 from .errors import (
     AccessDeniedError,
+    C03Error,
     CallbackRejected,
     DuplicateError,
     InvalidStateError,
@@ -105,6 +106,7 @@ def create_checkout(
     subscription_id: str | None = None,
     now: datetime | None = None,
     _fault: Callable[[str], None] | None = None,
+    _sandbox_amount: int | None = None,
 ) -> dict:
     now = resolve_now(now)
     provider = get_provider(provider_name)
@@ -116,6 +118,12 @@ def create_checkout(
         raise ValidationError("purpose must be purchase, renewal or upgrade", code="invalid_purpose")
     if isinstance(billing_periods, bool) or not isinstance(billing_periods, int) or not (1 <= billing_periods <= MAX_BILLING_PERIODS):
         raise ValidationError(f"billing_periods must be 1..{MAX_BILLING_PERIODS}", code="invalid_billing_periods")
+    if _sandbox_amount is not None and (
+        type(_sandbox_amount) is not int or not 1 <= _sandbox_amount <= 100_000_000
+        or os.getenv("PAYMENT_ENV") != "sandbox" or provider_name == MOCK_PROVIDER
+        or purpose != "purchase" or offer_code is not None or billing_periods != 1
+    ):
+        raise ValidationError("invalid sandbox checkout amount", code="invalid_sandbox_amount")
 
     def op(cur):
         actor = get_actor(cur, actor_id)
@@ -125,6 +133,8 @@ def create_checkout(
                 code="finance_role_required",
             )
         org_id = actor["org_id"]
+        if _sandbox_amount is not None and not (actor_id == org_id and actor_id.startswith("sandbox_")):
+            raise AccessDeniedError("sandbox checkout requires an isolated test organization", code="sandbox_org_required")
         if idempotency_key is not None:
             cur.execute(
                 "SELECT * FROM payments WHERE org_id=%s AND idempotency_key=%s",
@@ -190,7 +200,7 @@ def create_checkout(
                 f"new {plan['duration_days']}-day term from confirmation, no proration"
             )
 
-        amount = unit * billing_periods
+        amount = unit * billing_periods if _sandbox_amount is None else _sandbox_amount
         if offer_code is not None:
             cur.execute("SELECT * FROM offers WHERE code=%s", (offer_code,))
             offer = cur.fetchone()
@@ -518,7 +528,10 @@ def _apply_callback(cur, provider_name: str, norm: dict, now: datetime, _fault) 
         if payment["status"] == "confirmed":
             raise CallbackRejected("duplicate_payment")
         raise CallbackRejected("invalid_payment_state")
-    if payment["expires_at"] <= (now if provider_name == MOCK_PROVIDER else norm["paid_at"]):
+    # A terminal failure can be learned after the checkout expires.
+    if (provider_name == MOCK_PROVIDER or norm["status"] == "succeeded") and (
+        payment["expires_at"] <= (now if provider_name == MOCK_PROVIDER else norm["paid_at"])
+    ):
         raise CallbackRejected("payment_expired")
 
     if norm["status"] in ("failed", "cancelled", "expired"):
@@ -647,13 +660,21 @@ def _ingest_normalized(provider_name, norm, digest, now, _fault):
                 (provider_name, norm["event_id"], norm["event_time"], digest),
             )
             ev = cur.fetchone()
+            if ev is None and provider_name != MOCK_PROVIDER:
+                cur.execute(
+                    """SELECT id, outcome, reject_reason FROM provider_events
+                       WHERE provider=%s AND provider_event_id=%s FOR UPDATE""",
+                    (provider_name, norm["event_id"]),
+                )
+                prior = cur.fetchone()
+                if prior and prior["outcome"] == "rejected":
+                    reason = prior["reject_reason"]
+                    # Recover failures rejected by the former expiry rule.
+                    if reason == "payment_expired" and norm["status"] in ("failed", "cancelled", "expired"):
+                        ev = prior
+                    elif reason not in (None, "duplicate_payment"):
+                        raise CallbackRejected(reason)
             if ev is None:
-                if provider_name != MOCK_PROVIDER:
-                    cur.execute("""SELECT outcome,reject_reason FROM provider_events
-                                WHERE provider=%s AND provider_event_id=%s""",(provider_name,norm["event_id"]))
-                    prior=cur.fetchone()
-                    if prior and prior["outcome"]=="rejected" and prior["reject_reason"] not in (None,"duplicate_payment"):
-                        raise CallbackRejected(prior["reject_reason"])
                 conn.rollback()
                 return {"outcome": "duplicate", "event_id": norm["event_id"]}
             event_row_id = ev["id"]
@@ -672,8 +693,9 @@ def _ingest_normalized(provider_name, norm, digest, now, _fault):
                 conn.rollback()
                 raise CallbackRejected("entitlement_conflict")
             cur.execute(
-                "UPDATE provider_events SET outcome='applied', payment_id=%s, provider_txn_ref=%s WHERE id=%s",
-                (result.get("payment_id"), norm["txn_ref"], event_row_id),
+                "UPDATE provider_events SET outcome='applied', reject_reason=NULL, "
+                "payment_id=%s, provider_txn_ref=%s, payload_digest=%s WHERE id=%s",
+                (result.get("payment_id"), norm["txn_ref"], digest, event_row_id),
             )
             conn.commit()
             result["outcome"] = "applied"
@@ -882,6 +904,55 @@ def request_refund(
     return db.run_tx(op)
 
 
+def sandbox_browser_stage(fields: dict[str, str]) -> str:
+    references = [
+        (provider, fields[key])
+        for provider, key in (("vnpay", "vnp_TxnRef"), ("momo", "orderId"), ("zalopay", "apptransid"))
+        if key in fields
+    ]
+    if len(references) != 1 or not ORDER_REF_RE.fullmatch(references[0][1]):
+        return "pending"
+    provider_name, reference = references[0]
+
+    def load(cur):
+        cur.execute(
+            "SELECT id, provider, provider_order_ref, provider_merchant, status, amount_minor, currency, created_at "
+            "FROM payments WHERE provider=%s AND provider_order_ref=%s",
+            (provider_name, reference),
+        )
+        return cur.fetchone()
+
+    order = db.run_tx(load)
+    if not order:
+        return "pending"
+    if order["status"] in {"confirmed", "partially_refunded", "refunded"}:
+        return "success"
+    if order["status"] in {"failed", "expired"}:
+        return "failure"
+
+    try:
+        provider = get_provider(provider_name)
+        if provider.merchant != order["provider_merchant"]:
+            return "pending"
+        amount, _ = provider.browser_return(fields)
+        if amount != order["amount_minor"]:
+            return "pending"
+    except (C03Error, KeyError, ValueError, OverflowError, OSError):
+        return "pending"
+
+    try:
+        result = provider.query_transaction(order)
+    except (C03Error, KeyError, ValueError, OverflowError, OSError):
+        result = None
+    if result and result["order_ref"] == reference and result["currency"] == order["currency"]:
+        if (result["status"] == "succeeded" and result["txn_ref"] not in {"0", "None", ""}
+                and result["amount_minor"] == order["amount_minor"]):
+            return "success"
+        if result["status"] in {"failed", "cancelled", "expired", "attempt_failed"}:
+            return "failure"
+    return "pending"
+
+
 def reconcile_sandbox(actor_id, payment_id):
     pid=as_uuid(payment_id,"payment_id")
 
@@ -909,7 +980,9 @@ def reconcile_sandbox(actor_id, payment_id):
         applied=apply_sandbox_event(provider.name,result,identity)
     else:
         applied={"outcome":"no_change"}
-    return {"payment_id":str(pid),"provider":provider.name,"provider_status":result["status"],**applied}
+    return {"payment_id":str(pid),"provider":provider.name,"provider_status":result["status"],
+            **{k: result[k] for k in ("result_code", "sub_result_code", "payment_method") if k in result},
+            **applied}
 
 
 def revenue_report(actor_id: str) -> dict:

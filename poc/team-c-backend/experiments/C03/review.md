@@ -1,5 +1,7 @@
 # Nghiệm thu và đánh giá Claude
 
+Tài liệu này lưu review của bản triển khai local ban đầu. Kết quả Sandbox đến 23/12/2026 và các blocker hiện hành nằm ở [TEST_RESULTS.md](TEST_RESULTS.md) và [KNOWN_ISSUES.md](KNOWN_ISSUES.md).
+
 ## Kết quả
 
 Claude triển khai schema, FastAPI, mock, bộ pytest, Compose, hai script đồng thời và các log 01–05. Log Claude ghi 89 ca pass trong 27,20 giây. Sau review, Codex sửa phân quyền bằng actor cụ thể, giới hạn endpoint nhắc nợ và endpoint quản trị theo phạm vi người gọi, xử lý lỗi chữ ký có ký tự ngoài ASCII, bổ sung migration 003 và cập nhật các ca regression. Lượt chạy lại ghi 89 pass, 0 fail, 0 skip trong 28,13 giây, kèm một cảnh báo deprecation của TestClient. [Log chạy lại](evidence/06_leader_pytest.txt)
@@ -21,4 +23,4 @@ Docker Compose khởi động được API. `/healthz` trả `{"status":"ok","db
 
 Ba lần gọi Claude CLI. Lượt nền đầu bị giới hạn quyền ghi. Lượt tiếp tục bị dừng theo yêu cầu người dùng trước khi có file. Lượt terminal tương tác ghi trực tiếp vào repo và tạo các artifact được bàn giao. Gateway cấu hình `claude-opus-5.5-high`, transcript báo nhãn `claude-opus-5.5`. Không xác minh độc lập model phía gateway. Nhật ký phiên terminal trải khoảng 74 phút, bao gồm thời gian chờ thao tác và phê duyệt. Thời gian suy luận thuần, token theo tác vụ và chi phí chính xác là N/A.
 
-Codex hoàn thiện [README](README.md), [ADR](adr.md), [sơ đồ](states.md), [so sánh provider](provider-matrix.md), [truy vết](traceability.md) và log review 06. Sandbox thật vẫn đang chờ thông tin merchant và adapter; mock không chứng minh chống thu tiền trùng phía cổng.
+Codex hoàn thiện [README](README.md), [ADR](adr.md), [sơ đồ](states.md), [so sánh provider](provider-matrix.md), [truy vết](traceability.md) và log review 06. Kết quả mock của giai đoạn này chỉ phản ánh thao tác và ledger local. [Các lượt Sandbox sau review](TEST_RESULTS.md)

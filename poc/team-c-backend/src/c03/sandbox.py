@@ -40,6 +40,7 @@ class PaymentProvider(Protocol):
     def callback(self, query: bytes, body: bytes, now: datetime) -> dict: ...
     def refund(self, order: dict, request_id: str, amount: int, reason: str) -> dict: ...
     def query_refund(self, order: dict, request_id: str) -> dict: ...
+    def browser_return(self, fields: dict[str, str]) -> tuple[int, str]: ...
 
 
 def vn_date(value):
@@ -97,6 +98,14 @@ class SandboxProvider:
     def callback(self, query, body, now):
         fields = verify(self.name, query, body, self.callback_secret, getattr(self, "access_key", ""))
         return self.normalize(fields, now)
+
+    def browser_return(self, fields):
+        if self.name == "vnpay":
+            query, body = urlencode(fields).encode(), b""
+        else:
+            query, body = b"", json.dumps(fields).encode()
+        result = self.callback(query, body, utcnow())
+        return result["amount_minor"], result["status"]
 
     def verify_callback_signature(self, payload):
         self.callback(payload.get("query", b""), payload.get("body", b""), utcnow())
@@ -217,8 +226,11 @@ class MoMoProvider(SandboxProvider):
         if result.get("orderId")!=ref or result.get("partnerCode")!=self.merchant:
             raise ProviderError(self.name,"query_identity",result.get("resultCode"))
         if "amount" not in result or "transId" not in result or "responseTime" not in result:
-            return self.normalized(ref,"0",None,"unknown",utcnow())
-        return self.normalize(result,utcnow())
+            normalized = self.normalized(ref,"0",None,"unknown",utcnow())
+        else:
+            normalized = self.normalize(result,utcnow())
+        return dict(normalized, result_code=safe_code(result.get("resultCode")),
+                    payment_method=result.get("payType"))
 
     def refund(self, order, request_id, amount, reason):
         data = dict(orderId=request_id,requestId=request_id,transId=int(order["provider_txn_ref"]),
@@ -244,11 +256,12 @@ class ZaloPayProvider(SandboxProvider):
         return now.astimezone(VN).strftime("%y%m%d") + "_" + payment_id.hex
 
     def create_payment(self, order):
+        preferred = self.config("PREFERRED_PAYMENT_METHOD", "")
         data = dict(app_id=int(self.merchant), app_trans_id=order["provider_order_ref"], app_user="C03Sandbox",
                     app_time=int(utcnow().timestamp()*1000),amount=order["amount_minor"],
                     description="DocumentAssistant sandbox",item="[]",bank_code="",
                     embed_data=json.dumps({"redirecturl":self.config("REDIRECT_URL"),
-                                           "preferred_payment_method":[]},separators=(",",":")),
+                                           "preferred_payment_method":[preferred] if preferred else []},separators=(",",":")),
                     callback_url=order.get("callback_url") or self.config("CALLBACK_URL"))
         keys = ("app_id","app_trans_id","app_user","amount","app_time","embed_data","item")
         data["mac"] = digest(self.secret,"|".join(str(data[k]) for k in keys))
@@ -261,17 +274,32 @@ class ZaloPayProvider(SandboxProvider):
         stamp = fields.get("server_time") or fields.get("app_time")
         return fields["zp_trans_id"],"succeeded",datetime.fromtimestamp(int(stamp)/1000,timezone.utc)
 
+    def browser_return(self, fields):
+        keys = ("appid", "apptransid", "pmcid", "bankcode", "amount", "discountamount", "status")
+        signed_value = "|".join(fields[key] for key in keys)
+        if fields["appid"] != self.merchant or not authentic(
+            digest(self.callback_secret, signed_value), fields.get("checksum")
+        ):
+            raise ValueError("invalid_zalopay_return")
+        status = {"1": "succeeded", "2": "failed"}.get(fields["status"], "pending")
+        return amount_vnd(self.name, fields), status
+
     def query_transaction(self, order):
         ref = order["provider_order_ref"]
         mac = digest(self.secret,f"{self.merchant}|{ref}|{self.secret}")
         reply = self.post("query",self.config("QUERY_URL","https://sb-openapi.zalopay.vn/v2/query"),
                           dict(app_id=int(self.merchant),app_trans_id=ref,mac=mac))
         code = str(reply.get("return_code"))
-        status = "succeeded" if code=="1" else "pending" if code=="3" else "unknown"
+        sub_code = str(reply.get("sub_return_code"))
+        status = ("succeeded" if code=="1" else "pending" if code=="3" else
+                  "expired" if code=="2" and sub_code=="-54" else
+                  "attempt_failed" if code=="2" and sub_code in {"-63","-217","-332","-333"} else "unknown")
         now = utcnow()
         stamp = reply.get("server_time")
-        return self.normalized(ref,reply.get("zp_trans_id") or "0",reply.get("amount") if status=="succeeded" else None,
-                               status,datetime.fromtimestamp(int(stamp)/1000,timezone.utc) if stamp else now)
+        amount = reply.get("amount") if status=="succeeded" else order.get("amount_minor") if status=="expired" else None
+        normalized = self.normalized(ref,reply.get("zp_trans_id") or "0",amount,
+                                     status,datetime.fromtimestamp(int(stamp)/1000,timezone.utc) if stamp else now)
+        return dict(normalized, result_code=safe_code(code), sub_result_code=safe_code(sub_code))
 
     def refund(self, order, request_id, amount, reason):
         data = dict(app_id=int(self.merchant),m_refund_id=request_id,zp_trans_id=int(order["provider_txn_ref"]),

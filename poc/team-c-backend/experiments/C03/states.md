@@ -20,8 +20,8 @@ Nâng cấp đưa gói cũ sang `superseded` và tạo gói mới `active` trong
 ```mermaid
 stateDiagram-v2
     [*] --> Pending: checkout
-    Pending --> Confirmed: callback hợp lệ
-    Pending --> Failed: callback thất bại hợp lệ
+    Pending --> Confirmed: IPN hợp lệ hoặc đối soát xác nhận thành công
+    Pending --> Failed: IPN hoặc đối soát xác nhận thất bại hay hủy
     Pending --> Expired: hết hạn
     Confirmed --> PartiallyRefunded: hoàn một phần mock
     Confirmed --> Refunded: hoàn toàn bộ mock
@@ -29,7 +29,7 @@ stateDiagram-v2
     PartiallyRefunded --> Refunded: hoàn nốt mock
 ```
 
-Callback lặp không tạo payment, confirmation, activation hoặc bản ghi doanh thu mới. Trạng thái hoàn tiền trong sơ đồ là của mock.
+Callback lặp không tạo payment, confirmation, activation hoặc bản ghi doanh thu mới. Browser return hiển thị Thành công, Thất bại hoặc Đang xác minh dựa trên kết quả kiểm tra. Việc ghi thanh toán do IPN hoặc API đối soát thực hiện. Giao dịch VNPay hủy được lưu là `failed` và gói chờ chuyển `cancelled`. Trạng thái hoàn tiền trong sơ đồ dựa trên kiểm thử mock. [Ma trận Sandbox](TEST_RESULTS.md)
 
 ## Khoản nợ
 

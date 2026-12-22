@@ -2,7 +2,7 @@
 
 ## Context
 
-C03 cần chứng minh cập nhật quota và xử lý callback đồng thời trên DB thật, kèm quyền xem minh chứng theo actor. C01, C02 và C05 có phạm vi riêng. Các cổng thanh toán thật đang chờ thông tin merchant sandbox.
+C03 cần chứng minh cập nhật quota và xử lý callback đồng thời trên DB thật, kèm quyền xem minh chứng theo actor. C01, C02 và C05 có phạm vi riêng. ADR này ghi quyết định triển khai local ban đầu. Sandbox sau đó bổ sung VNPay, MoMo, ZaloPay và Webhook Mailbox. [Kết quả hiện hành](TEST_RESULTS.md)
 
 ## Options
 

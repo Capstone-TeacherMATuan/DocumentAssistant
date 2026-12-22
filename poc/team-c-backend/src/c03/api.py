@@ -8,7 +8,7 @@ from typing import Any
 
 from fastapi import Body, FastAPI, Header, Query, Request, status
 from fastapi.responses import JSONResponse
-from fastapi.responses import PlainTextResponse
+from fastapi.responses import PlainTextResponse, RedirectResponse
 from pydantic import BaseModel, Field
 
 from . import db, debts, entitlements, payments
@@ -113,9 +113,31 @@ def healthz():
     return db.run_tx(op)
 
 
-@app.get("/sandbox/return",response_class=PlainTextResponse)
-def sandbox_return():
-    return "Browser return received. C03 confirms only through authenticated IPN or provider reconciliation."
+SANDBOX_RESULT_MESSAGES = {
+    "success": "Thanh toán thành công. Bạn có thể quay lại DocumentAssistant để xem trạng thái gói.",
+    "failure": "Thanh toán không thành công. Hãy quay lại DocumentAssistant để kiểm tra đơn trước khi thử lại.",
+    "pending": "Đang xác minh kết quả thanh toán. Hãy kiểm tra lại trạng thái đơn trong DocumentAssistant.",
+}
+SANDBOX_RESULT_HEADERS = {"Cache-Control": "no-store", "Referrer-Policy": "no-referrer"}
+
+
+@app.get("/return", include_in_schema=False)
+@app.get("/sandbox/return")
+def sandbox_return(request: Request):
+    pairs = request.query_params.multi_items()
+    fields = dict(pairs)
+    stage = "pending"
+    if len(request.scope["query_string"]) <= 8192 and len(fields) == len(pairs):
+        stage = payments.sandbox_browser_stage(fields)
+    return RedirectResponse(f"/sandbox/result/{stage}", status_code=303, headers=SANDBOX_RESULT_HEADERS)
+
+
+@app.get("/sandbox/result/{stage}", response_class=PlainTextResponse)
+def sandbox_result(stage: str):
+    message = SANDBOX_RESULT_MESSAGES.get(stage)
+    if message is None:
+        return PlainTextResponse("Không tìm thấy trang kết quả.", status_code=404, headers=SANDBOX_RESULT_HEADERS)
+    return PlainTextResponse(message, headers=SANDBOX_RESULT_HEADERS)
 
 
 @app.get("/plans")

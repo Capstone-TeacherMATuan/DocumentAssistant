@@ -1,8 +1,19 @@
 # Truy vết yêu cầu C03
 
-Các dòng provider bên dưới ghi baseline mock. Theo [nghiệm thu sandbox mới](sandbox-integration.md), FR2-D09-14, FR2-D09-15 và FR2-D09-16 đã có bằng chứng tạo checkout, còn thanh toán và IPN thật đang chờ thao tác sandbox.
+Chốt ngày **23/12/2026**. [TEST_RESULTS.md](TEST_RESULTS.md) ghi trạng thái các ca Sandbox thật và tách bằng chứng local. [KNOWN_ISSUES.md](KNOWN_ISSUES.md) ghi công việc còn lại.
 
 Nguồn yêu cầu là workbook S002-01 FR và S002-02 PoC, đối chiếu với prompt C03. Các ca nêu dưới đây nằm trong [bộ test C03](../../tests/c03). Trạng thái mô tả mức đã chứng minh trong PoC.
+
+## Acceptance của workbook
+
+| Tiêu chí | Phạm vi đã chứng minh | Còn mở |
+| --- | --- | --- |
+| Sandbox từng provider hoặc blocker rõ | VNPay success và hủy qua IPN, ZaloPay 2554 success qua Query Order, MoMo Visa failed qua Query. [Ma trận kiểm thử](TEST_RESULTS.md) | VNPay/ZaloPay từ chối cuối cùng, MoMo success, callback thật MoMo/ZaloPay. [Blocker](KNOWN_ISSUES.md) |
+| Replay/tamper và ghi nhận đúng một lần | Regression và race local kiểm tra duplicate, amount/signature và invariant. Đơn thành công thật đã đối chiếu một confirmation, một dòng doanh thu và một gói active. [Race local](evidence/04_concurrency_webhook.txt) · [VNPay](evidence/11_vnpay_ncb_live_ipn.md) · [ZaloPay](evidence/15_zalopay_2554_card_and_return.md) | Chưa chạy duplicate IPN thật từ provider và chưa chứng minh chống thu tiền trùng phía cổng. |
+| Quota ghế/storage/AI, quyền tính năng, giới hạn theo tổ chức | Race local, giới hạn và invariant đạt trong mẫu chạy. Quyền theo gói có trong regression. [Quota](evidence/03_concurrency_quota.txt) · [Regression](evidence/07_sandbox_regression.txt) | Chưa đo tải production. |
+| Vòng đời gói, nhắc nợ, reject/confirm/ACL, phạm vi không P2P | Được kiểm tra bằng dữ liệu synthetic trong regression, gồm giới hạn truy cập hai đương sự. [Review local](review.md) | Xác thực và minh chứng production nằm ngoài phạm vi PoC. |
+
+Sheet `S002-04 SLO` chưa gán ngưỡng latency thanh toán hoặc callback cho C03. [Các mẫu latency và giới hạn kết luận](TEST_RESULTS.md#acceptance-và-slo)
 
 | FR | Bằng chứng kiểm thử | Trạng thái và phạm vi |
 | --- | --- | --- |
@@ -20,11 +31,11 @@ Nguồn yêu cầu là workbook S002-01 FR và S002-02 PoC, đối chiếu với
 | FR2-D09-11 | `test_admin_storage_limit_config`, `test_concurrent_storage_uploads_never_overflow` | Một phần. Hạn mức cấu hình ở backend, storage dùng metadata. |
 | FR2-D09-12 | `test_restricted_feature_entitlement_base_vs_extended` | Một phần. Backend kiểm entitlement từ fixture gói. |
 | FR2-D09-13 | `test_ai_allowance_per_feature_usage_and_limit`, `test_ai_allowance_resets_in_new_period_window` | Một phần. Cấu hình qua seed và chạy giới hạn theo loại tác vụ. |
-| FR2-D09-14 | `test_live_provider_adapters_are_blocked_and_report_missing_env` | Chờ merchant sandbox VNPay. |
-| FR2-D09-15 | Cùng ca kiểm tra placeholder, [tài liệu ZaloPay](provider-matrix.md) | Chờ merchant sandbox ZaloPay. |
-| FR2-D09-16 | Cùng ca kiểm tra placeholder, [tài liệu MoMo](provider-matrix.md) | Chờ merchant sandbox MoMo. |
+| FR2-D09-14 | [VNPay success/IPN](evidence/11_vnpay_ncb_live_ipn.md) · [Hủy và redirect](evidence/14_sandbox_result_redirect.md) | Success và hủy đạt trên Sandbox. Từ chối cuối do ngân hàng còn BLOCKED. |
+| FR2-D09-15 | [ZaloPay 2554 Query Order và redirect](evidence/15_zalopay_2554_card_and_return.md) | Success qua đối soát và trang kết quả đạt. Thẻ dành cho ca từ chối không tái hiện lỗi cuối. Callback chờ AppID riêng. |
+| FR2-D09-16 | [MoMo modes và Visa refused](evidence/13_momo_modes_zalopay_554.md) · [Redirect](evidence/14_sandbox_result_redirect.md) | Checkout và Visa failure qua Query đạt. Success và IPN thật chờ MoMo Test. |
 | FR2-D09-17 | [So sánh recurring](provider-matrix.md) | Để sau. Chưa chạy charge theo lịch hoặc luồng consent với provider. |
-| FR2-D09-18 | `test_reconciliation_mock_ledger_detects_differences`, `test_http_purchase_webhook_entitlement_invoice_refund_flow` | Một phần. Đối chiếu ledger mock và giới hạn kết quả theo tenant qua HTTP. |
+| FR2-D09-18 | [ZaloPay Query Order](evidence/15_zalopay_2554_card_and_return.md) · [MoMo Query](evidence/13_momo_modes_zalopay_554.md) · `test_reconciliation_mock_ledger_detects_differences` | Đã đối soát các đơn ZaloPay và MoMo nêu trong evidence. Kiểm tra lệch ledger và tenant ở local. QueryDr cho ca VNPay ngân hàng từ chối còn mở. |
 | FR2-D09-19 | `test_refund_partial_full_and_revenue_no_duplicate_counting` | Một phần. Hoàn tiền cục bộ và ledger. Chưa xác nhận provider thật. |
 | FR2-D09-20 | `test_invoice_requires_confirmed_payment_and_is_idempotent` | Một phần. Chứng từ nội bộ thử nghiệm. |
 | FR2-D09-21 | `test_checkout_rejects_unknown_plan_and_bad_inputs`, `test_debt_module_has_no_transfer_wallet_escrow_or_custody` | Đã thử checkout chỉ cho gói dịch vụ. |
