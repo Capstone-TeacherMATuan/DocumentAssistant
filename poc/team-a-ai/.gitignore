@@ -7,4 +7,6 @@ __pycache__/
 venv/
 .pytest_cache/
 data/cache/
+data/A01/
 *.tmp
+data/

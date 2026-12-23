@@ -4,3 +4,12 @@ pgvector>=0.3.0
 python-dotenv>=1.0.0
 sentence-transformers>=3.0.0
 tqdm>=4.66.0
+
+# A01 (Ingestion, OCR & Multimodal QA)
+google-genai>=1.0.0
+jiwer>=3.0.0
+pillow>=10.0.0
+psutil>=6.0.0
+pymupdf>=1.24.0
+pytesseract>=0.3.13
+python-docx>=1.1.0
