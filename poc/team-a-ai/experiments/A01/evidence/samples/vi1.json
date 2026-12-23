@@ -1,0 +1,15 @@
+{
+  "doc_id": "vi1.png",
+  "type": "scan_tesseract",
+  "num_pages": 1,
+  "spans": [
+    {
+      "page": 1,
+      "start_offset": 0,
+      "end_offset": 1104,
+      "char_count": 1104,
+      "text": "Tóm tắt: Công nghệ nhận dạng ký tự quang học (OCR) là một công cụ hiện đại để trích\nxuất văn bản từ hình ảnh, đem lại hiệu quả đáng kẻ trong việc tự động hóa nhận dang văn\nbang. Nghiên cứu này thử nghiệm bốn phương pháp OCR ph biến và đưa ra các khuyến\nnghị triển khai thực tế, đó là DeepSeek, Meta AIs LLaMA-3.2-11B-Vision-Instruct-Turbo,\nEasyOCR và API Gemini của Google, trong việc nhận dang văn bản từ văn bằng tiếng Liệt.\nSau khi thực hiện xây dựng, cài đặt và triển khai các giải pháp tập trung vào ba tiêu chí: độ\nchính xác, tính ôn định và khả năng thực tiễn cho thấy DeepSeek không hỗ trợ ngôn ngữ tiếng\nViệt, EasyOCR yêu cau xác định tọa độ thủ công, trong khi API Gemini và LLaMA đạt hiệu\nsuất vượt trội với độ chính xác cao cho văn bằng, chứng chỉ có sử dụng chữ viết tay, trong\nđó LLaMA là nén tảng mã nguồn mỏ, không phụ thuộc nhà cung cấp. Nghiên cứu cho thấy\ntriển khai OCR sử dụng LLaMA là giải pháp tối wu nhất tính cả trên phương diện thời gian,\ncông sức và nguôn lực tài chính.\n\nTừ khóa: nhận dang ky tự quang hoc (OCR), nhận dạng văn bản, tiếng Việt, số hóa tài liệu,\nxử lý hình anh\n"
+    }
+  ],
+  "full_text": "Tóm tắt: Công nghệ nhận dạng ký tự quang học (OCR) là một công cụ hiện đại để trích\nxuất văn bản từ hình ảnh, đem lại hiệu quả đáng kẻ trong việc tự động hóa nhận dang văn\nbang. Nghiên cứu này thử nghiệm bốn phương pháp OCR ph biến và đưa ra các khuyến\nnghị triển khai thực tế, đó là DeepSeek, Meta AIs LLaMA-3.2-11B-Vision-Instruct-Turbo,\nEasyOCR và API Gemini của Google, trong việc nhận dang văn bản từ văn bằng tiếng Liệt.\nSau khi thực hiện xây dựng, cài đặt và triển khai các giải pháp tập trung vào ba tiêu chí: độ\nchính xác, tính ôn định và khả năng thực tiễn cho thấy DeepSeek không hỗ trợ ngôn ngữ tiếng\nViệt, EasyOCR yêu cau xác định tọa độ thủ công, trong khi API Gemini và LLaMA đạt hiệu\nsuất vượt trội với độ chính xác cao cho văn bằng, chứng chỉ có sử dụng chữ viết tay, trong\nđó LLaMA là nén tảng mã nguồn mỏ, không phụ thuộc nhà cung cấp. Nghiên cứu cho thấy\ntriển khai OCR sử dụng LLaMA là giải pháp tối wu nhất tính cả trên phương diện thời gian,\ncông sức và nguôn lực tài chính.\n\nTừ khóa: nhận dang ky tự quang hoc (OCR), nhận dạng văn bản, tiếng Việt, số hóa tài liệu,\nxử lý hình anh\n"
+}

@@ -1,0 +1,35 @@
+{
+  "ocr_engine": "tesseract",
+  "text_pdf_latency_per_30_pages_s": {
+    "count": 10,
+    "min": 0.0946,
+    "mean": 0.1604,
+    "p50": 0.1358,
+    "p95": 0.2704,
+    "max": 0.2903
+  },
+  "scan_latency_per_20_pages_s": {
+    "count": 10,
+    "min": 11.686,
+    "mean": 23.9568,
+    "p50": 20.919,
+    "p95": 39.5926,
+    "max": 42.442
+  },
+  "scan_cer_percent": {
+    "count": 10,
+    "min": 0.74,
+    "mean": 4.286,
+    "p50": 3.19,
+    "p95": 10.9885,
+    "max": 13.45
+  },
+  "targets": {
+    "text_p95_per_30p_le_s": 60,
+    "scan_p95_per_20p_le_s": 180,
+    "cer_le_percent": 5.0
+  },
+  "total_docs_processed": 23,
+  "total_errors": 0,
+  "total_cost_usd": 0.0
+}
