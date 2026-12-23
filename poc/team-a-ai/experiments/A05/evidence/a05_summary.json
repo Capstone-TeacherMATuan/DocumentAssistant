@@ -1,0 +1,23 @@
+{
+  "experiment": "A05",
+  "mode": "live_llm",
+  "depth_note": "Literature matrix bắt buộc theo GV-MSG/CTX-06; độ sâu cuối chờ GVHD xác nhận.",
+  "field_accuracy": 0.96,
+  "verified_citation_or_missing_rate": 1.0,
+  "summary_norm_30p_p95_s": 14.7951,
+  "matrix_5x5_p95_s": 7.3976,
+  "live_llm_latency_verified": true,
+  "total_input_tokens_est_or_actual": 21580,
+  "total_output_tokens_est_or_actual": 21696,
+  "actual_cost_usd": 0.016259,
+  "targets": {
+    "slo_19_summary_p95_per_30p_le_s": 30.0,
+    "slo_22_matrix_p95_le_s": 120.0,
+    "slo_34_field_accuracy_ge": 0.9
+  },
+  "status": {
+    "slo_34_accuracy_pass": true,
+    "slo_19_latency_status": "PASS",
+    "slo_22_latency_status": "PASS"
+  }
+}

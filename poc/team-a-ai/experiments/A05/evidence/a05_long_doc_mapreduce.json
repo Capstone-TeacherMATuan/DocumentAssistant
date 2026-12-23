@@ -1,0 +1,271 @@
+{
+  "doc_id": "a05-long-thesis-001",
+  "title": "Long-Context Scholarly Synthesis Benchmark Paper (12 Chapters)",
+  "strategy": "map_reduce_hierarchical",
+  "mode": "live_llm",
+  "ai_generated": true,
+  "ai_notice": "Nội dung do AI tổng hợp — chỉ mang tính tham khảo, cần kiểm chứng theo trích dẫn nguồn.",
+  "total_pages": 12,
+  "total_chars": 44801,
+  "max_chunk_chars": 16000,
+  "num_parts": 3,
+  "final_summary_fields": {
+    "objective": {
+      "value": "To validate hierarchical map-reduce summarization without losing verifiable section citations across multi-chapter theses.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-long-thesis-001",
+        "page": 1,
+        "offset_start": 50,
+        "offset_end": 209,
+        "quote": "Objective: This long-form study aims to validate hierarchical map-reduce summarization without losing verifiable section citations across multi-chapter theses.",
+        "verified_in_source": true
+      }
+    },
+    "method": {
+      "value": "Partitions oversized PDFs into bounded chunks, runs structured map extraction per chunk, and merges findings in a grounded reduce stage.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-long-thesis-001",
+        "page": 4,
+        "offset_start": 32,
+        "offset_end": 198,
+        "quote": "Method: The proposed pipeline partitions oversized PDFs into bounded chunks, runs structured map extraction per chunk, and merges findings in a grounded reduce stage.",
+        "verified_in_source": true
+      }
+    },
+    "dataset": {
+      "value": "Evaluation spans 12 chapters totaling more than 40,000 characters with embedded provenance anchors across distributed pages.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-long-thesis-001",
+        "page": 7,
+        "offset_start": 32,
+        "offset_end": 165,
+        "quote": "Dataset: Evaluation spans 12 chapters totaling more than 40,000 characters with embedded provenance anchors across distributed pages.",
+        "verified_in_source": true
+      }
+    },
+    "results": {
+      "value": "Map-reduce retained 100% of verified section citations while staying strictly within single-pass token limits for each API call.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-long-thesis-001",
+        "page": 10,
+        "offset_start": 35,
+        "offset_end": 172,
+        "quote": "Results: Map-reduce retained 100% of verified section citations while staying strictly within single-pass token limits for each API call.",
+        "verified_in_source": true
+      }
+    },
+    "limitations": {
+      "value": "Cross-chapter contradictions require explicit conflict resolution prompts during the reduce step.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-long-thesis-001",
+        "page": 12,
+        "offset_start": 33,
+        "offset_end": 143,
+        "quote": "Limitations: Cross-chapter contradictions require explicit conflict resolution prompts during the reduce step.",
+        "verified_in_source": true
+      }
+    }
+  },
+  "section_evidence_count": 5,
+  "section_evidence": [
+    {
+      "section_id": "part-01",
+      "field": "objective",
+      "doc_id": "a05-long-thesis-001",
+      "page": 1,
+      "offset_start": 50,
+      "offset_end": 209,
+      "quote": "Objective: This long-form study aims to validate hierarchical map-reduce summarization without losing verifiable section citations across multi-chapter theses.",
+      "verified_in_source": true
+    },
+    {
+      "section_id": "part-01",
+      "field": "method",
+      "doc_id": "a05-long-thesis-001",
+      "page": 4,
+      "offset_start": 32,
+      "offset_end": 198,
+      "quote": "Method: The proposed pipeline partitions oversized PDFs into bounded chunks, runs structured map extraction per chunk, and merges findings in a grounded reduce stage.",
+      "verified_in_source": true
+    },
+    {
+      "section_id": "part-02",
+      "field": "dataset",
+      "doc_id": "a05-long-thesis-001",
+      "page": 7,
+      "offset_start": 32,
+      "offset_end": 165,
+      "quote": "Dataset: Evaluation spans 12 chapters totaling more than 40,000 characters with embedded provenance anchors across distributed pages.",
+      "verified_in_source": true
+    },
+    {
+      "section_id": "part-03",
+      "field": "results",
+      "doc_id": "a05-long-thesis-001",
+      "page": 10,
+      "offset_start": 35,
+      "offset_end": 172,
+      "quote": "Results: Map-reduce retained 100% of verified section citations while staying strictly within single-pass token limits for each API call.",
+      "verified_in_source": true
+    },
+    {
+      "section_id": "part-03",
+      "field": "limitations",
+      "doc_id": "a05-long-thesis-001",
+      "page": 12,
+      "offset_start": 33,
+      "offset_end": 143,
+      "quote": "Limitations: Cross-chapter contradictions require explicit conflict resolution prompts during the reduce step.",
+      "verified_in_source": true
+    }
+  ],
+  "map_parts": [
+    {
+      "section_id": "part-01",
+      "page_start": 1,
+      "page_end": 4,
+      "char_count": 15025,
+      "fields": {
+        "objective": {
+          "value": "To validate hierarchical map-reduce summarization without losing verifiable section citations across multi-chapter theses.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-long-thesis-001",
+            "page": 1,
+            "offset_start": 50,
+            "offset_end": 209,
+            "quote": "Objective: This long-form study aims to validate hierarchical map-reduce summarization without losing verifiable section citations across multi-chapter theses.",
+            "verified_in_source": true
+          }
+        },
+        "method": {
+          "value": "Partitions oversized PDFs into bounded chunks, runs structured map extraction per chunk, and merges findings in a grounded reduce stage.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-long-thesis-001",
+            "page": 4,
+            "offset_start": 32,
+            "offset_end": 198,
+            "quote": "Method: The proposed pipeline partitions oversized PDFs into bounded chunks, runs structured map extraction per chunk, and merges findings in a grounded reduce stage.",
+            "verified_in_source": true
+          }
+        },
+        "dataset": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "results": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "limitations": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        }
+      },
+      "elapsed_s": 0.9918
+    },
+    {
+      "section_id": "part-02",
+      "page_start": 5,
+      "page_end": 8,
+      "char_count": 14842,
+      "fields": {
+        "objective": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "method": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "dataset": {
+          "value": "Evaluation spans 12 chapters totaling more than 40,000 characters with embedded provenance anchors across distributed pages.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-long-thesis-001",
+            "page": 7,
+            "offset_start": 32,
+            "offset_end": 165,
+            "quote": "Dataset: Evaluation spans 12 chapters totaling more than 40,000 characters with embedded provenance anchors across distributed pages.",
+            "verified_in_source": true
+          }
+        },
+        "results": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "limitations": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        }
+      },
+      "elapsed_s": 0.9454
+    },
+    {
+      "section_id": "part-03",
+      "page_start": 9,
+      "page_end": 12,
+      "char_count": 14934,
+      "fields": {
+        "objective": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "method": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "dataset": {
+          "value": "MISSING",
+          "status": "MISSING",
+          "citation": null
+        },
+        "results": {
+          "value": "Map-reduce retained 100% of verified section citations while staying strictly within single-pass token limits for each API call.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-long-thesis-001",
+            "page": 10,
+            "offset_start": 35,
+            "offset_end": 172,
+            "quote": "Results: Map-reduce retained 100% of verified section citations while staying strictly within single-pass token limits for each API call.",
+            "verified_in_source": true
+          }
+        },
+        "limitations": {
+          "value": "Cross-chapter contradictions require explicit conflict resolution prompts during the reduce step.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-long-thesis-001",
+            "page": 12,
+            "offset_start": 33,
+            "offset_end": 143,
+            "quote": "Limitations: Cross-chapter contradictions require explicit conflict resolution prompts during the reduce step.",
+            "verified_in_source": true
+          }
+        }
+      },
+      "elapsed_s": 1.3074
+    }
+  ],
+  "elapsed_s": 4.5156,
+  "total_input_tokens": 6733,
+  "total_output_tokens": 1092,
+  "total_estimated_cost_usd": 0.001665,
+  "reduce_error": null
+}

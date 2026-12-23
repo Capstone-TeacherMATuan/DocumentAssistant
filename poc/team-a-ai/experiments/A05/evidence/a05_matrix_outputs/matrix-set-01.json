@@ -1,0 +1,361 @@
+{
+  "set_id": "matrix-set-01",
+  "mode": "live_llm",
+  "ai_generated": true,
+  "ai_notice": "Nội dung do AI tổng hợp — chỉ mang tính tham khảo, cần kiểm chứng theo trích dẫn nguồn.",
+  "depth_note": "Literature matrix bắt buộc theo GV-MSG/CTX-06; độ sâu cuối chờ GVHD xác nhận.",
+  "fields": [
+    "objective",
+    "method",
+    "dataset",
+    "results",
+    "limitations"
+  ],
+  "num_docs": 5,
+  "rows": [
+    {
+      "doc_id": "a05-s01-d01",
+      "title": "Hybrid RAG with Permission Pre-Filtering [S1-D1]",
+      "language": "en",
+      "num_pages": 3,
+      "cells": {
+        "objective": {
+          "value": "This paper investigates permission-aware hybrid retrieval to prevent unauthorized data leakage in scholarly RAG assistants.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d01",
+            "page": 1,
+            "offset_start": 70,
+            "offset_end": 193,
+            "quote": "This paper investigates permission-aware hybrid retrieval to prevent unauthorized data leakage in scholarly RAG assistants.",
+            "verified_in_source": true
+          }
+        },
+        "method": {
+          "value": "The proposed architecture combines PostgreSQL pgvector HNSW embeddings with unaccented tsvector full-text search under RRF ranking and SQL WHERE ACL pre-filtering.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d01",
+            "page": 1,
+            "offset_start": 202,
+            "offset_end": 365,
+            "quote": "The proposed architecture combines PostgreSQL pgvector HNSW embeddings with unaccented tsvector full-text search under RRF ranking and SQL WHERE ACL pre-filtering.",
+            "verified_in_source": true
+          }
+        },
+        "dataset": {
+          "value": "Experiments are conducted on a 20,000-document bilingual EN/VI corpus with 130 QA evaluation queries across two simulated tenants.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d01",
+            "page": 2,
+            "offset_start": 44,
+            "offset_end": 174,
+            "quote": "Experiments are conducted on a 20,000-document bilingual EN/VI corpus with 130 QA evaluation queries across two simulated tenants.",
+            "verified_in_source": true
+          }
+        },
+        "results": {
+          "value": "The pipeline achieved Recall@5 of 0.99, MRR of 0.9567, and zero unauthorized exposures across 36 negative security tests.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d01",
+            "page": 2,
+            "offset_start": 184,
+            "offset_end": 305,
+            "quote": "The pipeline achieved Recall@5 of 0.99, MRR of 0.9567, and zero unauthorized exposures across 36 negative security tests.",
+            "verified_in_source": true
+          }
+        },
+        "limitations": {
+          "value": "Live generative LLM latency depends on external API quotas and requires separate verification when keys are unavailable.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d01",
+            "page": 3,
+            "offset_start": 49,
+            "offset_end": 169,
+            "quote": "Live generative LLM latency depends on external API quotas and requires separate verification when keys are unavailable.",
+            "verified_in_source": true
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "a05-s01-d02",
+      "title": "Đánh giá OCR tiếng Việt trên tài liệu scan học thuật [S1-D2]",
+      "language": "vi",
+      "num_pages": 3,
+      "cells": {
+        "objective": {
+          "value": "Nghiên cứu này tập trung đánh giá độ chính xác nhận dạng ký tự quang học trên bài báo khoa học tiếng Việt dạng ảnh quét.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d02",
+            "page": 1,
+            "offset_start": 71,
+            "offset_end": 201,
+            "quote": "Mục tiêu: Nghiên cứu này tập trung đánh giá độ chính xác nhận dạng ký tự quang học trên bài báo khoa học tiếng Việt dạng ảnh quét.",
+            "verified_in_source": true
+          }
+        },
+        "method": {
+          "value": "Quy trình thực nghiệm đối chiếu Tesseract song ngữ Việt Anh với mô hình đa phương thức trên ảnh render ở độ phân giải 200 DPI.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d02",
+            "page": 1,
+            "offset_start": 202,
+            "offset_end": 341,
+            "quote": "Phương pháp: Quy trình thực nghiệm đối chiếu Tesseract song ngữ Việt Anh với mô hình đa phương thức trên ảnh render ở độ phân giải 200 DPI.",
+            "verified_in_source": true
+          }
+        },
+        "dataset": {
+          "value": "Bộ dữ liệu gồm 10 trang scan sạch Việt Anh kèm nhãn ground truth chuẩn hóa và 10 tệp PDF văn bản.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d02",
+            "page": 2,
+            "offset_start": 35,
+            "offset_end": 145,
+            "quote": "Tập dữ liệu: Bộ dữ liệu gồm 10 trang scan sạch Việt Anh kèm nhãn ground truth chuẩn hóa và 10 tệp PDF văn bản.",
+            "verified_in_source": true
+          }
+        },
+        "results": {
+          "value": "Mô hình đa phương thức cải thiện rõ rệt độ chính xác dấu thanh và giữ cấu trúc bảng Markdown với tỷ lệ lỗi ký tự thấp hơn baseline.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d02",
+            "page": 2,
+            "offset_start": 146,
+            "offset_end": 286,
+            "quote": "Kết quả: Mô hình đa phương thức cải thiện rõ rệt độ chính xác dấu thanh và giữ cấu trúc bảng Markdown với tỷ lệ lỗi ký tự thấp hơn baseline.",
+            "verified_in_source": true
+          }
+        },
+        "limitations": {
+          "value": "Các trang scan bị nghiêng nặng hoặc mờ chữ viết tay vẫn cần bước tiền xử lý ảnh trước khi nhận dạng.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d02",
+            "page": 3,
+            "offset_start": 36,
+            "offset_end": 145,
+            "quote": "Hạn chế: Các trang scan bị nghiêng nặng hoặc mờ chữ viết tay vẫn cần bước tiền xử lý ảnh trước khi nhận dạng.",
+            "verified_in_source": true
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "a05-s01-d03",
+      "title": "Offline-First Annotation Sync for Cross-Platform Readers [S1-D3]",
+      "language": "en",
+      "num_pages": 3,
+      "cells": {
+        "objective": {
+          "value": "We aim to guarantee zero loss of user highlights and notes across web, Windows desktop, and mobile clients during intermittent connectivity.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d03",
+            "page": 1,
+            "offset_start": 75,
+            "offset_end": 226,
+            "quote": "Objective: We aim to guarantee zero loss of user highlights and notes across web, Windows desktop, and mobile clients during intermittent connectivity.",
+            "verified_in_source": true
+          }
+        },
+        "method": {
+          "value": "The approach uses an append-only local operation queue with idempotency keys and deterministic version reconciliation upon reconnect.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d03",
+            "page": 1,
+            "offset_start": 227,
+            "offset_end": 368,
+            "quote": "Method: The approach uses an append-only local operation queue with idempotency keys and deterministic version reconciliation upon reconnect.",
+            "verified_in_source": true
+          }
+        },
+        "dataset": {
+          "value": "Evaluation simulates 20 disconnect-reconnect cycles with 100 queued annotation operations per cycle across two concurrent users.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d03",
+            "page": 2,
+            "offset_start": 35,
+            "offset_end": 172,
+            "quote": "Dataset: Evaluation simulates 20 disconnect-reconnect cycles with 100 queued annotation operations per cycle across two concurrent users.",
+            "verified_in_source": true
+          }
+        },
+        "results": {
+          "value": "Reconnect synchronization achieved 100% acknowledged op durability with p95 recovery latency under 4.2 seconds.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d03",
+            "page": 2,
+            "offset_start": 173,
+            "offset_end": 293,
+            "quote": "Results: Reconnect synchronization achieved 100% acknowledged op durability with p95 recovery latency under 4.2 seconds.",
+            "verified_in_source": true
+          }
+        },
+        "limitations": {
+          "value": "Offline permission revocation remains bounded by local cache TTL until the device regains network access.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d03",
+            "page": 3,
+            "offset_start": 36,
+            "offset_end": 154,
+            "quote": "Limitations: Offline permission revocation remains bounded by local cache TTL until the device regains network access.",
+            "verified_in_source": true
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "a05-s01-d04",
+      "title": "Kiểm tra trùng lặp bản thảo kết hợp k-Shingle và Embedding [S1-D4]",
+      "language": "vi",
+      "num_pages": 3,
+      "cells": {
+        "objective": {
+          "value": "Xây dựng công cụ cảnh báo trùng lặp tham khảo cho bản thảo nghiên cứu mà không kết luận đạo văn tự động.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d04",
+            "page": 1,
+            "offset_start": 87,
+            "offset_end": 209,
+            "quote": "Bài báo hướng tới xây dựng công cụ cảnh báo trùng lặp tham khảo cho bản thảo nghiên cứu mà không kết luận đạo văn tự động.",
+            "verified_in_source": true
+          }
+        },
+        "method": {
+          "value": "Hệ thống kết hợp k-shingle Jaccard và containment cho khớp nguyên văn cùng cosine similarity của multilingual-e5-small cho ứng viên diễn đạt lại.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d04",
+            "page": 1,
+            "offset_start": 223,
+            "offset_end": 368,
+            "quote": "Hệ thống kết hợp k-shingle Jaccard và containment cho khớp nguyên văn cùng cosine similarity của multilingual-e5-small cho ứng viên diễn đạt lại.",
+            "verified_in_source": true
+          }
+        },
+        "dataset": {
+          "value": "100 cặp đoạn văn có nhãn cân bằng và 30 bản thảo dài 5.000 từ song ngữ Việt Anh.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d04",
+            "page": 2,
+            "offset_start": 48,
+            "offset_end": 147,
+            "quote": "Thử nghiệm sử dụng 100 cặp đoạn văn có nhãn cân bằng và 30 bản thảo dài 5.000 từ song ngữ Việt Anh.",
+            "verified_in_source": true
+          }
+        },
+        "results": {
+          "value": "Giải pháp chạy hoàn toàn cục bộ với chi phí API bằng 0 và định vị chính xác tọa độ đoạn trùng kèm nguồn trích dẫn.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d04",
+            "page": 2,
+            "offset_start": 157,
+            "offset_end": 271,
+            "quote": "Giải pháp chạy hoàn toàn cục bộ với chi phí API bằng 0 và định vị chính xác tọa độ đoạn trùng kèm nguồn trích dẫn.",
+            "verified_in_source": true
+          }
+        },
+        "limitations": {
+          "value": "Khả năng phát hiện diễn đạt lại xuyên ngôn ngữ sâu còn phụ thuộc vào không gian biểu diễn của mô hình nhúng.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d04",
+            "page": 3,
+            "offset_start": 45,
+            "offset_end": 153,
+            "quote": "Khả năng phát hiện diễn đạt lại xuyên ngôn ngữ sâu còn phụ thuộc vào không gian biểu diễn của mô hình nhúng.",
+            "verified_in_source": true
+          }
+        }
+      }
+    },
+    {
+      "doc_id": "a05-s01-d05",
+      "title": "Reliable Async Document Ingestion with RabbitMQ Outbox [S1-D5]",
+      "language": "en",
+      "num_pages": 3,
+      "cells": {
+        "objective": {
+          "value": "This study aims to ensure durable asynchronous PDF processing and prevent duplicate side effects during worker crashes.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d05",
+            "page": 1,
+            "offset_start": 84,
+            "offset_end": 203,
+            "quote": "This study aims to ensure durable asynchronous PDF processing and prevent duplicate side effects during worker crashes.",
+            "verified_in_source": true
+          }
+        },
+        "method": {
+          "value": "The pipeline applies a transactional outbox, bounded retries with exponential backoff, dead-letter queues, and idempotent database writes.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d05",
+            "page": 1,
+            "offset_start": 212,
+            "offset_end": 350,
+            "quote": "The pipeline applies a transactional outbox, bounded retries with exponential backoff, dead-letter queues, and idempotent database writes.",
+            "verified_in_source": true
+          }
+        },
+        "dataset": {
+          "value": "Benchmarks inject forced PostgreSQL restarts, lock contention, and duplicate broker deliveries across 19 integration test suites.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d05",
+            "page": 2,
+            "offset_start": 44,
+            "offset_end": 173,
+            "quote": "Benchmarks inject forced PostgreSQL restarts, lock contention, and duplicate broker deliveries across 19 integration test suites.",
+            "verified_in_source": true
+          }
+        },
+        "results": {
+          "value": "All 19 integration tests and 14 Docker fault-injection probes passed with zero lost acknowledged jobs.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d05",
+            "page": 2,
+            "offset_start": 183,
+            "offset_end": 285,
+            "quote": "All 19 integration tests and 14 Docker fault-injection probes passed with zero lost acknowledged jobs.",
+            "verified_in_source": true
+          }
+        },
+        "limitations": {
+          "value": "Long-running broker outages without operator intervention still require automated alerting playbooks in production.",
+          "status": "OK",
+          "citation": {
+            "doc_id": "a05-s01-d05",
+            "page": 3,
+            "offset_start": 49,
+            "offset_end": 164,
+            "quote": "Long-running broker outages without operator intervention still require automated alerting playbooks in production.",
+            "verified_in_source": true
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_s": 8.0602,
+  "total_input_tokens": 1493,
+  "total_output_tokens": 2073,
+  "total_estimated_cost_usd": 0.001468
+}
