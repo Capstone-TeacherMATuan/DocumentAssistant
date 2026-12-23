@@ -7,12 +7,16 @@ import {base,token} from './client.mjs';
 
 const require=createRequire(new URL('../../src/c04/package.json',import.meta.url));
 const {chromium,_electron}=require('playwright-core');
+const only=new Set((process.env.C04_MEDIA_ONLY || '').split(',').map(name=>name.trim()).filter(Boolean));
+if([...only].some(name=>name.includes('android')) && !process.env.C04_ANDROID_CDP)
+  throw Error('Set C04_ANDROID_CDP to the Android WebView inspector before running Android cases');
 const browser=await chromium.launch({channel:'chrome',headless:true,args:[
   '--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream','--autoplay-policy=no-user-gesture-required',
 ]});
 let desktop;
 let mobile;
 const results=[];
+const selected=name=>!only.size || only.has(name);
 const login=async(page,id)=>{
   await page.goto(base);
   await page.locator('#token').fill(token(id));
@@ -21,7 +25,7 @@ const login=async(page,id)=>{
   await page.locator('#room').selectOption('group');
 };
 async function test(name,fn){
-  if(process.env.C04_MEDIA_ONLY && !process.env.C04_MEDIA_ONLY.split(',').includes(name))return;
+  if(!selected(name))return;
   try{results.push({name,status:'PASS',...await fn()});}
   catch(e){results.push({name,status:'FAIL',reason:String(e.message).split('\n').slice(0,4).join(' ')});}
 }
@@ -29,13 +33,23 @@ const browserPage=async()=>{
   const context=await browser.newContext({permissions:['camera','microphone']});
   return context.newPage();
 };
-async function scenario(name,mode,video,ids,{relay=false,desktopLast=false,mixed=false}={}){
+async function chatBetween(first,second){
+  for(const [sender,recipient] of [[first,second],[second,first]]){
+    const message='Synthetic chat '+crypto.randomUUID();
+    await sender.locator('#body').fill(message);
+    await sender.locator('#composer button').click();
+    await recipient.getByText(message,{exact:false}).waitFor({timeout:12000});
+  }
+  return {directions:2};
+}
+async function scenario(name,mode,video,ids,{relay=false,desktopLast=false,androidLast=false,mixed=false}={}){
   await test(name,async()=>{
     const pages=[];
     try{
       for(let i=0;i<ids.length;i++){
         const useDesktop=desktopLast && i===ids.length-1 || mixed && i===1;
-        const page=useDesktop?await desktop.firstWindow():mixed && i===2?mobile.contexts()[0].pages()[0]:await browserPage();
+        const useAndroid=androidLast && i===ids.length-1 || mixed && i===2;
+        const page=useDesktop?await desktop.firstWindow():useAndroid?mobile.contexts()[0].pages()[0]:await browserPage();
         pages.push(page);
         await login(page,ids[i]);
         await page.locator('#mode').selectOption(mode);
@@ -44,12 +58,32 @@ async function scenario(name,mode,video,ids,{relay=false,desktopLast=false,mixed
         await wait(650);
       }
       for(const page of pages){
-        await page.waitForFunction(({n,video,mode})=>{
+        await page.waitForFunction(({n,video,mode,expectMixedAudio})=>{
           const nodes=[...document.querySelectorAll('#media video,#media audio')];
-          if(video)return nodes.filter(el=>el.tagName==='VIDEO' && el.videoWidth>0).length>=n;
+          if(video){
+            const videoReady=nodes.filter(el=>el.tagName==='VIDEO' && el.videoWidth>0).length>=n;
+            const audioReady=nodes.filter(el=>el.tagName==='AUDIO' && el.srcObject?.getAudioTracks().length).length>=n-1;
+            return videoReady && (!expectMixedAudio || audioReady);
+          }
           if(mode==='mesh')return nodes.filter(el=>el.srcObject?.getAudioTracks().length).length>=n;
           return nodes.filter(el=>el.tagName==='AUDIO' && el.srcObject?.getAudioTracks().length).length>=n-1;
-        },{n:ids.length,video,mode},{timeout:15000});
+        },{n:ids.length,video,mode,expectMixedAudio:mixed && process.env.C04_ANDROID_FAKE_MEDIA==='1'},{timeout:20000});
+      }
+      const platforms=mixed?['Chrome','Electron','Android WebView']:desktopLast?['Chrome','Electron']:['Chrome','Android WebView'];
+      const platformMedia=mode==='sfu' && (mixed || androidLast || desktopLast && ids.length===2) ? await Promise.all(pages.map(async (page,i)=>({
+        platform:platforms[i],
+        ...await page.evaluate(()=>({
+          remoteVideoFrames:[...document.querySelectorAll('#media video[data-remote]')]
+            .filter(element=>element.videoWidth>0).length,
+          remoteAudioTracks:[...document.querySelectorAll('#media audio[data-remote]')]
+            .filter(element=>element.srcObject?.getAudioTracks().length).length,
+        })),
+      }))) : undefined;
+      if(platformMedia){
+        for(const participant of platformMedia){
+          if(video)assert.equal(participant.remoteVideoFrames,ids.length-1);
+          else assert.equal(participant.remoteAudioTracks,ids.length-1);
+        }
       }
       // Read two samples on one monotonic measurement client.
       const page=pages[0];
@@ -75,7 +109,7 @@ async function scenario(name,mode,video,ids,{relay=false,desktopLast=false,mixed
         await page.locator('#camera').click();
         await page.waitForFunction(()=>document.querySelector('#camera').textContent==='Enable camera');
       }
-      return {mode,video,clients:ids.length,desktopLast,mixed,relay,windowMs,first,second};
+      return {mode,video,clients:ids.length,desktopLast,androidLast,mixed,relay,platformMedia,windowMs,first,second};
     }catch(err){
       const ui=await Promise.all(pages.map(page=>page.evaluate(()=>({
         status:document.querySelector('#status')?.textContent,
@@ -86,7 +120,8 @@ async function scenario(name,mode,video,ids,{relay=false,desktopLast=false,mixed
     }finally{
       for(const page of pages){
         if(await page.locator('#leave').isEnabled().catch(()=>false))await page.locator('#leave').click().catch(()=>{});
-        if(!desktopLast && !mixed || desktopLast && page!==pages.at(-1) || mixed && page===pages[0])
+        const index=pages.indexOf(page);
+        if(!(mixed && index>0) && !((desktopLast || androidLast) && index===ids.length-1))
           await page.context().close();
       }
       await wait(350);
@@ -94,43 +129,118 @@ async function scenario(name,mode,video,ids,{relay=false,desktopLast=false,mixed
   });
 }
 try{
-  await test('windows-electron-chat',async()=>{
+  if(['windows-electron-chat','mesh-video-three','sfu-video-three','web-desktop-sfu-video-two',
+    'web-desktop-sfu-voice-two','mixed-web-desktop-android-sfu','mixed-web-desktop-android-voice'].some(selected)){
     const electronEnv={...process.env,C04_ENDPOINT:base,C04_FAKE_MEDIA:'1'};
     delete electronEnv.ELECTRON_RUN_AS_NODE;
     desktop=await _electron.launch({executablePath:require('electron'),
       args:[fileURLToPath(new URL('../../src/c04/desktop.cjs',import.meta.url))],
       env:electronEnv,timeout:15000});
+  }
+  await test('web-chat-two',async()=>{
+    const alice=await browserPage(),bob=await browserPage();
+    try{
+      await login(alice,'alice');await login(bob,'bob');
+      return await chatBetween(alice,bob);
+    }finally{await alice.context().close();await bob.context().close();}
+  });
+  await test('windows-electron-chat',async()=>{
     const page=await desktop.firstWindow();
     const web=await browserPage();
     try{
       await login(page,'carol');
       await login(web,'alice');
-      const fixture='Synthetic desktop message '+Date.now();
-      await page.locator('#body').fill(fixture);
-      await page.locator('#composer button').click();
-      await web.getByText(fixture,{exact:false}).waitFor({timeout:12000});
-      return {electron:await desktop.evaluate(()=>process.versions.electron),browser:browser.version()};
+      return {...await chatBetween(page,web),electron:await desktop.evaluate(()=>process.versions.electron),browser:browser.version()};
     }finally{await web.context().close();}
   });
   await scenario('direct-p2p-video','mesh',true,['alice','bob']);
+  await scenario('direct-p2p-voice','mesh',false,['alice','bob']);
+  await scenario('web-sfu-voice-two','sfu',false,['alice','bob']);
+  await scenario('web-sfu-video-two','sfu',true,['alice','bob']);
+  await scenario('web-desktop-sfu-voice-two','sfu',false,['alice','bob'],{desktopLast:true});
+  await scenario('web-desktop-sfu-video-two','sfu',true,['alice','bob'],{desktopLast:true});
+  await test('sfu-duplicate-account',async()=>{
+    const first=await browserPage(),second=await browserPage();
+    try{
+      for(const page of [first,second]){
+        await login(page,'carol');
+        assert.equal(await page.locator('#callAccount').textContent(),'carol');
+        await page.locator('#mode').selectOption('sfu');
+        await page.locator('#voice').click();
+        await page.waitForFunction(()=>document.querySelector('#status').textContent==='SFU connected');
+      }
+      await first.getByText('this account joined from another window',{exact:false}).waitFor();
+      assert.equal(await first.locator('#voice').isEnabled(),true);
+      assert.equal(await first.locator('#leave').isEnabled(),false);
+    }finally{
+      await first.context().close();
+      await second.context().close();
+    }
+  });
   await scenario('mesh-voice-three','mesh',false,['alice','bob','carol']);
   await scenario('mesh-video-three','mesh',true,['alice','bob','carol'],{desktopLast:!!desktop});
   await scenario('forced-turn-video','mesh',true,['alice','bob'],{relay:true});
   await scenario('sfu-video-three','sfu',true,['alice','bob','carol'],{desktopLast:!!desktop});
   if(process.env.C04_ANDROID_CDP){
     mobile=await chromium.connectOverCDP(process.env.C04_ANDROID_CDP);
+    if(process.env.C04_ANDROID_FAKE_MEDIA==='1'){
+      const endpoint=new URL(base);
+      assert.ok(['127.0.0.1','localhost'].includes(endpoint.hostname),'Use Android fake media only with the loopback fixture');
+      const page=mobile.contexts()[0].pages()[0];
+      assert.match(await page.evaluate(()=>navigator.userAgent),/Android.*\bwv\b/);
+      await page.addInitScript(origin=>{
+        if(location.origin!==origin) return;
+        // Generate audio and video inside the test WebView. WebRTC and LiveKit
+        // still publish and receive these tracks over the configured network.
+        navigator.mediaDevices.getUserMedia=async ({audio,video})=>{
+          const stream=new MediaStream();
+          const add=(track,release)=>{
+            const stop=track.stop.bind(track);
+            let released=false;
+            track.stop=()=>{
+              if(released) return;
+              released=true;
+              stop();release();
+            };
+            stream.addTrack(track);
+          };
+          if(audio){
+            const context=new AudioContext();
+            const destination=context.createMediaStreamDestination();
+            const oscillator=context.createOscillator();
+            const gain=context.createGain();
+            gain.gain.value=0.015;
+            oscillator.connect(gain).connect(destination);
+            oscillator.start();
+            await context.resume();
+            add(destination.stream.getAudioTracks()[0],()=>{oscillator.stop();void context.close();});
+          }
+          if(video){
+            const canvas=Object.assign(document.createElement('canvas'),{width:640,height:360});
+            const draw=canvas.getContext('2d');
+            let frame=0;
+            const paint=()=>{
+              draw.fillStyle=frame++%2?'#157e9f':'#2252ad';
+              draw.fillRect(0,0,640,360);
+            };
+            paint();
+            const interval=setInterval(paint,66);
+            add(canvas.captureStream(15).getVideoTracks()[0],()=>clearInterval(interval));
+          }
+          return stream;
+        };
+      },endpoint.origin);
+    }
     await test('android-webview-chat',async()=>{
       const page=mobile.contexts()[0].pages()[0];
       const web=await browserPage();
       try{
         await login(page,'carol'); await login(web,'alice');
-        const fixture='Synthetic Android app message '+Date.now();
-        await page.locator('#body').fill(fixture);
-        await page.locator('#composer button').click();
-        await web.getByText(fixture,{exact:false}).waitFor({timeout:12000});
-        return {userAgent:await page.evaluate(()=>navigator.userAgent)};
+        return {...await chatBetween(page,web),userAgent:await page.evaluate(()=>navigator.userAgent)};
       }finally{await web.context().close();}
     });
+    await scenario('web-android-sfu-voice-two','sfu',false,['alice','carol'],{androidLast:true});
+    await scenario('web-android-sfu-video-two','sfu',true,['alice','carol'],{androidLast:true});
     if(desktop) {
       await scenario('mixed-web-desktop-android-sfu','sfu',true,['alice','bob','carol'],{mixed:true});
       await scenario('mixed-web-desktop-android-voice','sfu',false,['alice','bob','carol'],{mixed:true});
@@ -186,6 +296,7 @@ try{
     }finally{await page.context().close();}
   });
   console.log(JSON.stringify({browser:browser.version(),media:'synthetic Chromium camera/microphone, 640×360 ideal, 15 fps',
+    androidMedia:process.env.C04_ANDROID_FAKE_MEDIA==='1'?'synthetic WebView canvas and audio oscillator':'Android device sources if included',
     endpoint:new URL(base).host,results},null,2));
   if(results.some(row=>row.status==='FAIL'))process.exitCode=1;
 }finally{await mobile?.close().catch(()=>{});await desktop?.close();await browser.close();}

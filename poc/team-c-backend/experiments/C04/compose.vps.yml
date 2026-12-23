@@ -30,6 +30,7 @@ services:
       C04_SFU_URL: wss://${C04_SFU_DOMAIN:?set C04_SFU_DOMAIN}
       C04_SFU_KEY: ${C04_SFU_KEY:?set C04_SFU_KEY}
       C04_SFU_SECRET: ${C04_SFU_SECRET:?set C04_SFU_SECRET}
+      C04_SFU_FORCE_TURN: ${C04_SFU_FORCE_TURN:-0}
     depends_on:
       db: {condition: service_healthy}
     healthcheck:

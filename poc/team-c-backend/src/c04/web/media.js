@@ -17,8 +17,9 @@ function statsRows(report){
 }
 
 export class Media {
-  constructor(container, send, report){
+  constructor(container, send, report, onCallEnded){
     this.container=container;this.send=send;this.report=report;
+    this.onCallEnded=onCallEnded;
     this.peers=new Map();this.tracks=new Set();this.epoch=0;
   }
   async join(options){
@@ -29,12 +30,33 @@ export class Media {
       if(!sdk) throw Error('LiveKit client unavailable');
       const room=new sdk.Room();
       this.sfu=room;
-      room.on(sdk.RoomEvent.TrackSubscribed,track=>this.container.append(track.attach()));
+      room.on(sdk.RoomEvent.TrackSubscribed,track=>{
+        const element=track.attach();
+        element.dataset.remote='true';
+        this.container.append(element);
+      });
       room.on(sdk.RoomEvent.TrackUnsubscribed,track=>track.detach().forEach(el=>el.remove()));
-      room.on(sdk.RoomEvent.ConnectionStateChanged,value=>this.report('SFU '+value));
-      await room.connect(options.url,options.token);
+      room.on(sdk.RoomEvent.ConnectionStateChanged,value=>{
+        if(this.sfu===room) this.report('SFU '+value);
+      });
+      await room.connect(options.url,options.token,options.rtcConfig ? {rtcConfig:options.rtcConfig} : undefined);
       if(epoch!==this.epoch){await room.disconnect();return;}
-      const tracks=await sdk.createLocalTracks({audio:true,video:options.video?{resolution:{width:640,height:360,frameRate:15}}:false});
+      room.on(sdk.RoomEvent.Disconnected,reason=>{
+        if(this.sfu!==room) return;
+        this.leave();
+        this.onCallEnded(reason===sdk.DisconnectReason.DUPLICATE_IDENTITY
+          ? 'Call ended: this account joined from another window. Use a different account for the second participant.'
+          : 'SFU disconnected. Join the call again.');
+      });
+      const video=options.video?{resolution:{width:640,height:360,frameRate:15}}:false;
+      let tracks;
+      try {
+        tracks=await sdk.createLocalTracks({audio:true,video});
+      } catch (err) {
+        if(epoch!==this.epoch) return;
+        if(!video || !['NotReadableError','NotFoundError'].includes(err.name)) throw err;
+        tracks=await sdk.createLocalTracks({audio:false,video});
+      }
       if(epoch!==this.epoch){tracks.forEach(track=>track.stop());return;}
       for(const track of tracks) this.tracks.add(track);
       for(const track of tracks){
@@ -44,7 +66,7 @@ export class Media {
           const el=track.attach();el.muted=true;this.container.append(el);
         }
       }
-      this.report('SFU connected');
+      this.report(tracks.some(track=>track.kind==='audio')?'SFU connected':'SFU connected — microphone unavailable');
       return;
     }
     if(options.relay && !options.iceServers.some(server=>server.credential)) throw Error('TURN is unconfigured');
@@ -119,8 +141,9 @@ export class Media {
     this.epoch++;
     if(notify && this.active && this.mode==='mesh')this.send({type:'leave'});
     for(const id of this.peers.keys()) this.closePeer(id);
-    this.sfu?.disconnect().catch(()=>{});
+    const sfu=this.sfu;
     this.sfu=null;
+    sfu?.disconnect().catch(()=>{});
     this.stream?.getTracks().forEach(track=>track.stop());
     this.stream=null;
     this.tracks.forEach(track=>track.stop());this.tracks.clear();

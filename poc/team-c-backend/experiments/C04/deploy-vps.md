@@ -50,7 +50,7 @@ openssl s_client -connect turn.example.com:5349 -servername turn.example.com </d
 docker compose --env-file .env.vps -f compose.vps.yml logs --tail 100 api sfu turn proxy
 ```
 
-Kiểm tra không log token hoặc SDP chứa dữ liệu thật. Từ web, mở HTTPS và nhập token fixture. Desktop dùng `C04_ENDPOINT=https://chat.example.com`; Android/iOS nhập địa chỉ đó trong app. SFU dùng `wss://sfu.example.com` do backend trả. Trong cấu hình hiện tại, coturn phục vụ Mesh; LiveKit dùng UDP 17882 và fallback TCP 17881. Nếu cần LiveKit TURN/TLS trên mạng chỉ cho phép 443, triển khai TURN tích hợp theo tài liệu LiveKit với IP/load balancer và cổng phù hợp. [Cổng LiveKit](https://docs.livekit.io/transport/self-hosting/ports-firewall/) · [Triển khai LiveKit](https://docs.livekit.io/transport/self-hosting/deployment/)
+Kiểm tra log để bảo vệ token và SDP. Từ web, mở HTTPS và nhập token fixture. Desktop dùng `C04_ENDPOINT=https://chat.example.com`. Android/iOS nhập địa chỉ đó trong app. SFU dùng `wss://sfu.example.com` do backend trả. Mặc định, coturn phục vụ Mesh và LiveKit dùng UDP 17882 hoặc TCP 17881. Khi cần bắt buộc SFU đi qua coturn, đặt `C04_SFU_FORCE_TURN=1` rồi recreate API. Khi đó TURN phải nhận được kết nối từ client và chuyển tiếp được tới địa chỉ ICE do LiveKit quảng bá. Với mạng chỉ mở 443, cần cấu hình TURN/TLS tương ứng trên một listener hoặc load balancer thích hợp. [Cổng LiveKit](https://docs.livekit.io/transport/self-hosting/ports-firewall/) · [Triển khai LiveKit](https://docs.livekit.io/transport/self-hosting/deployment/)
 
 ## Kiểm chứng từ mạng khác
 

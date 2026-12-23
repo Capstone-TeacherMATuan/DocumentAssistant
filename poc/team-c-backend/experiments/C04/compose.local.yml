@@ -24,6 +24,7 @@ services:
       C04_SFU_URL: ws://127.0.0.1:17880
       C04_SFU_KEY: c04-local-key
       C04_SFU_SECRET: c04-local-only-sfu-secret-at-least-32
+      C04_SFU_FORCE_TURN: ${C04_SFU_FORCE_TURN:-0}
       C04_STUN_URLS: ${C04_STUN_URLS:-}
       C04_TURN_URLS: ${C04_LOCAL_TURN_URLS:-turn:127.0.0.1:13478?transport=udp,turn:127.0.0.1:13478?transport=tcp}
       C04_TURN_SECRET: c04-local-only-turn-secret

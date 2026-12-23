@@ -40,7 +40,7 @@ if (benchTokens.length) {
 }
 const uuid = /^[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}$/i;
 const cursor = /^(0|[1-9][0-9]{0,17})$/;
-const allowedMime = new Set(['image/jpeg','image/png','image/webp','application/pdf','text/plain','application/octet-stream']);
+const allowedMime = new Set(['image/jpeg','image/png','image/webp','application/pdf','text/plain','text/markdown','application/octet-stream']);
 const error = (status, code) => Object.assign(new Error(code), {status, code});
 function auth(req, res, next) {
   req.actor = actors.get(/^Bearer (\S+)$/.exec(req.get('authorization') || '')?.[1]);
@@ -94,22 +94,31 @@ app.get('/api/attachments/:id',auth,async (req,res) => {
   res.set('X-Content-Type-Options','nosniff').set('Cache-Control','private, no-store')
     .attachment(file.filename).type('application/octet-stream').send(file.data);
 });
-app.get('/api/rooms/:room/ice',auth,async (req,res) => {
-  await roomAccess(req.params.room,req.actor);
+function roomIceServers(actorId) {
   const iceServers = (env.C04_STUN_URLS || '').split(',').filter(Boolean).map(urls=>({urls}));
   if (env.C04_TURN_URLS && env.C04_TURN_SECRET) {
-    const username = `${Math.floor(Date.now()/1000)+300}:${req.actor.id}`;
+    const username = `${Math.floor(Date.now()/1000)+300}:${actorId}`;
     const credential = createHmac('sha1',env.C04_TURN_SECRET).update(username).digest('base64');
     iceServers.push({urls:env.C04_TURN_URLS.split(','),username,credential});
   }
-  res.set('Cache-Control','no-store').json({iceServers});
+  return iceServers;
+}
+app.get('/api/rooms/:room/ice',auth,async (req,res) => {
+  await roomAccess(req.params.room,req.actor);
+  res.set('Cache-Control','no-store').json({iceServers:roomIceServers(req.actor.id)});
 });
 app.post('/api/rooms/:room/sfu',auth,async (req,res) => {
   await roomAccess(req.params.room,req.actor);
   if (!env.C04_SFU_URL || !env.C04_SFU_KEY || !env.C04_SFU_SECRET) throw error(503,'sfu_unconfigured');
   const access = new AccessToken(env.C04_SFU_KEY,env.C04_SFU_SECRET,{identity:req.actor.id,ttl:'5m'});
   access.addGrant({roomJoin:true,room:'c04-'+req.params.room,canPublish:true,canSubscribe:true,canPublishData:false});
-  res.set('Cache-Control','no-store').json({url:env.C04_SFU_URL,token:await access.toJwt()});
+  const grant = {url:env.C04_SFU_URL,token:await access.toJwt()};
+  if (env.C04_SFU_FORCE_TURN === '1') {
+    const iceServers = roomIceServers(req.actor.id).filter(server=>server.credential);
+    if (!iceServers.length) throw error(503,'sfu_turn_unconfigured');
+    grant.rtcConfig = {iceServers,iceTransportPolicy:'relay'};
+  }
+  res.set('Cache-Control','no-store').json(grant);
 });
 app.get('/vendor/livekit.js',(_req,res) => res.sendFile(fileURLToPath(new URL('./node_modules/livekit-client/dist/livekit-client.umd.js',import.meta.url))));
 app.use(express.static(fileURLToPath(new URL('./web',import.meta.url))));

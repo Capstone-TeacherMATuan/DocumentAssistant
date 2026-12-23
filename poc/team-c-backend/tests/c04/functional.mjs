@@ -36,13 +36,14 @@ test('C04 HTTP and WebSocket: isolation, signaling, idempotency, receipts and re
       if(page.more)c.send({type:'subscribe',room:'dm',after:page.items.at(-1).id});
     }while(page.more);
   }
-  const upload=(mime,body)=>http('/api/rooms/dm/attachments',{id:'alice',method:'POST',body,
-    headers:{'Content-Type':mime,'X-Filename':'fixture.txt'}});
+  const upload=(mime,body,filename='fixture.txt')=>http('/api/rooms/dm/attachments',{id:'alice',method:'POST',body,
+    headers:{'Content-Type':mime,'X-Filename':filename}});
   assert.equal((await upload('text/html','fixture')).status,400);
   assert.equal((await upload('text/plain',Buffer.alloc(5242881))).status,413);
-  const result=await upload('text/plain','synthetic');
+  const result=await upload('text/markdown','# Synthetic fixture','fixture.md');
   assert.equal(result.status,201);
   const file=await result.json();
+  assert.equal(file.filename,'fixture.md');
   assert.equal((await http('/api/attachments/'+file.id,{id:'bob'})).status,404);
   const send={type:'send',room:'dm',op:op(),body:'synthetic C04 fixture',attachment:file.id};
   alice.send(send);
@@ -51,7 +52,9 @@ test('C04 HTTP and WebSocket: isolation, signaling, idempotency, receipts and re
   assert.equal(stored.id,received.item.id);
   bob.send({type:'received',room:'dm',id:stored.id});
   assert.equal((await alice.next(by('delivered','dm'))).recipient,'bob');
-  assert.equal(await (await http('/api/attachments/'+file.id,{id:'bob'})).text(),'synthetic');
+  const download=await http('/api/attachments/'+file.id,{id:'bob'});
+  assert.match(download.headers.get('content-disposition'),/^attachment; filename="fixture\.md"$/);
+  assert.equal(await download.text(),'# Synthetic fixture');
   assert.equal((await http('/api/attachments/'+file.id,{id:'carol'})).status,404);
   assert.equal((await http('/api/attachments/'+file.id,{id:'outsider'})).status,404);
   alice.send(send);

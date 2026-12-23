@@ -7,7 +7,10 @@ const pending = new Map();
 let events = Promise.resolve();
 const report = value=>ui.status.textContent=value;
 const post = value=>{if(socket?.readyState===WebSocket.OPEN) socket.send(JSON.stringify(value));};
-const media = new Media(ui.media,post,report);
+const media = new Media(ui.media,post,report,message=>{
+  controls(false);
+  report(message);
+});
 const state = id=>{
   if(!rooms.has(id)) rooms.set(id,{messages:new Map(),after:'0',synced:false});
   return rooms.get(id);
@@ -117,6 +120,7 @@ ui.login.onsubmit=async e=>{
   try{
     const membership=await (await api('/api/rooms')).json();
     actor=membership.actor;
+    ui.callAccount.textContent=actor;
     ui.room.replaceChildren(...membership.rooms.map(r=>new Option(r.label,r.id)));
     room=ui.room.value;
     ui.workspace.hidden=false;
@@ -170,6 +174,7 @@ async function call(video){
     const config=await (await api(`/api/rooms/${room}/${mode==='mesh'?'ice':'sfu'}`,
       {method:mode==='mesh'?'GET':'POST'})).json();
     await media.join({mode,room,video,relay:ui.relay.checked,...config});
+    if(mode==='sfu' && media.active) ui.mute.disabled=![...media.tracks].some(track=>track.kind==='audio');
   }catch(err){media.leave();controls(false);report(err.message);}
 }
 ui.voice.onclick=()=>call(false);
