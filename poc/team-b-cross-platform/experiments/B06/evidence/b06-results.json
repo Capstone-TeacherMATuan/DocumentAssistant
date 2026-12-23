@@ -1,0 +1,211 @@
+{
+  "environment": {
+    "os": "Microsoft Windows NT 10.0.26300.0",
+    "dotnet": "8.0.34",
+    "timestamp": "2026-12-23T12:50:29.4982916Z"
+  },
+  "summary": {
+    "totalSimulatedEvents": 20,
+    "expectedImported": 13,
+    "actualImported": 13,
+    "expectedDuplicatesBlocked": 5,
+    "actualDuplicatesBlocked": 5,
+    "ignoredNonTargetEvents": 10,
+    "windowsToastSent": true,
+    "status": "PASS"
+  },
+  "logs": [
+    {
+      "ts": "2026-12-23T12:50:23.7991352Z",
+      "trigger": "Created",
+      "file": "slow-paper-1.pdf",
+      "action": "TIMEOUT_LOCKED"
+    },
+    {
+      "ts": "2026-12-23T12:50:25.0402892Z",
+      "trigger": "Changed",
+      "file": "slow-paper-1.pdf",
+      "hash": "00CD3BDE194B",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:25.7742113Z",
+      "trigger": "Created",
+      "file": "download-1.crdownload",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:25.775725Z",
+      "trigger": "Changed",
+      "file": "download-1.crdownload",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:25.9922391Z",
+      "trigger": "Created",
+      "file": "download-2.crdownload",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:25.9932336Z",
+      "trigger": "Changed",
+      "file": "download-2.crdownload",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.2011322Z",
+      "trigger": "Created",
+      "file": "download-3.crdownload",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.2017776Z",
+      "trigger": "Changed",
+      "file": "download-3.crdownload",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.2838025Z",
+      "trigger": "Changed",
+      "file": "slow-paper-2.pdf",
+      "hash": "3FC5735BF916",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.4386162Z",
+      "trigger": "Created",
+      "file": "ignore-1.tmp",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.4430086Z",
+      "trigger": "Changed",
+      "file": "ignore-1.tmp",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.4431617Z",
+      "trigger": "Created",
+      "file": "ignore-2.txt",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.4432342Z",
+      "trigger": "Changed",
+      "file": "ignore-2.txt",
+      "action": "IGNORED_EXT"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.4977874Z",
+      "trigger": "Renamed",
+      "file": "renamed-paper-1.pdf",
+      "hash": "6E71EDEED1D0",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.7061126Z",
+      "trigger": "Renamed",
+      "file": "renamed-paper-2.pdf",
+      "hash": "5509A5CE914E",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9164204Z",
+      "trigger": "Changed",
+      "file": "duplicate-copy-1.pdf",
+      "hash": "6E71EDEED1D0",
+      "action": "DUPLICATE_BLOCKED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9164301Z",
+      "trigger": "Changed",
+      "file": "duplicate-copy-2.pdf",
+      "hash": "6E71EDEED1D0",
+      "action": "DUPLICATE_BLOCKED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9165763Z",
+      "trigger": "Renamed",
+      "file": "renamed-paper-3.pdf",
+      "hash": "EFC8B8969FEA",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9244694Z",
+      "trigger": "Changed",
+      "file": "duplicate-copy-5.pdf",
+      "hash": "6E71EDEED1D0",
+      "action": "DUPLICATE_BLOCKED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9245291Z",
+      "trigger": "Changed",
+      "file": "duplicate-copy-3.pdf",
+      "hash": "6E71EDEED1D0",
+      "action": "DUPLICATE_BLOCKED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.924611Z",
+      "trigger": "Changed",
+      "file": "duplicate-copy-4.pdf",
+      "hash": "6E71EDEED1D0",
+      "action": "DUPLICATE_BLOCKED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9308552Z",
+      "trigger": "Changed",
+      "file": "burst-doc-3.pdf",
+      "hash": "C70C89BD5207",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9309347Z",
+      "trigger": "Changed",
+      "file": "burst-doc-1.pdf",
+      "hash": "77422820CAA8",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9310017Z",
+      "trigger": "Changed",
+      "file": "burst-doc-2.docx",
+      "hash": "00638F54922E",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9310348Z",
+      "trigger": "Changed",
+      "file": "burst-doc-4.docx",
+      "hash": "810E5335AF4C",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.933056Z",
+      "trigger": "Changed",
+      "file": "burst-doc-5.pdf",
+      "hash": "658D3995EF43",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9386562Z",
+      "trigger": "Changed",
+      "file": "burst-doc-7.pdf",
+      "hash": "CA55D1D80778",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9386591Z",
+      "trigger": "Changed",
+      "file": "burst-doc-8.docx",
+      "hash": "A52471578BA9",
+      "action": "IMPORTED"
+    },
+    {
+      "ts": "2026-12-23T12:50:26.9387387Z",
+      "trigger": "Changed",
+      "file": "burst-doc-6.docx",
+      "hash": "99F3B4E2C17D",
+      "action": "IMPORTED"
+    }
+  ]
+}

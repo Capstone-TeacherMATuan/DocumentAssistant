@@ -1,0 +1,4 @@
+Metric,Target,Actual,Status
+Valid Files Imported (Slow+Rename+Burst),13,13,PASS
+Duplicates Blocked (SHA-256),5,5,PASS
+Windows Native Toast Notification,true,True,PASS
