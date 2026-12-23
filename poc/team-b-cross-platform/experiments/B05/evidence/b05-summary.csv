@@ -1,0 +1,6 @@
+Metric,Target,Actual,DurationMs,Status
+APA Format Accuracy,>=99%,100%,328.35,PASS
+IEEE Format Accuracy,>=99%,100%,206.3,PASS
+Chicago Format Accuracy,>=99%,100%,164.4,PASS
+BibTeX Round-trip,>=99%,100%,N/A,PASS
+RIS Round-trip,>=99%,100%,N/A,PASS

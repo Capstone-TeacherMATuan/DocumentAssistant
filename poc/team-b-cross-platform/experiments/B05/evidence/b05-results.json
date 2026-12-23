@@ -1,0 +1,78 @@
+{
+  "environment": {
+    "nodeVersion": "v26.15.1",
+    "platform": "win32",
+    "timestamp": "2026-12-23T11:37:50.760Z"
+  },
+  "metrics": {
+    "bibliographyFormat": {
+      "apa": {
+        "total": 100,
+        "valid": 100,
+        "accuracyPct": 100,
+        "durationMs": 328.35
+      },
+      "ieee": {
+        "total": 100,
+        "valid": 100,
+        "accuracyPct": 100,
+        "durationMs": 206.3
+      },
+      "chicago-author-date": {
+        "total": 100,
+        "valid": 100,
+        "accuracyPct": 100,
+        "durationMs": 164.4
+      }
+    },
+    "roundTripBibtex": {
+      "format": "bibtex",
+      "total": 100,
+      "preserved": 100,
+      "accuracyPct": 100,
+      "diffCount": 0,
+      "sampleDiffs": []
+    },
+    "roundTripRis": {
+      "format": "ris",
+      "total": 100,
+      "preserved": 100,
+      "accuracyPct": 100,
+      "diffCount": 0,
+      "sampleDiffs": []
+    }
+  },
+  "checks": {
+    "brokenBibtexHandled": true,
+    "duplicateDetection": [
+      {
+        "id": "ref-001",
+        "isDuplicate": true
+      },
+      {
+        "id": "dup-doi",
+        "isDuplicate": true
+      },
+      {
+        "id": "unique-new",
+        "isDuplicate": false
+      }
+    ],
+    "externalLookups": {
+      "doiValid": {
+        "status": 200,
+        "title": "Optuna",
+        "year": 2019,
+        "storagePolicy": "metadata_only"
+      },
+      "arxivValid": {
+        "status": 200,
+        "found": true
+      },
+      "arxivInvalid": {
+        "status": 200,
+        "found": false
+      }
+    }
+  }
+}

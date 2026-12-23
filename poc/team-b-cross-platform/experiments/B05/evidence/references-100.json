@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "ref-001",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 1",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 1"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "2-12",
+    "DOI": "10.1000/docassist.2026.001"
+  },
+  {
+    "id": "ref-002",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 2",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 2"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "4-14",
+    "DOI": "10.1000/docassist.2026.002"
+  },
+  {
+    "id": "ref-003",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 3",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 3"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "6-16",
+    "DOI": "10.1000/docassist.2026.003"
+  },
+  {
+    "id": "ref-004",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 4",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 4"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "8-18",
+    "DOI": "10.1000/docassist.2026.004"
+  },
+  {
+    "id": "ref-005",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 5",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "10-20",
+    "DOI": "10.1000/docassist.2026.005"
+  },
+  {
+    "id": "ref-006",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 6",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 6"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "12-22",
+    "DOI": "10.1000/docassist.2026.006"
+  },
+  {
+    "id": "ref-007",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 7",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 7"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "14-24",
+    "DOI": "10.1000/docassist.2026.007"
+  },
+  {
+    "id": "ref-008",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 8",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 8"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "16-26",
+    "DOI": "10.1000/docassist.2026.008"
+  },
+  {
+    "id": "ref-009",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 9",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 9"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "18-28",
+    "DOI": "10.1000/docassist.2026.009"
+  },
+  {
+    "id": "ref-010",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 10",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "20-30",
+    "DOI": "10.1000/docassist.2026.010"
+  },
+  {
+    "id": "ref-011",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 11",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 11"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "22-32",
+    "DOI": "10.1000/docassist.2026.011"
+  },
+  {
+    "id": "ref-012",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 12",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 12"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "24-34",
+    "DOI": "10.1000/docassist.2026.012"
+  },
+  {
+    "id": "ref-013",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 13",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 13"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "26-36",
+    "DOI": "10.1000/docassist.2026.013"
+  },
+  {
+    "id": "ref-014",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 14",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 14"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "28-38",
+    "DOI": "10.1000/docassist.2026.014"
+  },
+  {
+    "id": "ref-015",
+    "type": "paper-conference",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 15",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "30-40",
+    "DOI": "10.1000/docassist.2026.015"
+  },
+  {
+    "id": "ref-016",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 16",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 16"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "32-42",
+    "DOI": "10.1000/docassist.2026.016"
+  },
+  {
+    "id": "ref-017",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 17",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 17"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "34-44",
+    "DOI": "10.1000/docassist.2026.017"
+  },
+  {
+    "id": "ref-018",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 18",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 18"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "36-46",
+    "DOI": "10.1000/docassist.2026.018"
+  },
+  {
+    "id": "ref-019",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 19",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 19"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "38-48",
+    "DOI": "10.1000/docassist.2026.019"
+  },
+  {
+    "id": "ref-020",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 20",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "40-50",
+    "DOI": "10.1000/docassist.2026.020"
+  },
+  {
+    "id": "ref-021",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 21",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 21"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "42-52",
+    "DOI": "10.1000/docassist.2026.021"
+  },
+  {
+    "id": "ref-022",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 22",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 22"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "44-54",
+    "DOI": "10.1000/docassist.2026.022"
+  },
+  {
+    "id": "ref-023",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 23",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 23"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "46-56",
+    "DOI": "10.1000/docassist.2026.023"
+  },
+  {
+    "id": "ref-024",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 24",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 24"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "48-58",
+    "DOI": "10.1000/docassist.2026.024"
+  },
+  {
+    "id": "ref-025",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 25",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "50-60",
+    "DOI": "10.1000/docassist.2026.025"
+  },
+  {
+    "id": "ref-026",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 26",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 26"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "52-62",
+    "DOI": "10.1000/docassist.2026.026"
+  },
+  {
+    "id": "ref-027",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 27",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 27"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "54-64",
+    "DOI": "10.1000/docassist.2026.027"
+  },
+  {
+    "id": "ref-028",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 28",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 28"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "56-66",
+    "DOI": "10.1000/docassist.2026.028"
+  },
+  {
+    "id": "ref-029",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 29",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 29"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "58-68",
+    "DOI": "10.1000/docassist.2026.029"
+  },
+  {
+    "id": "ref-030",
+    "type": "paper-conference",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 30",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "60-70",
+    "DOI": "10.1000/docassist.2026.030"
+  },
+  {
+    "id": "ref-031",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 31",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 31"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "62-72",
+    "DOI": "10.1000/docassist.2026.031"
+  },
+  {
+    "id": "ref-032",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 32",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 32"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "64-74",
+    "DOI": "10.1000/docassist.2026.032"
+  },
+  {
+    "id": "ref-033",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 33",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 33"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "66-76",
+    "DOI": "10.1000/docassist.2026.033"
+  },
+  {
+    "id": "ref-034",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 34",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 34"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "68-78",
+    "DOI": "10.1000/docassist.2026.034"
+  },
+  {
+    "id": "ref-035",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 35",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "70-80",
+    "DOI": "10.1000/docassist.2026.035"
+  },
+  {
+    "id": "ref-036",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 36",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 36"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "72-82",
+    "DOI": "10.1000/docassist.2026.036"
+  },
+  {
+    "id": "ref-037",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 37",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 37"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "74-84",
+    "DOI": "10.1000/docassist.2026.037"
+  },
+  {
+    "id": "ref-038",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 38",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 38"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "76-86",
+    "DOI": "10.1000/docassist.2026.038"
+  },
+  {
+    "id": "ref-039",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 39",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 39"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "78-88",
+    "DOI": "10.1000/docassist.2026.039"
+  },
+  {
+    "id": "ref-040",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 40",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "80-90",
+    "DOI": "10.1000/docassist.2026.040"
+  },
+  {
+    "id": "ref-041",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 41",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 41"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "82-92",
+    "DOI": "10.1000/docassist.2026.041"
+  },
+  {
+    "id": "ref-042",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 42",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 42"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "84-94",
+    "DOI": "10.1000/docassist.2026.042"
+  },
+  {
+    "id": "ref-043",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 43",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 43"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "86-96",
+    "DOI": "10.1000/docassist.2026.043"
+  },
+  {
+    "id": "ref-044",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 44",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 44"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "88-98",
+    "DOI": "10.1000/docassist.2026.044"
+  },
+  {
+    "id": "ref-045",
+    "type": "paper-conference",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 45",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "90-100",
+    "DOI": "10.1000/docassist.2026.045"
+  },
+  {
+    "id": "ref-046",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 46",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 46"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "92-102",
+    "DOI": "10.1000/docassist.2026.046"
+  },
+  {
+    "id": "ref-047",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 47",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 47"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "94-104",
+    "DOI": "10.1000/docassist.2026.047"
+  },
+  {
+    "id": "ref-048",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 48",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 48"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "96-106",
+    "DOI": "10.1000/docassist.2026.048"
+  },
+  {
+    "id": "ref-049",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 49",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 49"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "98-108",
+    "DOI": "10.1000/docassist.2026.049"
+  },
+  {
+    "id": "ref-050",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 50",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "100-110",
+    "DOI": "10.1000/docassist.2026.050"
+  },
+  {
+    "id": "ref-051",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 51",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 51"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "102-112",
+    "DOI": "10.1000/docassist.2026.051"
+  },
+  {
+    "id": "ref-052",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 52",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 52"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "104-114",
+    "DOI": "10.1000/docassist.2026.052"
+  },
+  {
+    "id": "ref-053",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 53",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 53"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "106-116",
+    "DOI": "10.1000/docassist.2026.053"
+  },
+  {
+    "id": "ref-054",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 54",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 54"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "108-118",
+    "DOI": "10.1000/docassist.2026.054"
+  },
+  {
+    "id": "ref-055",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 55",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "110-120",
+    "DOI": "10.1000/docassist.2026.055"
+  },
+  {
+    "id": "ref-056",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 56",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 56"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "112-122",
+    "DOI": "10.1000/docassist.2026.056"
+  },
+  {
+    "id": "ref-057",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 57",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 57"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "114-124",
+    "DOI": "10.1000/docassist.2026.057"
+  },
+  {
+    "id": "ref-058",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 58",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 58"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "116-126",
+    "DOI": "10.1000/docassist.2026.058"
+  },
+  {
+    "id": "ref-059",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 59",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 59"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "118-128",
+    "DOI": "10.1000/docassist.2026.059"
+  },
+  {
+    "id": "ref-060",
+    "type": "paper-conference",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 60",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "120-130",
+    "DOI": "10.1000/docassist.2026.060"
+  },
+  {
+    "id": "ref-061",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 61",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 61"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "122-132",
+    "DOI": "10.1000/docassist.2026.061"
+  },
+  {
+    "id": "ref-062",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 62",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 62"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "124-134",
+    "DOI": "10.1000/docassist.2026.062"
+  },
+  {
+    "id": "ref-063",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 63",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 63"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "126-136",
+    "DOI": "10.1000/docassist.2026.063"
+  },
+  {
+    "id": "ref-064",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 64",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 64"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "128-138",
+    "DOI": "10.1000/docassist.2026.064"
+  },
+  {
+    "id": "ref-065",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 65",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "130-140",
+    "DOI": "10.1000/docassist.2026.065"
+  },
+  {
+    "id": "ref-066",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 66",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 66"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "132-142",
+    "DOI": "10.1000/docassist.2026.066"
+  },
+  {
+    "id": "ref-067",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 67",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 67"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "134-144",
+    "DOI": "10.1000/docassist.2026.067"
+  },
+  {
+    "id": "ref-068",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 68",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 68"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "136-146",
+    "DOI": "10.1000/docassist.2026.068"
+  },
+  {
+    "id": "ref-069",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 69",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 69"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "138-148",
+    "DOI": "10.1000/docassist.2026.069"
+  },
+  {
+    "id": "ref-070",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 70",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "140-150",
+    "DOI": "10.1000/docassist.2026.070"
+  },
+  {
+    "id": "ref-071",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 71",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 71"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "142-152",
+    "DOI": "10.1000/docassist.2026.071"
+  },
+  {
+    "id": "ref-072",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 72",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 72"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "144-154",
+    "DOI": "10.1000/docassist.2026.072"
+  },
+  {
+    "id": "ref-073",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 73",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 73"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "146-156",
+    "DOI": "10.1000/docassist.2026.073"
+  },
+  {
+    "id": "ref-074",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 74",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 74"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "148-158",
+    "DOI": "10.1000/docassist.2026.074"
+  },
+  {
+    "id": "ref-075",
+    "type": "paper-conference",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 75",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "150-160",
+    "DOI": "10.1000/docassist.2026.075"
+  },
+  {
+    "id": "ref-076",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 76",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 76"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "152-162",
+    "DOI": "10.1000/docassist.2026.076"
+  },
+  {
+    "id": "ref-077",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 77",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 77"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "154-164",
+    "DOI": "10.1000/docassist.2026.077"
+  },
+  {
+    "id": "ref-078",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 78",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 78"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "156-166",
+    "DOI": "10.1000/docassist.2026.078"
+  },
+  {
+    "id": "ref-079",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 79",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 79"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "158-168",
+    "DOI": "10.1000/docassist.2026.079"
+  },
+  {
+    "id": "ref-080",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 80",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "160-170",
+    "DOI": "10.1000/docassist.2026.080"
+  },
+  {
+    "id": "ref-081",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 81",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 81"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "162-172",
+    "DOI": "10.1000/docassist.2026.081"
+  },
+  {
+    "id": "ref-082",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 82",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 82"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "164-174",
+    "DOI": "10.1000/docassist.2026.082"
+  },
+  {
+    "id": "ref-083",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 83",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 83"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "166-176",
+    "DOI": "10.1000/docassist.2026.083"
+  },
+  {
+    "id": "ref-084",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 84",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 84"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "168-178",
+    "DOI": "10.1000/docassist.2026.084"
+  },
+  {
+    "id": "ref-085",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 85",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "170-180",
+    "DOI": "10.1000/docassist.2026.085"
+  },
+  {
+    "id": "ref-086",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 86",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 86"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "172-182",
+    "DOI": "10.1000/docassist.2026.086"
+  },
+  {
+    "id": "ref-087",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 87",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 87"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "174-184",
+    "DOI": "10.1000/docassist.2026.087"
+  },
+  {
+    "id": "ref-088",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 88",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 88"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "176-186",
+    "DOI": "10.1000/docassist.2026.088"
+  },
+  {
+    "id": "ref-089",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 89",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 89"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "178-188",
+    "DOI": "10.1000/docassist.2026.089"
+  },
+  {
+    "id": "ref-090",
+    "type": "paper-conference",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 90",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "7",
+    "issue": "3",
+    "page": "180-190",
+    "DOI": "10.1000/docassist.2026.090"
+  },
+  {
+    "id": "ref-091",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 91",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 91"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "8",
+    "issue": "4",
+    "page": "182-192",
+    "DOI": "10.1000/docassist.2026.091"
+  },
+  {
+    "id": "ref-092",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 92",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 92"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "9",
+    "issue": "1",
+    "page": "184-194",
+    "DOI": "10.1000/docassist.2026.092"
+  },
+  {
+    "id": "ref-093",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 93",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 93"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "10",
+    "issue": "2",
+    "page": "186-196",
+    "DOI": "10.1000/docassist.2026.093"
+  },
+  {
+    "id": "ref-094",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 94",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 94"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "volume": "11",
+    "issue": "3",
+    "page": "188-198",
+    "DOI": "10.1000/docassist.2026.094"
+  },
+  {
+    "id": "ref-095",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 95",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "volume": "12",
+    "issue": "4",
+    "page": "190-200",
+    "DOI": "10.1000/docassist.2026.095"
+  },
+  {
+    "id": "ref-096",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 96",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 96"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "volume": "1",
+    "issue": "1",
+    "page": "192-202",
+    "DOI": "10.1000/docassist.2026.096"
+  },
+  {
+    "id": "ref-097",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 97",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 97"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "volume": "2",
+    "issue": "2",
+    "page": "194-204",
+    "DOI": "10.1000/docassist.2026.097"
+  },
+  {
+    "id": "ref-098",
+    "type": "article-journal",
+    "title": "Smart Multi-Platform Research Document Management Study No. 98",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 98"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "volume": "3",
+    "issue": "3",
+    "page": "196-206",
+    "DOI": "10.1000/docassist.2026.098"
+  },
+  {
+    "id": "ref-099",
+    "type": "paper-conference",
+    "title": "Smart Multi-Platform Research Document Management Study No. 99",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "Alice"
+      },
+      {
+        "family": "Johnson",
+        "given": "Bob 99"
+      }
+    ],
+    "container-title": "Journal of Software Engineering Systems",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "volume": "4",
+    "issue": "4",
+    "page": "198-208",
+    "DOI": "10.1000/docassist.2026.099"
+  },
+  {
+    "id": "ref-100",
+    "type": "article-journal",
+    "title": "Nghiên cứu hệ thống quản lý tài liệu học thuật thông minh số 100",
+    "author": [
+      {
+        "family": "Nguyễn",
+        "given": "Gia Thịnh"
+      },
+      {
+        "family": "Trần",
+        "given": "Văn Minh"
+      }
+    ],
+    "container-title": "Tạp chí Khoa học Công nghệ Việt Nam",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "volume": "5",
+    "issue": "1",
+    "page": "200-210",
+    "DOI": "10.1000/docassist.2026.100"
+  }
+]
