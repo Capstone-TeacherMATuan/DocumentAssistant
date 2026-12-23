@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>B02 PoC — PDF Reader, Annotation &amp; Benchmark</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 14px; background: #f3f4f6; color: #111827; }
+    h3 { margin: 0 0 10px 0; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #fff; padding: 10px; border-radius: 8px; border: 1px solid #d1d5db; margin-bottom: 12px; }
+    button, select, input[type="number"] { padding: 5px 10px; border: 1px solid #9ca3af; border-radius: 5px; background: #fff; cursor: pointer; font-size: 13px; }
+    button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
+    button.danger { color: #b91c1c; border-color: #fca5a5; }
+    .layout { display: grid; grid-template-columns: 1fr 340px; gap: 12px; align-items: start; }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+    .canvas-pane { background: #e5e7eb; padding: 12px; border-radius: 8px; overflow: auto; max-height: 75vh; text-align: center; }
+    #viewer-wrap { position: relative; display: inline-block; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.15); user-select: none; }
+    #overlay { position: absolute; inset: 0; cursor: crosshair; }
+    .hl { position: absolute; background: rgba(255, 235, 59, 0.42); border: 1px solid #d97706; }
+    .hl.area { background: rgba(59, 130, 246, 0.25); border: 1px dashed #2563eb; }
+    .hl.drag-preview { background: rgba(37, 99, 235, 0.25); border: 2px solid #2563eb; pointer-events: none; }
+    .hl.cite-flash { background: rgba(239, 68, 68, 0.35); border: 3px solid #dc2626; animation: pulse 0.6s ease 4; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .sidebar { background: #fff; border: 1px solid #d1d5db; border-radius: 8px; padding: 10px; max-height: 75vh; overflow: auto; }
+    .ann-item { border: 1px solid #e5e7eb; border-radius: 6px; padding: 8px; margin-bottom: 8px; font-size: 12px; }
+    .ann-actions { display: flex; gap: 6px; margin-top: 6px; }
+    textarea { width: 100%; font-family: monospace; font-size: 11px; border: 1px solid #d1d5db; border-radius: 4px; padding: 6px; }
+    pre { background: #111827; color: #e5e7eb; padding: 10px; border-radius: 8px; max-height: 220px; overflow: auto; font-size: 12px; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h3>B02 PoC: PDF Reader, Coordinate Fidelity &amp; SLO-07 / SLO-08 Benchmark</h3>
+
+  <div class="toolbar">
+    <input type="file" id="pdfInput" accept="application/pdf" />
+    <button id="btnPrev">&laquo; Trang trước</button>
+    <span>Trang <input type="number" id="pageInput" value="1" min="1" style="width:56px" /> / <b id="pageTotal">0</b></span>
+    <button id="btnNext">Trang sau &raquo;</button>
+    <label>Zoom:
+      <select id="zoomSel">
+        <option value="0.5">50%</option>
+        <option value="1" selected>100%</option>
+        <option value="1.5">150%</option>
+        <option value="2">200%</option>
+      </select>
+    </label>
+    <label>Xoay thêm:
+      <select id="rotSel">
+        <option value="0" selected>0°</option>
+        <option value="90">90°</option>
+        <option value="180">180°</option>
+        <option value="270">270°</option>
+      </select>
+    </label>
+    <button class="primary" id="btnSLO07">Chạy SLO-07 (30 lần)</button>
+    <button class="primary" id="btnSLO08">Chạy SLO-08 &amp; Fidelity (100 ops)</button>
+    <button id="btnExportAnn">Xuất Annotations</button>
+    <button id="btnImportAnnTrigger">Nhập Annotations</button>
+    <input type="file" id="importAnnInput" accept="application/json" style="display:none" />
+    <button id="btnExportLog">Tải Raw JSON Log</button>
+  </div>
+
+  <div class="layout">
+    <div class="canvas-pane" id="canvasPane">
+      <div id="viewer-wrap">
+        <canvas id="pdfCanvas"></canvas>
+        <div id="overlay" title="Kéo chuột để tạo highlight/ghi chú"></div>
+      </div>
+    </div>
+
+    <aside class="sidebar">
+      <h4 style="margin:0 0 6px 0">Citation Deep Jump (FR2-D05-09)</h4>
+      <textarea id="citeJson" rows="4" placeholder='{"page_index":0,"anchor":{"rects":[{"x":0.08,"y":0.11,"w":0.6,"h":0.03}]}}'></textarea>
+      <div style="display:flex; gap:6px; margin:6px 0 12px 0;">
+        <button id="btnSampleCite">Nạp mẫu</button>
+        <button class="primary" id="btnJumpCite">Nhảy đến Citation</button>
+      </div>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <h4 style="margin:0">Chú thích (<span id="annCount">0</span>)</h4>
+        <button class="danger" id="btnClearAnn">Xóa tất cả</button>
+      </div>
+      <div id="annList"></div>
+    </aside>
+  </div>
+
+  <pre id="logOut">Chọn 1 file PDF trong local_b02_dataset/ để bắt đầu (kéo chuột trên trang để tạo highlight/ghi chú)...</pre>
+
+<script>
+pdfjsLib.GlobalWorkerOptions.workerSrc =
+  'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
+let currentBuffer = null;
+let currentFileMeta = null;
+let pdfDoc = null;
+let currentPage = 1;
+let currentTotalRot = 0;
+let currentPageEmbedRot = 0;
+let annotations = [];
+let flashedId = null;
+
+const evidenceLog = {
+  environment: {
+    userAgent: navigator.userAgent,
+    screen: `${window.screen.width}x${window.screen.height}`,
+    devicePixelRatio: window.devicePixelRatio,
+    timestamp: new Date().toISOString(),
+    notes: 'SLO-07 reads PDF from in-memory ArrayBuffer after initial file load (excludes disk/network transfer).'
+  },
+  file: null,
+  slo07_first_page_runs_ms: [],
+  slo07_summary: null,
+  slo08_local_annotation_ms: [],
+  slo08_summary: null,
+  coordinate_fidelity: null
+};
+
+const logEl = document.getElementById('logOut');
+const canvas = document.getElementById('pdfCanvas');
+const ctx = canvas.getContext('2d');
+const overlay = document.getElementById('overlay');
+
+function log(msg) {
+  logEl.textContent += '\n' + msg;
+  logEl.scrollTop = logEl.scrollHeight;
+}
+
+function percentileLinear(arr, p) {
+  const s = [...arr].sort((a, b) => a - b);
+  if (!s.length) return 0;
+  const pos = (p / 100) * (s.length - 1);
+  const base = Math.floor(pos);
+  const rest = pos - base;
+  return +(s[base + 1] !== undefined ? s[base] + rest * (s[base + 1] - s[base]) : s[base]).toFixed(2);
+}
+
+function summarize(arr) {
+  const mean = arr.reduce((a, b) => a + b, 0) / arr.length;
+  return {
+    count: arr.length,
+    mean: +mean.toFixed(2),
+    p50: percentileLinear(arr, 50),
+    p95: percentileLinear(arr, 95),
+    min: +Math.min(...arr).toFixed(2),
+    max: +Math.max(...arr).toFixed(2)
+  };
+}
+
+function clamp01(v) { return Math.max(0, Math.min(1, v)); }
+
+function normToViewportRect(r, W, H, deg) {
+  if (deg === 90)  return { x: (1 - r.y - r.h) * W, y: r.x * H,             w: r.h * W, h: r.w * H };
+  if (deg === 180) return { x: (1 - r.x - r.w) * W, y: (1 - r.y - r.h) * H, w: r.w * W, h: r.h * H };
+  if (deg === 270) return { x: r.y * W,             y: (1 - r.x - r.w) * H, w: r.h * W, h: r.w * H };
+  return                  { x: r.x * W,             y: r.y * H,             w: r.w * W, h: r.h * H };
+}
+
+function viewportToNormRect(p, W, H, deg) {
+  const nx = p.x / W, ny = p.y / H, nw = p.w / W, nh = p.h / H;
+  if (deg === 90)  return { x: ny,          y: 1 - nx - nw, w: nh, h: nw };
+  if (deg === 180) return { x: 1 - nx - nw, y: 1 - ny - nh, w: nw, h: nh };
+  if (deg === 270) return { x: 1 - ny - nh, y: nx,          w: nh, h: nw };
+  return                  { x: nx,          y: ny,          w: nw, h: nh };
+}
+
+function storageKey() {
+  return currentFileMeta ? `b02_anns_${currentFileMeta.name}` : null;
+}
+
+function saveLocal() {
+  const key = storageKey();
+  if (!key) return;
+  try { localStorage.setItem(key, JSON.stringify(annotations)); } catch (_) {}
+}
+
+function loadLocal() {
+  const key = storageKey();
+  if (!key) return [];
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : [];
+  } catch (_) { return []; }
+}
+
+function makeAnnotation(pageIndex, rect, noteBody = '', type = 'highlight') {
+  return {
+    annotation_id: `ann_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+    client_op_id: (crypto.randomUUID ? crypto.randomUUID() : `op_${Date.now()}_${Math.random()}`),
+    doc_id: currentFileMeta ? currentFileMeta.name : 'unknown',
+    doc_version: 1,
+    page_index: pageIndex,
+    type,
+    color: '#FFF59D',
+    anchor: {
+      coord_space: 'normalized_top_left_v1',
+      base_rotation: 0,
+      rects: [{ x: +rect.x.toFixed(6), y: +rect.y.toFixed(6), w: +rect.w.toFixed(6), h: +rect.h.toFixed(6) }],
+      text_quote: { exact: '', prefix: '', suffix: '' }
+    },
+    note_body: noteBody,
+    created_by: 'user_local',
+    updated_at: new Date().toISOString()
+  };
+}
+
+async function renderPage(pageNum) {
+  if (!pdfDoc) return;
+  currentPage = Math.max(1, Math.min(pdfDoc.numPages, pageNum));
+  document.getElementById('pageInput').value = currentPage;
+  const zoom = parseFloat(document.getElementById('zoomSel').value);
+  const extraRot = parseInt(document.getElementById('rotSel').value, 10);
+
+  const page = await pdfDoc.getPage(currentPage);
+  currentPageEmbedRot = ((page.rotate || 0) % 360 + 360) % 360;
+  currentTotalRot = (currentPageEmbedRot + extraRot) % 360;
+
+  const viewport = page.getViewport({ scale: zoom, rotation: currentTotalRot });
+  canvas.width = viewport.width;
+  canvas.height = viewport.height;
+  overlay.style.width = viewport.width + 'px';
+  overlay.style.height = viewport.height + 'px';
+
+  await page.render({ canvasContext: ctx, viewport }).promise;
+  renderAnnotations();
+}
+
+function renderAnnotations() {
+  const W = canvas.width, H = canvas.height;
+  overlay.innerHTML = '';
+  const frag = document.createDocumentFragment();
+  const pageAnns = annotations.filter(a => a.page_index === currentPage - 1);
+
+  let flashEl = null;
+  for (const ann of pageAnns) {
+    for (const r of ann.anchor.rects) {
+      const px = normToViewportRect(r, W, H, currentTotalRot);
+      const el = document.createElement('div');
+      el.className = 'hl' + (ann.type === 'area' ? ' area' : '') + (ann.annotation_id === flashedId ? ' cite-flash' : '');
+      el.style.left = px.x + 'px';
+      el.style.top = px.y + 'px';
+      el.style.width = px.w + 'px';
+      el.style.height = px.h + 'px';
+      el.title = ann.note_body || `${ann.type} (p.${ann.page_index + 1})`;
+      frag.appendChild(el);
+      if (ann.annotation_id === flashedId && !flashEl) flashEl = el;
+    }
+  }
+  overlay.appendChild(frag);
+  if (flashEl) flashEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  renderSidebar();
+}
+
+function renderSidebar() {
+  const list = document.getElementById('annList');
+  document.getElementById('annCount').textContent = annotations.length;
+  list.innerHTML = '';
+  const show = annotations.slice(0, 120);
+  for (const ann of show) {
+    const item = document.createElement('div');
+    item.className = 'ann-item';
+    const header = document.createElement('div');
+    const b = document.createElement('b');
+    b.textContent = `Trang ${ann.page_index + 1} [${ann.type}]`;
+    header.appendChild(b);
+
+    const body = document.createElement('div');
+    body.style.marginTop = '3px';
+    body.textContent = ann.note_body || '(Không có ghi chú)';
+
+    const r = ann.anchor.rects[0];
+    const coords = document.createElement('div');
+    coords.style.color = '#6b7280';
+    coords.style.marginTop = '3px';
+    coords.textContent = `x=${r.x.toFixed(3)}, y=${r.y.toFixed(3)}, w=${r.w.toFixed(3)}, h=${r.h.toFixed(3)}`;
+
+    const actions = document.createElement('div');
+    actions.className = 'ann-actions';
+
+    const btnJump = document.createElement('button');
+    btnJump.textContent = 'Nhảy đến';
+    btnJump.onclick = async () => {
+      flashedId = ann.annotation_id;
+      await renderPage(ann.page_index + 1);
+      setTimeout(() => { flashedId = null; }, 2600);
+    };
+
+    const btnEdit = document.createElement('button');
+    btnEdit.textContent = 'Sửa';
+    btnEdit.onclick = () => {
+      const next = prompt('Nội dung ghi chú:', ann.note_body || '');
+      if (next !== null) {
+        ann.note_body = next;
+        ann.updated_at = new Date().toISOString();
+        saveLocal();
+        renderAnnotations();
+      }
+    };
+
+    const btnDel = document.createElement('button');
+    btnDel.className = 'danger';
+    btnDel.textContent = 'Xóa';
+    btnDel.onclick = () => {
+      annotations = annotations.filter(a => a.annotation_id !== ann.annotation_id);
+      saveLocal();
+      renderAnnotations();
+    };
+
+    actions.append(btnJump, btnEdit, btnDel);
+    item.append(header, body, coords, actions);
+    list.appendChild(item);
+  }
+}
+
+// Kéo chuột tạo highlight / area box
+let dragStart = null, previewEl = null;
+overlay.addEventListener('mousedown', (e) => {
+  if (!pdfDoc) return;
+  const rect = overlay.getBoundingClientRect();
+  dragStart = { x: e.clientX - rect.left, y: e.clientY - rect.top };
+  previewEl = document.createElement('div');
+  previewEl.className = 'hl drag-preview';
+  overlay.appendChild(previewEl);
+});
+
+window.addEventListener('mousemove', (e) => {
+  if (!dragStart || !previewEl) return;
+  const rect = overlay.getBoundingClientRect();
+  const cx = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
+  const cy = Math.max(0, Math.min(rect.height, e.clientY - rect.top));
+  previewEl.style.left = Math.min(dragStart.x, cx) + 'px';
+  previewEl.style.top = Math.min(dragStart.y, cy) + 'px';
+  previewEl.style.width = Math.abs(cx - dragStart.x) + 'px';
+  previewEl.style.height = Math.abs(cy - dragStart.y) + 'px';
+});
+
+window.addEventListener('mouseup', (e) => {
+  if (!dragStart || !previewEl) return;
+  const rect = overlay.getBoundingClientRect();
+  const cx = Math.max(0, Math.min(rect.width, e.clientX - rect.left));
+  const cy = Math.max(0, Math.min(rect.height, e.clientY - rect.top));
+  const px = {
+    x: Math.min(dragStart.x, cx),
+    y: Math.min(dragStart.y, cy),
+    w: Math.abs(cx - dragStart.x),
+    h: Math.abs(cy - dragStart.y)
+  };
+  previewEl.remove(); previewEl = null; dragStart = null;
+  if (px.w < 8 || px.h < 6) return;
+
+  const norm = viewportToNormRect(px, canvas.width, canvas.height, currentTotalRot);
+  norm.x = clamp01(norm.x); norm.y = clamp01(norm.y);
+  norm.w = Math.min(1 - norm.x, norm.w); norm.h = Math.min(1 - norm.y, norm.h);
+  const note = prompt('Nhập ghi chú cho vùng vừa chọn (để trống nếu chỉ highlight):', '');
+  if (note === null) return;
+  annotations.push(makeAnnotation(currentPage - 1, norm, note, note ? 'note' : 'highlight'));
+  saveLocal();
+  renderAnnotations();
+  log(`Đã thêm annotation tại trang ${currentPage} (totalRot=${currentTotalRot}°).`);
+});
+
+// Nạp PDF
+document.getElementById('pdfInput').addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  currentBuffer = await file.arrayBuffer();
+  pdfDoc = await pdfjsLib.getDocument({ data: currentBuffer.slice(0) }).promise;
+  const p1 = await pdfDoc.getPage(1);
+  currentFileMeta = {
+    name: file.name,
+    sizeMB: +(file.size / 1048576).toFixed(2),
+    numPages: pdfDoc.numPages,
+    page1EmbeddedRotate: p1.rotate || 0
+  };
+  evidenceLog.file = currentFileMeta;
+  document.getElementById('pageTotal').textContent = pdfDoc.numPages;
+  annotations = loadLocal();
+  await renderPage(1);
+  log(`Đã nạp: ${file.name} | ${currentFileMeta.sizeMB} MiB | ${pdfDoc.numPages} trang | page1 /Rotate=${currentFileMeta.page1EmbeddedRotate}°`);
+});
+
+document.getElementById('btnPrev').onclick = () => renderPage(currentPage - 1);
+document.getElementById('btnNext').onclick = () => renderPage(currentPage + 1);
+document.getElementById('pageInput').onchange = (e) => renderPage(parseInt(e.target.value, 10) || 1);
+document.getElementById('zoomSel').onchange = () => renderPage(currentPage);
+document.getElementById('rotSel').onchange = () => renderPage(currentPage);
+
+// Citation Deep Jump (FR2-D05-09)
+document.getElementById('btnSampleCite').onclick = () => {
+  const targetPage = Math.min((pdfDoc ? pdfDoc.numPages - 1 : 0), 1);
+  document.getElementById('citeJson').value = JSON.stringify({
+    page_index: targetPage,
+    anchor: {
+      coord_space: 'normalized_top_left_v1',
+      base_rotation: 0,
+      rects: [{ x: 0.084, y: 0.11, w: 0.72, h: 0.03 }],
+      text_quote: { exact: 'Retrieval-Augmented Generation' }
+    }
+  }, null, 2);
+};
+
+document.getElementById('btnJumpCite').onclick = async () => {
+  if (!pdfDoc) return alert('Chưa chọn file PDF!');
+  try {
+    const cite = JSON.parse(document.getElementById('citeJson').value);
+    const ann = makeAnnotation(cite.page_index, cite.anchor.rects[0], `[Citation Jump] ${(cite.anchor.text_quote && cite.anchor.text_quote.exact) || ''}`, 'area');
+    annotations.push(ann);
+    flashedId = ann.annotation_id;
+    await renderPage(cite.page_index + 1);
+    setTimeout(() => { flashedId = null; }, 2600);
+    log(`Citation Jump → trang ${cite.page_index + 1} OK.`);
+  } catch (err) {
+    alert('JSON citation không hợp lệ: ' + err.message);
+  }
+};
+
+// Benchmark SLO-07: >= 30 lần mở trang đầu
+document.getElementById('btnSLO07').onclick = async () => {
+  if (!currentBuffer) return alert('Chưa chọn file PDF!');
+  evidenceLog.slo07_first_page_runs_ms = [];
+  log(`--- Bắt đầu SLO-07 (${currentFileMeta.sizeMB} MiB, 30 lần mở trang đầu) ---`);
+  for (let i = 1; i <= 30; i++) {
+    const t0 = performance.now();
+    const doc = await pdfjsLib.getDocument({ data: currentBuffer.slice(0) }).promise;
+    const page = await doc.getPage(1);
+    const vp = page.getViewport({ scale: 1.0, rotation: page.rotate || 0 });
+    canvas.width = vp.width; canvas.height = vp.height;
+    await page.render({ canvasContext: ctx, viewport: vp }).promise;
+    const dt = +(performance.now() - t0).toFixed(2);
+    evidenceLog.slo07_first_page_runs_ms.push(dt);
+    await doc.destroy();
+    if (i % 5 === 0) log(`  Tiến độ SLO-07: ${i}/30 (gần nhất: ${dt} ms)`);
+    await new Promise(r => setTimeout(r, 0));
+  }
+  const s = summarize(evidenceLog.slo07_first_page_runs_ms);
+  evidenceLog.slo07_summary = s;
+  log(`SLO-07 KẾT QUẢ: mean=${s.mean}ms | p50=${s.p50}ms | p95=${s.p95}ms | min=${s.min}ms | max=${s.max}ms (Baseline ≤ 2000ms)`);
+  await renderPage(currentPage);
+};
+
+// Benchmark SLO-08 (100 ops) & Coordinate Fidelity (4 zoom × 4 rot × 100 rects = 1,600 checks)
+document.getElementById('btnSLO08').onclick = async () => {
+  if (!pdfDoc) return alert('Chưa chọn file PDF!');
+  annotations = [];
+  evidenceLog.slo08_local_annotation_ms = [];
+  log('--- Bắt đầu SLO-08 (100 thao tác local + localStorage) & Coordinate Fidelity ---');
+
+  for (let i = 0; i < 100; i++) {
+    const rect = {
+      x: +(0.08 + (i % 5) * 0.16).toFixed(6),
+      y: +(0.06 + Math.floor(i / 5) * 0.042).toFixed(6),
+      w: 0.12,
+      h: 0.022
+    };
+    const t0 = performance.now();
+    annotations.push(makeAnnotation(currentPage - 1, rect, `Benchmark note #${i + 1}`, 'highlight'));
+    saveLocal();
+    renderAnnotations();
+    const dt = +(performance.now() - t0).toFixed(3);
+    evidenceLog.slo08_local_annotation_ms.push(dt);
+  }
+  const s = summarize(evidenceLog.slo08_local_annotation_ms);
+  evidenceLog.slo08_summary = s;
+
+  const zooms = [0.5, 1.0, 1.5, 2.0];
+  const rots = [0, 90, 180, 270];
+  const W0 = 595, H0 = 842;
+  let total = 0, passed = 0;
+  const failures = [];
+  for (const z of zooms) {
+    for (const deg of rots) {
+      const W = (deg === 90 || deg === 270) ? H0 * z : W0 * z;
+      const H = (deg === 90 || deg === 270) ? W0 * z : H0 * z;
+      for (const ann of annotations) {
+        total++;
+        const r = ann.anchor.rects[0];
+        const px = normToViewportRect(r, W, H, deg);
+        const back = viewportToNormRect(px, W, H, deg);
+        const err = Math.max(Math.abs(back.x - r.x), Math.abs(back.y - r.y), Math.abs(back.w - r.w), Math.abs(back.h - r.h));
+        if (err < 1e-6) passed++;
+        else if (failures.length < 10) failures.push({ ann: ann.annotation_id, zoom: z, deg, err });
+      }
+    }
+  }
+  evidenceLog.coordinate_fidelity = { totalChecks: total, passedChecks: passed, passRatePct: +((passed / total) * 100).toFixed(2), tolerance: 1e-6, failures };
+  log(`SLO-08 KẾT QUẢ: mean=${s.mean}ms | p50=${s.p50}ms | p95=${s.p95}ms | max=${s.max}ms (Baseline ≤ 100ms)`);
+  log(`Coordinate Fidelity: ${passed}/${total} PASS (${evidenceLog.coordinate_fidelity.passRatePct}%)`);
+};
+
+document.getElementById('btnClearAnn').onclick = () => {
+  annotations = []; saveLocal(); renderAnnotations();
+};
+
+document.getElementById('btnExportAnn').onclick = () => {
+  const blob = new Blob([JSON.stringify(annotations, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `b02_annotations_export.json`;
+  a.click();
+};
+
+document.getElementById('btnImportAnnTrigger').onclick = () => document.getElementById('importAnnInput').click();
+document.getElementById('importAnnInput').onchange = async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  annotations = JSON.parse(await file.text());
+  saveLocal();
+  renderAnnotations();
+  log(`Đã nhập lại ${annotations.length} annotation từ ${file.name}.`);
+};
+
+document.getElementById('btnExportLog').onclick = () => {
+  const blob = new Blob([JSON.stringify(evidenceLog, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `b02_evidence_${Date.now()}.json`;
+  a.click();
+};
+</script>
+</body>
+</html>
