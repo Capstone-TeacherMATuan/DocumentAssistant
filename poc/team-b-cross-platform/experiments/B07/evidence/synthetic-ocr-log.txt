@@ -1,0 +1,6 @@
+12-23 11:16:12.857  6711  6735 I B07Evidence: OCR sample=1 expected=Hello research paper actual=Hello research paper exact=true
+12-23 11:16:13.532  6711  6735 I B07Evidence: OCR sample=2 expected=Document assistant actual=Document assistant exact=true
+12-23 11:16:13.674  6711  6735 I B07Evidence: OCR sample=3 expected=Xin chào Việt Nam actual=Xin chào Việt Nam exact=true
+12-23 11:16:13.785  6711  6735 I B07Evidence: OCR sample=4 expected=Học tập và tài liệu actual=Học tập và tài liệu exact=true
+12-23 11:16:13.929  6711  6735 I B07Evidence: OCR sample=5 expected=Scientific evidence actual=Scientific evidence exact=true
+12-23 11:16:13.930  6711  6735 I B07Evidence: OCR exact=5/5; generated clean text; not representative quality benchmark
