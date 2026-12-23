@@ -1,0 +1,2902 @@
+[
+  {
+    "annotation_id": "ann_1797957884425_dzumv",
+    "client_op_id": "821cc3b3-6ba0-4647-8162-35b976a6ab8b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.06,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #1",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.425Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_5phjo",
+    "client_op_id": "76ebb02f-45fa-40aa-b440-096f5e48ed46",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.06,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #2",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_3wa5n",
+    "client_op_id": "ac28eef0-2b15-45cf-9a9a-1759a5a4f272",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.06,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #3",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_eimdy",
+    "client_op_id": "5c265091-7d1a-4af6-85c3-7672f6cdd86c",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.06,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #4",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_blb4e",
+    "client_op_id": "6a898c9e-31eb-4f47-9c3d-6e30c586fed8",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.06,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #5",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_zgrpq",
+    "client_op_id": "2fc23c81-43b6-45ba-8709-9e27ccfa5820",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.102,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #6",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_nt9kj",
+    "client_op_id": "78b19ddc-a58c-494c-a34a-608924753606",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.102,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #7",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_0knm1",
+    "client_op_id": "4e918929-fc29-4fdd-a7c1-917aff43213b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.102,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #8",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884426_5x3dy",
+    "client_op_id": "3a1b2ae7-1d98-4f1f-af42-fed8ac917238",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.102,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #9",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.426Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_dhkoj",
+    "client_op_id": "09180699-5b1a-4829-8a34-22da1cf750b6",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.102,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #10",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_l2vxy",
+    "client_op_id": "47eb6ece-dc94-409a-8d3b-7b43bcbd299b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.144,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #11",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_3t2nc",
+    "client_op_id": "c1c35b3d-ba99-47af-982b-b937da8cbf7c",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.144,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #12",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_vykbz",
+    "client_op_id": "b2bb0428-616a-46ab-8030-e518799a55d5",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.144,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #13",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_nrfih",
+    "client_op_id": "de7119e6-1f8c-4dbc-8e6a-7b476f4378c5",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.144,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #14",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_gw53i",
+    "client_op_id": "e9cfabc6-862e-4ff9-b283-fae48b6bacc2",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.144,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #15",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_i6wr7",
+    "client_op_id": "38878cb0-20f4-492a-bfc2-e325b5adfef0",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.186,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #16",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.427Z"
+  },
+  {
+    "annotation_id": "ann_1797957884427_4qm8n",
+    "client_op_id": "95123e32-28fd-4fb9-b8d5-f581c5ab7134",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.186,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #17",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.428Z"
+  },
+  {
+    "annotation_id": "ann_1797957884428_3m8v2",
+    "client_op_id": "5282b3d1-151f-42cf-9479-03c3b0bc5d75",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.186,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #18",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.428Z"
+  },
+  {
+    "annotation_id": "ann_1797957884428_8j4vf",
+    "client_op_id": "b1e73084-2cb1-4683-92b7-9d2e603ff421",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.186,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #19",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.428Z"
+  },
+  {
+    "annotation_id": "ann_1797957884428_lw1o7",
+    "client_op_id": "ae3c84cd-108b-462b-9845-15c01d5b39fd",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.186,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #20",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.428Z"
+  },
+  {
+    "annotation_id": "ann_1797957884428_pgrt0",
+    "client_op_id": "8fcca15e-2a35-46f9-9d01-aef6fa0eeacf",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.228,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #21",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.428Z"
+  },
+  {
+    "annotation_id": "ann_1797957884428_l0w4p",
+    "client_op_id": "adb2b9f3-7f21-4ca1-b7f5-0001eccbd39d",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.228,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #22",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.428Z"
+  },
+  {
+    "annotation_id": "ann_1797957884429_ljwhf",
+    "client_op_id": "30e260aa-90b5-4aa7-b6b3-a31a1ce58b7f",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.228,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #23",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.429Z"
+  },
+  {
+    "annotation_id": "ann_1797957884429_oa4ls",
+    "client_op_id": "f1751de8-e53d-42bc-ab5e-8f9b4da44f7c",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.228,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #24",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.429Z"
+  },
+  {
+    "annotation_id": "ann_1797957884429_4rs6f",
+    "client_op_id": "2e3b929a-0b8a-4171-beda-96f300c8d603",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.228,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #25",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.429Z"
+  },
+  {
+    "annotation_id": "ann_1797957884429_pt5nc",
+    "client_op_id": "7049c13d-ecdf-47b6-8eb2-8f7256ea3ff8",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.27,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #26",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.429Z"
+  },
+  {
+    "annotation_id": "ann_1797957884430_cw25t",
+    "client_op_id": "fcf7f128-f515-420e-b939-127e3b215cb1",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.27,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #27",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.430Z"
+  },
+  {
+    "annotation_id": "ann_1797957884430_fxnam",
+    "client_op_id": "8f18c089-1d96-4b66-b596-4517f1b23482",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.27,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #28",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.430Z"
+  },
+  {
+    "annotation_id": "ann_1797957884430_sjxa1",
+    "client_op_id": "8bbebd99-98e2-454b-b656-b78b16f4386a",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.27,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #29",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.430Z"
+  },
+  {
+    "annotation_id": "ann_1797957884431_r60k0",
+    "client_op_id": "d748b4a3-5665-44f3-b932-f4eb49b96445",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.27,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #30",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.431Z"
+  },
+  {
+    "annotation_id": "ann_1797957884431_gcgdz",
+    "client_op_id": "9edb3d79-49cc-4578-b0de-93ffd811c783",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.312,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #31",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.431Z"
+  },
+  {
+    "annotation_id": "ann_1797957884432_r4oll",
+    "client_op_id": "06ac2b26-bade-41f9-9cd4-fe445f81631e",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.312,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #32",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.432Z"
+  },
+  {
+    "annotation_id": "ann_1797957884432_7mkqn",
+    "client_op_id": "fbd25937-7320-44d7-9918-aa25f85e6b7d",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.312,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #33",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.432Z"
+  },
+  {
+    "annotation_id": "ann_1797957884433_eal7i",
+    "client_op_id": "888b678c-520e-45e4-ae65-12f1473d3410",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.312,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #34",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.433Z"
+  },
+  {
+    "annotation_id": "ann_1797957884434_jj267",
+    "client_op_id": "ee2408ff-bbce-4fd0-9bb3-93a231944110",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.312,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #35",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.434Z"
+  },
+  {
+    "annotation_id": "ann_1797957884434_ktvl7",
+    "client_op_id": "55f6113e-9fd9-4164-ab05-60e0dbc9c13b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.354,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #36",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.434Z"
+  },
+  {
+    "annotation_id": "ann_1797957884436_rc6hc",
+    "client_op_id": "c6a7535c-0df3-4f6d-aedf-10b2fc8c3c64",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.354,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #37",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.436Z"
+  },
+  {
+    "annotation_id": "ann_1797957884436_8kjsa",
+    "client_op_id": "1390b202-8017-43a5-b44e-9c463374bfc7",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.354,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #38",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.436Z"
+  },
+  {
+    "annotation_id": "ann_1797957884437_srsyq",
+    "client_op_id": "d08788e0-8fcd-46b6-8a31-6cc9f35f7caf",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.354,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #39",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.437Z"
+  },
+  {
+    "annotation_id": "ann_1797957884437_jfpr4",
+    "client_op_id": "81041db7-9ee9-4e72-919b-d117ae1e7447",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.354,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #40",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.437Z"
+  },
+  {
+    "annotation_id": "ann_1797957884437_cchag",
+    "client_op_id": "53346ed5-c1bf-404e-98f1-aecd7aa1ae2d",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.396,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #41",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.437Z"
+  },
+  {
+    "annotation_id": "ann_1797957884438_5w730",
+    "client_op_id": "c235c66e-3e77-43fa-a031-f8c73da2cdc7",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.396,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #42",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.438Z"
+  },
+  {
+    "annotation_id": "ann_1797957884438_ovnbb",
+    "client_op_id": "f2f51f17-4498-46f9-858c-6c30822e2e41",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.396,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #43",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.438Z"
+  },
+  {
+    "annotation_id": "ann_1797957884439_phqia",
+    "client_op_id": "13fef91c-092e-470a-a1dd-8ae9dee21c47",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.396,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #44",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.439Z"
+  },
+  {
+    "annotation_id": "ann_1797957884439_kx1li",
+    "client_op_id": "14dca82b-a814-4ab6-aedc-a7b28b337cb6",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.396,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #45",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.439Z"
+  },
+  {
+    "annotation_id": "ann_1797957884440_ymuco",
+    "client_op_id": "872cb034-eade-4931-9d79-0645518e5584",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.438,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #46",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.440Z"
+  },
+  {
+    "annotation_id": "ann_1797957884440_96v93",
+    "client_op_id": "be361492-75f2-4428-bae0-f0db4c12ddcd",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.438,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #47",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.440Z"
+  },
+  {
+    "annotation_id": "ann_1797957884440_5d5xr",
+    "client_op_id": "6f9d2b9f-5fe4-4d53-a204-bff980529d65",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.438,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #48",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.440Z"
+  },
+  {
+    "annotation_id": "ann_1797957884441_azqzo",
+    "client_op_id": "aa400db6-0d95-4a29-8733-fa8d8c556756",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.438,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #49",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.441Z"
+  },
+  {
+    "annotation_id": "ann_1797957884441_zf75k",
+    "client_op_id": "244da70c-5c11-4e42-bc7f-64c278c15ac1",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.438,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #50",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.441Z"
+  },
+  {
+    "annotation_id": "ann_1797957884442_qh2k7",
+    "client_op_id": "439586f2-8c9a-431d-8144-8ad3c2ae7e4d",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #51",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.442Z"
+  },
+  {
+    "annotation_id": "ann_1797957884443_wwnd3",
+    "client_op_id": "0642774e-6a3f-45ad-b7fa-9f17b4d00396",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #52",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.443Z"
+  },
+  {
+    "annotation_id": "ann_1797957884443_k1abb",
+    "client_op_id": "f48e1691-ed16-4b89-afcb-efc0d2db18a6",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #53",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.443Z"
+  },
+  {
+    "annotation_id": "ann_1797957884444_7rgxr",
+    "client_op_id": "cfd83d5e-8688-49b1-8700-59583814311e",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #54",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.444Z"
+  },
+  {
+    "annotation_id": "ann_1797957884444_onabv",
+    "client_op_id": "8e6335e3-57fd-4c0b-80dd-7301b7f3d76c",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.48,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #55",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.444Z"
+  },
+  {
+    "annotation_id": "ann_1797957884445_pk6xd",
+    "client_op_id": "05899993-db21-40c4-a84e-488e2da3aa6b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.522,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #56",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.445Z"
+  },
+  {
+    "annotation_id": "ann_1797957884445_ej6ke",
+    "client_op_id": "adabfff6-345d-4c61-bf04-fa9eb9285bba",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.522,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #57",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.445Z"
+  },
+  {
+    "annotation_id": "ann_1797957884446_14iyc",
+    "client_op_id": "480bb87c-fff1-4a45-b6c9-83675d696a7a",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.522,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #58",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.446Z"
+  },
+  {
+    "annotation_id": "ann_1797957884447_yquu4",
+    "client_op_id": "ab626458-6295-49c3-9061-3523a10c0e4d",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.522,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #59",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.447Z"
+  },
+  {
+    "annotation_id": "ann_1797957884447_6wz3l",
+    "client_op_id": "a7df2253-3cc6-4b5e-ada4-dda43155e0e8",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.522,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #60",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.447Z"
+  },
+  {
+    "annotation_id": "ann_1797957884448_idffq",
+    "client_op_id": "1589d4cd-51a2-4ba7-abca-515f1da3479f",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.564,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #61",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.448Z"
+  },
+  {
+    "annotation_id": "ann_1797957884448_ndfnb",
+    "client_op_id": "6abcfe6f-7b91-4940-8601-e32b9ed209e2",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.564,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #62",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.448Z"
+  },
+  {
+    "annotation_id": "ann_1797957884449_lgrg3",
+    "client_op_id": "37ffda13-9cfb-4787-85b1-6df76bd4da80",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.564,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #63",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.449Z"
+  },
+  {
+    "annotation_id": "ann_1797957884450_tqzs3",
+    "client_op_id": "0b5cc2fb-5b6e-4555-8ca1-cae731ad4968",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.564,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #64",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.450Z"
+  },
+  {
+    "annotation_id": "ann_1797957884451_2uwmo",
+    "client_op_id": "7bc93c3a-8336-402c-9f5f-6b71f116663b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.564,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #65",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.451Z"
+  },
+  {
+    "annotation_id": "ann_1797957884451_8xp5x",
+    "client_op_id": "9d6c9914-7e0c-4a99-adfc-09f085060693",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.606,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #66",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.451Z"
+  },
+  {
+    "annotation_id": "ann_1797957884452_dh7lu",
+    "client_op_id": "da3acf15-eebc-44d7-9a3a-6042954eca77",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.606,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #67",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.452Z"
+  },
+  {
+    "annotation_id": "ann_1797957884453_nkgjp",
+    "client_op_id": "0d47fc9b-1ef7-4c0a-a9a1-b8270bb3c086",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.606,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #68",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.453Z"
+  },
+  {
+    "annotation_id": "ann_1797957884453_94v9r",
+    "client_op_id": "a00ebe11-3f6b-4c2e-8818-3b11de923c5a",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.606,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #69",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.453Z"
+  },
+  {
+    "annotation_id": "ann_1797957884454_4p93r",
+    "client_op_id": "4a3d659c-2331-42bd-995c-6aeec8f8bf88",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.606,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #70",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.454Z"
+  },
+  {
+    "annotation_id": "ann_1797957884455_o5gv9",
+    "client_op_id": "1edecaed-fbfd-4a20-b3d5-3930fc6a1c80",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.648,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #71",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.455Z"
+  },
+  {
+    "annotation_id": "ann_1797957884456_vt5ef",
+    "client_op_id": "e9ef5a31-6481-4f33-80f1-d4c03854f557",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.648,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #72",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.456Z"
+  },
+  {
+    "annotation_id": "ann_1797957884456_zcpg3",
+    "client_op_id": "8e026099-edb4-44c6-96a5-28c1bc1636e4",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.648,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #73",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.456Z"
+  },
+  {
+    "annotation_id": "ann_1797957884457_i7cph",
+    "client_op_id": "eeab65e3-c5e5-4669-967d-90583272d742",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.648,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #74",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.457Z"
+  },
+  {
+    "annotation_id": "ann_1797957884458_r70f1",
+    "client_op_id": "fe961dd9-4aa4-4cba-95dc-80758a5a4889",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.648,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #75",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.458Z"
+  },
+  {
+    "annotation_id": "ann_1797957884458_0v6m9",
+    "client_op_id": "1cfadf57-61fb-4070-9032-900cf424f7c4",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.69,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #76",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.458Z"
+  },
+  {
+    "annotation_id": "ann_1797957884459_bnodh",
+    "client_op_id": "7166fe58-b82b-4902-a436-6695478a07a5",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.69,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #77",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.459Z"
+  },
+  {
+    "annotation_id": "ann_1797957884459_esdej",
+    "client_op_id": "90d3f49d-7bf3-4c8a-b724-94e80a3b9b58",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.69,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #78",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.459Z"
+  },
+  {
+    "annotation_id": "ann_1797957884460_wj2dc",
+    "client_op_id": "cea88590-7965-4170-b57b-930e473ee2f6",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.69,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #79",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.460Z"
+  },
+  {
+    "annotation_id": "ann_1797957884461_gdw0x",
+    "client_op_id": "8428ed16-d4e3-474b-8b2e-8ce6620e00e3",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.69,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #80",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.461Z"
+  },
+  {
+    "annotation_id": "ann_1797957884462_dyph4",
+    "client_op_id": "9b0c19ce-6dec-4f05-94d6-d4f3b2a07007",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.732,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #81",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.462Z"
+  },
+  {
+    "annotation_id": "ann_1797957884463_q3s7o",
+    "client_op_id": "27386fa5-e7ea-442b-b82f-a05f61104dbd",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.732,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #82",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.463Z"
+  },
+  {
+    "annotation_id": "ann_1797957884464_ukwbw",
+    "client_op_id": "e993c3fe-5837-4c21-a1cf-06d7f65d8bd8",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.732,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #83",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.464Z"
+  },
+  {
+    "annotation_id": "ann_1797957884464_zehmh",
+    "client_op_id": "d5dc8ca8-492c-4701-a7e9-1b2c375d8356",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.732,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #84",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.464Z"
+  },
+  {
+    "annotation_id": "ann_1797957884465_roowa",
+    "client_op_id": "327b6e78-7d3b-45ce-81c4-389f1e8f584a",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.732,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #85",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.465Z"
+  },
+  {
+    "annotation_id": "ann_1797957884466_o97yc",
+    "client_op_id": "247cd48c-a8f3-48d5-9e0c-4d197b0b70fb",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.774,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #86",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.466Z"
+  },
+  {
+    "annotation_id": "ann_1797957884467_ufl7t",
+    "client_op_id": "3336f548-feac-4fb0-a31d-da24652db3f9",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.774,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #87",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.467Z"
+  },
+  {
+    "annotation_id": "ann_1797957884468_zc0ug",
+    "client_op_id": "e882323c-8df0-48e8-84ec-86890e1d284f",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.774,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #88",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.468Z"
+  },
+  {
+    "annotation_id": "ann_1797957884469_9y396",
+    "client_op_id": "a0bc9b58-548c-4b1f-a1df-c7903fa109ad",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.774,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #89",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.469Z"
+  },
+  {
+    "annotation_id": "ann_1797957884470_od8z4",
+    "client_op_id": "ceab5f3a-f3a7-47f4-a103-b62c97418c99",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.774,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #90",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.470Z"
+  },
+  {
+    "annotation_id": "ann_1797957884471_6i6kp",
+    "client_op_id": "53f7832d-bdd2-4034-9871-c8b6bf58bf15",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.816,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #91",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.471Z"
+  },
+  {
+    "annotation_id": "ann_1797957884472_stk5o",
+    "client_op_id": "69460247-0dce-4b5c-a379-50ccdc433386",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.816,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #92",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.472Z"
+  },
+  {
+    "annotation_id": "ann_1797957884472_m4qvt",
+    "client_op_id": "ef834664-e83d-4b04-88b8-bbf66cf79f8d",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.816,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #93",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.472Z"
+  },
+  {
+    "annotation_id": "ann_1797957884473_jp6zh",
+    "client_op_id": "4a58a030-e458-4b59-8900-01f4bd32d7b2",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.816,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #94",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.473Z"
+  },
+  {
+    "annotation_id": "ann_1797957884474_vtcqh",
+    "client_op_id": "1dc112aa-d79b-4b42-b97b-a3533e30d36b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.816,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #95",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.474Z"
+  },
+  {
+    "annotation_id": "ann_1797957884476_4rnfe",
+    "client_op_id": "214daad6-67f8-47b2-a556-5a1b07099a50",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.08,
+          "y": 0.858,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #96",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.476Z"
+  },
+  {
+    "annotation_id": "ann_1797957884477_lsgz9",
+    "client_op_id": "d61edb05-535d-4e66-9557-1f2037ab3f7b",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.24,
+          "y": 0.858,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #97",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.477Z"
+  },
+  {
+    "annotation_id": "ann_1797957884477_zm18r",
+    "client_op_id": "ce8c3ccd-ae14-49d2-a341-577050d352f5",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.4,
+          "y": 0.858,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #98",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.477Z"
+  },
+  {
+    "annotation_id": "ann_1797957884478_g9qeq",
+    "client_op_id": "f48cbf34-a8f9-4799-bc92-9ff55fa4543c",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.56,
+          "y": 0.858,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #99",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.478Z"
+  },
+  {
+    "annotation_id": "ann_1797957884479_ku6qt",
+    "client_op_id": "f78b36ee-cad9-4f4b-95d2-73b86d9e87ff",
+    "doc_id": "01_synthetic_20mb_text.pdf",
+    "doc_version": 1,
+    "page_index": 0,
+    "type": "highlight",
+    "color": "#FFF59D",
+    "anchor": {
+      "coord_space": "normalized_top_left_v1",
+      "base_rotation": 0,
+      "rects": [
+        {
+          "x": 0.72,
+          "y": 0.858,
+          "w": 0.12,
+          "h": 0.022
+        }
+      ],
+      "text_quote": {
+        "exact": "",
+        "prefix": "",
+        "suffix": ""
+      }
+    },
+    "note_body": "Benchmark note #100",
+    "created_by": "user_local",
+    "updated_at": "2026-12-22T16:44:44.479Z"
+  }
+]

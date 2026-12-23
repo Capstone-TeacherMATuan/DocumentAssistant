@@ -1,0 +1,11 @@
+no,file_name,type,size_mb,pages,embed_rotate,open_ok,highlight_zoom_rot_ok,note_crud_ok,citation_jump_ok,notes
+1,01_synthetic_20mb_text.pdf,synthetic_text_heavy,19.93,20,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+2,02_synthetic_rotated90.pdf,synthetic_rotated,0.35,2,90,PASS,PASS,PASS,PASS,embed /Rotate=90° (cần kiểm tra mắt); dom_err=0.000px; back_err=0.000px
+3,03_synthetic_scan_no_ocr.pdf,synthetic_scan,0.69,2,0,PASS,PASS,PASS,PASS,PDF scan không text layer: chỉ area box (cần kiểm tra mắt & OCR A01); dom_err=0.000px; back_err=0.000px
+4,04_3442188.3445922.pdf,scientific_pdf,0.26,14,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+5,05_2005.11401v4.pdf,scientific_pdf,0.84,19,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+6,06_2312.10997v5.pdf,scientific_pdf,1.59,21,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+7,07_1706.03762v7.pdf,scientific_pdf,2.11,15,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+8,08_2106.09685v2.pdf,scientific_pdf,1.53,26,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+9,09_2310.11511v1.pdf,scientific_pdf,1.34,30,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
+10,10_2002.08909v1.pdf,scientific_pdf,0.40,12,0,PASS,PASS,PASS,PASS,dom_err=0.000px; back_err=0.000px
