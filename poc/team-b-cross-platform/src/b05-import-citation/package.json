@@ -1,0 +1,16 @@
+{
+  "name": "docassist-poc-b05",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "gen": "node generate-fixture.mjs",
+    "test": "node ../../tests/b05/b05-import-citation.test.mjs",
+    "run:b05": "npm run gen && npm run test"
+  },
+  "dependencies": {
+    "@citation-js/core": "^0.7.15",
+    "@citation-js/plugin-bibtex": "^0.7.15",
+    "@citation-js/plugin-csl": "^0.7.15",
+    "@citation-js/plugin-ris": "^0.7.15"
+  }
+}
