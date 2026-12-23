@@ -1,6 +1,6 @@
 # C03 — Gói dịch vụ, quota, thanh toán và nhắc nợ
 
-Tính đến **23/12/2026**, VNPay đã PASS thanh toán NCB và hủy qua IPN thật. ZaloPay AppID 2554 đã PASS thanh toán ATM qua Query Order và kiểm tra trang kết quả. MoMo đã PASS checkout và xác minh ca Visa thất bại, còn thanh toán thành công chờ ví MoMo Test. Kết quả từ chối do ngân hàng của VNPay/ZaloPay và callback thật của MoMo/ZaloPay còn mở.
+Tính đến **24/12/2026**, VNPay đã PASS thanh toán NCB và hủy qua IPN thật. ZaloPay AppID 2554 đã PASS thanh toán ATM qua Query Order và kiểm tra trang kết quả. MoMo đã PASS checkout và xác minh ca Visa thất bại. Thanh toán thành công và IPN thật của MoMo đang BLOCKED vì MoMo tạm ngừng hỗ trợ tài khoản test Sandbox cho doanh nghiệp đến khi có thông báo mới. Kết quả từ chối do ngân hàng của VNPay/ZaloPay và callback thật của ZaloPay còn mở. [Phản hồi MoMo](evidence/17_momo_sandbox_support_suspended.md)
 
 - [Kết quả kiểm thử và số đo](TEST_RESULTS.md)
 - [Blocker và việc còn lại](KNOWN_ISSUES.md)

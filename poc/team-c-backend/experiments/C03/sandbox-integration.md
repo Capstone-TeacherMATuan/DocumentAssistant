@@ -13,7 +13,7 @@ VNPay tra ownership theo merchant và `vnp_TxnRef`. MoMo và ZaloPay nhận URL 
 
 ## Chạy và thử giao dịch
 
-Khi tiếp tục kiểm thử, chạy PowerShell từ thư mục gốc DocumentAssistant và khởi động stack nếu đang tắt. MoMo tạm dừng ATM/Visa và chờ ví MoMo Test trước khi chạy ca wallet.
+Khi tiếp tục kiểm thử, chạy PowerShell từ thư mục gốc DocumentAssistant và khởi động stack nếu đang tắt. Tạm dừng thử mới cho MoMo đến khi hỗ trợ Sandbox doanh nghiệp được mở lại và nhóm có tài khoản phù hợp. [Phản hồi MoMo](evidence/17_momo_sandbox_support_suspended.md)
 
 ```powershell
 $p = 'poc/team-c-backend/experiments/C03'
@@ -23,7 +23,7 @@ $cli = "$p/scripts/sandbox_checkout.py"
 ```
 
 ```powershell
-# Chỉ chạy khi đã có ví MoMo Test
+# Chỉ chạy sau khi MoMo hỗ trợ lại và đã có tài khoản test phù hợp
 python $cli --provider momo --method wallet --amount 199000
 python $cli --provider zalopay --method atm --amount 199000 --case success
 python $cli --provider zalopay --method atm --amount 199000 --case failure
