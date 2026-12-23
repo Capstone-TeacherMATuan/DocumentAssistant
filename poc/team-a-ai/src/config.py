@@ -23,8 +23,13 @@ class Settings:
     embedding_dim: int = int(os.getenv("EMBEDDING_DIM", "384"))
 
     llm_provider: str = os.getenv("LLM_PROVIDER", "gemini")
-    llm_model: str = os.getenv("LLM_MODEL", "gemini-2.0-flash")
-    llm_api_key: str = os.getenv("LLM_API_KEY", "")
+    llm_model: str = os.getenv("LLM_MODEL", os.getenv("LLM_MODEL_ID", "gemini-2.0-flash")).strip()
+    llm_api_key: str = os.getenv("LLM_API_KEY", "").strip()
+    llm_price_input_per_1m: float = float(os.getenv("LLM_PRICE_INPUT_PER_1M", "0.30"))
+    llm_price_output_per_1m: float = float(os.getenv("LLM_PRICE_OUTPUT_PER_1M", "2.50"))
+
+    evidence_base_dir: Path = TEAM_A_ROOT / os.getenv("EVIDENCE_BASE_DIR", "experiments")
+    tesseract_cmd: str = os.getenv("TESSERACT_CMD", "").strip()
 
     @property
     def dsn(self) -> str:
@@ -36,3 +41,15 @@ class Settings:
 
 def get_settings() -> Settings:
     return Settings()
+
+
+def estimate_cost_usd(
+    input_tokens: int,
+    output_tokens: int,
+    settings: Settings | None = None,
+) -> float:
+    """Estimate USD cost for an LLM call using configured per-1M token rates."""
+    cfg = settings or get_settings()
+    in_cost = (input_tokens / 1_000_000) * cfg.llm_price_input_per_1m
+    out_cost = (output_tokens / 1_000_000) * cfg.llm_price_output_per_1m
+    return round(in_cost + out_cost, 6)

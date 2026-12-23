@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-23T10:37:57.178613+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.14",
+  "cpu_count_logical": 16,
+  "ram_total_gb": 31.73,
+  "model_id": "tesseract:vie+eng"
+}

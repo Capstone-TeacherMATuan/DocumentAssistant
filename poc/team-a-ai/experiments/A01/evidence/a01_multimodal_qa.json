@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mm_01",
+    "question": "Extract the percentage of Scientific from the chart (without % sign)",
+    "expected": "25.13",
+    "prediction": "25.13",
+    "latency_s": 2.4546,
+    "cost_usd": 0.000363,
+    "error": null
+  },
+  {
+    "id": "mm_02",
+    "question": "Extract the percentage of Product A in early 2023 from the charts (without % sign)",
+    "expected": "30",
+    "prediction": "30",
+    "latency_s": 1.7295,
+    "cost_usd": 0.000358,
+    "error": null
+  },
+  {
+    "id": "mm_03",
+    "question": "Extract the Portability row of Product C from the table",
+    "expected": "Poor",
+    "prediction": "Poor",
+    "latency_s": 1.2529,
+    "cost_usd": 0.000348,
+    "error": null
+  },
+  {
+    "id": "mm_04",
+    "question": "Calculate the total percentage of Manga and Comic from the chart (without % sign)",
+    "expected": "13.63",
+    "prediction": "13.63",
+    "latency_s": 1.1998,
+    "cost_usd": 0.000363,
+    "error": null
+  },
+  {
+    "id": "mm_05",
+    "question": "Calculate the total AI cost per month from the values in the table (without unit)",
+    "expected": "1360000",
+    "prediction": "Dev: 60000, Tích hợp: 300000, Pilot: 1000000",
+    "latency_s": 2.5602,
+    "cost_usd": 0.000413,
+    "error": null
+  }
+]

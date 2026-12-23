@@ -1,0 +1,15 @@
+{
+  "doc_id": "vi5.png",
+  "type": "scan_tesseract",
+  "num_pages": 1,
+  "spans": [
+    {
+      "page": 1,
+      "start_offset": 0,
+      "end_offset": 875,
+      "char_count": 875,
+      "text": "Phân hệ một: hệ thống tạo và lưu trữ\nthông tin chứng chỉ UDCNTT. Ở phân hệ\nnày hệ thống nhận một tập tin Excel chứa\nthông tin chứng chỉ UDCNTT cấp cho học\nviên theo từng khóa thi. Thực hiện các kiểm\ntra tính hợp lệ của dữ liệu và thêm dữ liệu\nchứng chỉ UDCNTT vào cơ sở dữ liệu của\nhệ thống.\n\nPhân hệ hai: thực hiện bổ sung trường\nthông tin hình ảnh chứng chỉ UDCNTT\ncho dữ liệu được lưu trữ tại phân hệ một.\nPhân hệ này cho phép người dùng tải lên\n\nmột tập tin có phần mở rộng là pdf chứa\nhình ảnh chứng chỉ UDCNTT. Trong quá\ntrình này, hệ thống sử dụng mô hình do\nchúng tôi đề xuất để đối chiếu thông tin\ntrong hình ảnh chứng chỉ UDCNTT với\ncác trường thông tin trong cơ sở dữ liệu dé\nnâng cao hiệu quả của việc xác thực thông\ntin lưu trữ.\n\nTác giả xây dựng một tập tin ngữ nghĩa\nvới định dang XML dành cho chứng chi\nUDCNTT với cấu trúc tập tin được định\nnghĩa như Hình 5.\n"
+    }
+  ],
+  "full_text": "Phân hệ một: hệ thống tạo và lưu trữ\nthông tin chứng chỉ UDCNTT. Ở phân hệ\nnày hệ thống nhận một tập tin Excel chứa\nthông tin chứng chỉ UDCNTT cấp cho học\nviên theo từng khóa thi. Thực hiện các kiểm\ntra tính hợp lệ của dữ liệu và thêm dữ liệu\nchứng chỉ UDCNTT vào cơ sở dữ liệu của\nhệ thống.\n\nPhân hệ hai: thực hiện bổ sung trường\nthông tin hình ảnh chứng chỉ UDCNTT\ncho dữ liệu được lưu trữ tại phân hệ một.\nPhân hệ này cho phép người dùng tải lên\n\nmột tập tin có phần mở rộng là pdf chứa\nhình ảnh chứng chỉ UDCNTT. Trong quá\ntrình này, hệ thống sử dụng mô hình do\nchúng tôi đề xuất để đối chiếu thông tin\ntrong hình ảnh chứng chỉ UDCNTT với\ncác trường thông tin trong cơ sở dữ liệu dé\nnâng cao hiệu quả của việc xác thực thông\ntin lưu trữ.\n\nTác giả xây dựng một tập tin ngữ nghĩa\nvới định dang XML dành cho chứng chi\nUDCNTT với cấu trúc tập tin được định\nnghĩa như Hình 5.\n"
+}
