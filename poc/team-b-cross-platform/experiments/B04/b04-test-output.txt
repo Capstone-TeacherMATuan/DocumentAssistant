@@ -1,0 +1,7 @@
+test_lww_retry_delete_and_permission (test_poc.B04Tests.test_lww_retry_delete_and_permission) ... ok
+test_offline_shell_resources (test_poc.B04Tests.test_offline_shell_resources) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.801s
+
+OK
