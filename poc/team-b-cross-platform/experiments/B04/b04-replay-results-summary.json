@@ -1,0 +1,10 @@
+{
+  "environment": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "runs": 20,
+  "operations_requested": 2000,
+  "acknowledged": 2000,
+  "snapshot_matches": 2000,
+  "p95_replay_ms_nearest_rank": 2860.0,
+  "scope": "Synthetic sequential HTTP create replay to local server; excludes browser queue, offline disconnect, UI, reconnect setup, and snapshot verification time."
+}
