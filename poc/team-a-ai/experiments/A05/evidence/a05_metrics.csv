@@ -1,0 +1,11 @@
+﻿set_id,mode,num_docs,total_pages,elapsed_s,norm_30p_s,total_cells,correct_cells,field_accuracy,verified_cit_rate,input_tokens,output_tokens,cost_usd
+matrix-set-01,live_llm,5,15,8.0602,16.1204,25,24,0.96,1.0,1493,2073,0.001468
+matrix-set-02,live_llm,5,15,6.4438,12.8876,25,24,0.96,1.0,1478,2040,0.001446
+matrix-set-03,live_llm,5,15,6.5877,13.1754,25,24,0.96,1.0,1493,2080,0.001473
+matrix-set-04,live_llm,5,15,6.1519,12.3038,25,24,0.96,1.0,1480,2049,0.001452
+matrix-set-05,live_llm,5,15,6.2238,12.4476,25,24,0.96,1.0,1493,2062,0.001461
+matrix-set-06,live_llm,5,15,5.9094,11.8188,25,24,0.96,1.0,1480,2064,0.00146
+matrix-set-07,live_llm,5,15,6.444,12.888,25,24,0.96,1.0,1493,2087,0.001477
+matrix-set-08,live_llm,5,15,6.239,12.478,25,24,0.96,1.0,1470,2011,0.001428
+matrix-set-09,live_llm,5,15,6.1426,12.2852,25,24,0.96,1.0,1493,2095,0.001482
+matrix-set-10,live_llm,5,15,5.6464,11.2928,25,24,0.96,1.0,1474,2043,0.001447

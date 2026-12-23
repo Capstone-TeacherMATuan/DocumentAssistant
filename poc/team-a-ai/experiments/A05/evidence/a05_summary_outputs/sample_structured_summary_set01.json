@@ -1,0 +1,68 @@
+{
+  "doc_id": "a05-s01-d01",
+  "title": "Hybrid RAG with Permission Pre-Filtering [S1-D1]",
+  "language": "en",
+  "num_pages": 3,
+  "cells": {
+    "objective": {
+      "value": "This paper investigates permission-aware hybrid retrieval to prevent unauthorized data leakage in scholarly RAG assistants.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-s01-d01",
+        "page": 1,
+        "offset_start": 70,
+        "offset_end": 193,
+        "quote": "This paper investigates permission-aware hybrid retrieval to prevent unauthorized data leakage in scholarly RAG assistants.",
+        "verified_in_source": true
+      }
+    },
+    "method": {
+      "value": "The proposed architecture combines PostgreSQL pgvector HNSW embeddings with unaccented tsvector full-text search under RRF ranking and SQL WHERE ACL pre-filtering.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-s01-d01",
+        "page": 1,
+        "offset_start": 202,
+        "offset_end": 365,
+        "quote": "The proposed architecture combines PostgreSQL pgvector HNSW embeddings with unaccented tsvector full-text search under RRF ranking and SQL WHERE ACL pre-filtering.",
+        "verified_in_source": true
+      }
+    },
+    "dataset": {
+      "value": "Experiments are conducted on a 20,000-document bilingual EN/VI corpus with 130 QA evaluation queries across two simulated tenants.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-s01-d01",
+        "page": 2,
+        "offset_start": 44,
+        "offset_end": 174,
+        "quote": "Experiments are conducted on a 20,000-document bilingual EN/VI corpus with 130 QA evaluation queries across two simulated tenants.",
+        "verified_in_source": true
+      }
+    },
+    "results": {
+      "value": "The pipeline achieved Recall@5 of 0.99, MRR of 0.9567, and zero unauthorized exposures across 36 negative security tests.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-s01-d01",
+        "page": 2,
+        "offset_start": 184,
+        "offset_end": 305,
+        "quote": "The pipeline achieved Recall@5 of 0.99, MRR of 0.9567, and zero unauthorized exposures across 36 negative security tests.",
+        "verified_in_source": true
+      }
+    },
+    "limitations": {
+      "value": "Live generative LLM latency depends on external API quotas and requires separate verification when keys are unavailable.",
+      "status": "OK",
+      "citation": {
+        "doc_id": "a05-s01-d01",
+        "page": 3,
+        "offset_start": 49,
+        "offset_end": 169,
+        "quote": "Live generative LLM latency depends on external API quotas and requires separate verification when keys are unavailable.",
+        "verified_in_source": true
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-23T15:11:09.474420+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.14",
+  "cpu_count_logical": 16,
+  "mode": "live_llm",
+  "llm_provider": "gemini",
+  "llm_model": "gemini-3.5-flash-lite"
+}

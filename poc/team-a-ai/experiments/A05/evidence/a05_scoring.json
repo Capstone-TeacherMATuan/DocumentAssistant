@@ -1,0 +1,15 @@
+{
+  "mode": "live_llm",
+  "total_matrix_sets": 10,
+  "total_cells": 250,
+  "correct_cells": 240,
+  "field_accuracy": 0.96,
+  "verified_citation_or_missing_rate": 1.0,
+  "long_doc_map_reduce": {
+    "doc_id": "a05-long-thesis-001",
+    "total_chars": 44801,
+    "num_parts": 3,
+    "section_evidence_count": 5,
+    "elapsed_s": 4.5156
+  }
+}

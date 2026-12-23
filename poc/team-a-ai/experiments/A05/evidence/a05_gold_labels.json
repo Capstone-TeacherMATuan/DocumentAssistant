@@ -1,0 +1,1837 @@
+{
+  "a05-s01-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s01-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s01-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s01-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s01-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s02-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s02-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s02-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s02-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s02-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": true,
+      "keywords": []
+    }
+  },
+  "a05-s03-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s03-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s03-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s03-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s03-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s04-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s04-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s04-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s04-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s04-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": true,
+      "keywords": []
+    }
+  },
+  "a05-s05-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s05-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s05-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s05-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s05-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s06-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s06-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s06-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s06-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s06-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": true,
+      "keywords": []
+    }
+  },
+  "a05-s07-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s07-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s07-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s07-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s07-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s08-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s08-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s08-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s08-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s08-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": true,
+      "keywords": []
+    }
+  },
+  "a05-s09-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "xuyên ngôn ngữ",
+        "mô hình nhúng"
+      ]
+    }
+  },
+  "a05-s09-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s09-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s09-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s09-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s10-d01": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "durable",
+        "worker crashes"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "outbox",
+        "dead-letter"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "19 integration",
+        "lock"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "14 docker",
+        "zero lost"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "outages",
+        "alerting"
+      ]
+    }
+  },
+  "a05-s10-d02": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "permission",
+        "leakage"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "pgvector",
+        "rrf"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20,000",
+        "bilingual"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0.99",
+        "zero"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "api",
+        "latency"
+      ]
+    }
+  },
+  "a05-s10-d03": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "ocr",
+        "tiếng việt"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "tesseract",
+        "200 dpi"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "10 trang",
+        "ground truth"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "dấu thanh",
+        "markdown"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "nghiêng",
+        "tiền xử lý"
+      ]
+    }
+  },
+  "a05-s10-d04": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "zero loss",
+        "highlights"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "queue",
+        "idempotency"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "20 disconnect",
+        "100 queued"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "durability",
+        "4.2"
+      ]
+    },
+    "limitations": {
+      "is_missing": false,
+      "keywords": [
+        "revocation",
+        "ttl"
+      ]
+    }
+  },
+  "a05-s10-d05": {
+    "objective": {
+      "is_missing": false,
+      "keywords": [
+        "trùng lặp",
+        "tham khảo"
+      ]
+    },
+    "method": {
+      "is_missing": false,
+      "keywords": [
+        "k-shingle",
+        "multilingual-e5-small"
+      ]
+    },
+    "dataset": {
+      "is_missing": false,
+      "keywords": [
+        "100 cặp",
+        "5.000 từ"
+      ]
+    },
+    "results": {
+      "is_missing": false,
+      "keywords": [
+        "0",
+        "trích dẫn"
+      ]
+    },
+    "limitations": {
+      "is_missing": true,
+      "keywords": []
+    }
+  }
+}
