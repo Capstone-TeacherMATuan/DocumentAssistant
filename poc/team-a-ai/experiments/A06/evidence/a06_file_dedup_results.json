@@ -1,0 +1,56 @@
+[
+  {
+    "case": "exact_sha256_duplicate",
+    "expected_duplicate": true,
+    "expected_reason": "sha256_exact",
+    "actual_duplicate": true,
+    "actual_reason": "sha256_exact",
+    "pass": true,
+    "matches": [
+      {
+        "doc_id": "lib-001",
+        "reason": "sha256_exact",
+        "score": 1.0
+      }
+    ]
+  },
+  {
+    "case": "normalized_doi_duplicate",
+    "expected_duplicate": true,
+    "expected_reason": "doi_exact",
+    "actual_duplicate": true,
+    "actual_reason": "doi_exact",
+    "pass": true,
+    "matches": [
+      {
+        "doc_id": "lib-001",
+        "reason": "doi_exact",
+        "score": 1.0
+      }
+    ]
+  },
+  {
+    "case": "fuzzy_metadata_duplicate",
+    "expected_duplicate": true,
+    "expected_reason": "metadata_fuzzy",
+    "actual_duplicate": true,
+    "actual_reason": "metadata_fuzzy",
+    "pass": true,
+    "matches": [
+      {
+        "doc_id": "lib-002",
+        "reason": "metadata_fuzzy",
+        "score": 0.9907
+      }
+    ]
+  },
+  {
+    "case": "unique_document",
+    "expected_duplicate": false,
+    "expected_reason": "",
+    "actual_duplicate": false,
+    "actual_reason": "",
+    "pass": true,
+    "matches": []
+  }
+]

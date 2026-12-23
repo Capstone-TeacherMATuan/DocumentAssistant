@@ -1,0 +1,49 @@
+{
+  "experiment": "A06",
+  "backend": "local_in_memory",
+  "corpus_size": 201,
+  "disclaimer": "Kết quả chỉ mang tính tham khảo, không thay thế đánh giá của con người và không kết luận đạo văn. (Reference only — not a plagiarism verdict.)",
+  "config": {
+    "version": "a06-v1.0",
+    "shingle_k": 5,
+    "verbatim_containment_threshold": 0.45,
+    "verbatim_jaccard_threshold": 0.3,
+    "semantic_threshold": 0.86,
+    "min_match_words": 12,
+    "window_words": 60,
+    "window_stride_words": 45,
+    "top_k_candidates": 3,
+    "title_fuzzy_threshold": 0.88
+  },
+  "file_dedup_passed": "4/4",
+  "pairs_metrics": {
+    "tp": 67,
+    "fp": 0,
+    "tn": 30,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.9571,
+    "f1": 0.9781,
+    "accuracy": 0.97
+  },
+  "draft_latency_s": {
+    "count": 30,
+    "p50": 2.718,
+    "p95": 3.4902,
+    "max": 3.543
+  },
+  "acl_negative_leaks": 0,
+  "targets": {
+    "slo_36_precision_ge": 0.9,
+    "slo_37_recall_ge": 0.85,
+    "slo_23_p95_le_s": 60.0,
+    "acl_leaks_eq": 0
+  },
+  "status": {
+    "slo_36_precision_pass": true,
+    "slo_37_recall_pass": true,
+    "slo_23_latency_pass": true,
+    "acl_zero_leak_pass": true
+  },
+  "api_cost_usd": 0.0
+}
