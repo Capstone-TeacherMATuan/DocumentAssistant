@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-12-23T13:03:40.301369+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.13.14",
+  "cpu_count_logical": 16,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_dim": 384,
+  "backend": "local_in_memory",
+  "corpus_size": 201,
+  "api_cost_usd": 0.0
+}

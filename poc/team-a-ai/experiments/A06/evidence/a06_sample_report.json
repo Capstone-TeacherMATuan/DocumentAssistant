@@ -1,0 +1,51 @@
+{
+  "draft_id": "draft-001",
+  "ai_generated": true,
+  "disclaimer": "Kết quả chỉ mang tính tham khảo, không thay thế đánh giá của con người và không kết luận đạo văn. (Reference only — not a plagiarism verdict.)",
+  "backend": "local_in_memory",
+  "corpus_size": 201,
+  "config": {
+    "version": "a06-v1.0",
+    "shingle_k": 5,
+    "verbatim_containment_threshold": 0.45,
+    "verbatim_jaccard_threshold": 0.3,
+    "semantic_threshold": 0.86,
+    "min_match_words": 12,
+    "window_words": 60,
+    "window_stride_words": 45,
+    "top_k_candidates": 3,
+    "title_fuzzy_threshold": 0.88
+  },
+  "formula": "overall_similarity_percent = unique_matched_draft_words / total_draft_words * 100",
+  "total_words": 5000,
+  "matched_words": 60,
+  "overall_similarity_percent": 1.2,
+  "verbatim_similarity_percent": 1.2,
+  "semantic_candidate_percent": 0.0,
+  "source_breakdown": [
+    {
+      "source_doc_id": "a06-doc-00011",
+      "matched_words": 60,
+      "similarity_percent": 1.2
+    }
+  ],
+  "matched_segments": [
+    {
+      "window_id": 0,
+      "draft_char_start": 0,
+      "draft_char_end": 528,
+      "draft_word_start": 0,
+      "draft_word_end": 60,
+      "draft_excerpt": "retrieval-augmented generation combines dense vector search with lexical matching to ground language model responses in verifiable document passages and reduce unsupported hallucinations during scholarly reading In empir",
+      "match_type": "verbatim",
+      "containment_score": 0.386,
+      "jaccard_score": 0.386,
+      "semantic_score": 0.9427,
+      "source_doc_id": "a06-doc-00011",
+      "source_page": 1,
+      "source_offset_start": 0,
+      "source_offset_end": 211,
+      "source_excerpt": "retrieval-augmented generation combines dense vector search with lexical matching to ground language model responses in verifiable document passages and reduce unsupported hallucinations during scholarly reading"
+    }
+  ]
+}
