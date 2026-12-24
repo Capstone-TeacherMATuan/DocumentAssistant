@@ -13,4 +13,8 @@
 | Image receive | The activity's shared-file intent handler displayed the name of a generated MediaStore image. | Intent was delivered directly by the test; no actual external app or outgoing share was exercised. |
 | Local notification | With permission automatically granted by the test framework, button posted a notification visible in NotificationManager's active list. | Permission prompt, notification tap and remote push were not tested. |
 
-An initial notification test failed because the test install did not have notification permission. The test was updated to grant that permission before testing; the final suite passed. Camera capture, five real camera/scan documents, full OCR accuracy, outgoing share, TTS audio and push delivery remain unverified. iOS is not implemented or tested. These checks do not establish full B07 acceptance.
+An initial notification test failed because the test install did not have notification permission. The test was updated to grant that permission before testing; the final suite passed. These automated checks do not establish full B07 acceptance.
+
+## User-reported manual verification
+
+After following the manual verification guide, the user reported that all capabilities worked correctly. This is a user-reported result, separate from the automated run above; device/API, test inputs, individual observations, and screenshots were not supplied. The report does not establish real-document OCR accuracy, production authorization, remote push, or iOS behavior.
