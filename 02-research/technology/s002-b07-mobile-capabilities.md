@@ -25,4 +25,4 @@ Deep link thử bằng custom scheme: public, private bị từ chối và route
 
 ## Kết luận và tồn đọng
 
-Bằng chứng cho thấy một số API Android hoạt động trong các tình huống emulator tổng hợp. Chưa chứng minh camera thực, OCR trên năm ảnh tài liệu thật, chia sẻ giữa app, QR qua camera, TTS audio, remote push, iOS hoặc bảo mật production. Không đánh dấu toàn bộ B07 đạt chỉ từ 6 test. Không phát sinh chi phí dịch vụ trong thử nghiệm local; effort/chi phí triển khai thật chưa đo. Review: pending.
+Bằng chứng tự động cho thấy một số API Android hoạt động trong các tình huống emulator tổng hợp. Sau khi thực hiện theo hướng dẫn kiểm thử thủ công, người dùng báo cáo tất cả capability hoạt động đúng. Đây là kết quả do người dùng báo cáo, tách biệt với test tự động; chưa cung cấp thiết bị/API, dữ liệu, kết quả từng bước hoặc screenshot. Chưa chứng minh độ chính xác OCR trên tài liệu thực, remote push, iOS hoặc bảo mật production. Không phát sinh chi phí dịch vụ trong thử nghiệm local; effort/chi phí triển khai thật chưa đo. Review: pending.
