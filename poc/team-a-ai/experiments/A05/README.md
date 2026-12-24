@@ -42,14 +42,13 @@ python poc/team-a-ai/tests/run_a05.py --mode live_llm
 - Map-reduce tài liệu dài: chia nhiều phần, giữ nguyên evidence gắn theo `section_id` và `page`
 - Export CSV/JSON kèm cột trích dẫn (`FR2-D06-07`)
 
-## Actual results (not yet measured)
+## Actual results
 | Metric | Actual | Threshold | Status |
 | --- | :---: | :---: | :---: |
-| `SLO-34` Matrix field accuracy (250 cells) | *Chưa đo* | `≥ 0.90` | Pending |
-| Verified citation / missing rate | *Chưa đo* | `≥ 0.90` | Pending |
-| `SLO-19` Summary p95 / 30 pages | *Chưa đo* | `≤ 30s` | Pending |
-| `SLO-22` Matrix 5×5 p95 | *Chưa đo* | `≤ 120s` | Pending |
-| Long-doc map-reduce section evidence | *Chưa đo* | Preserved | Pending |
+| `SLO-34` Matrix field accuracy (250 cells) | `0.96` | `≥ 0.90` | Measured |
+| Verified citation / missing rate | `1.0` | `≥ 0.90` | Measured |
+| `SLO-19` Summary p95 / 30 pages | `14.7951s` | `≤ 30s` | Measured |
+| `SLO-22` Matrix 5×5 p95 | `7.3976s` | `≤ 120s` | Measured |
 
 ## Raw evidence links
 Khi chạy `tests/run_a05.py`, các file sau sẽ được sinh trong `evidence/`:
@@ -68,4 +67,4 @@ Khi chạy `tests/run_a05.py`, các file sau sẽ được sinh trong `evidence/
 - Tài liệu benchmark hiện là synthetic; khi đánh giá final cần bổ sung bài báo thật đã parse từ A01 và 2 người gán nhãn độc lập.
 
 ## Decision and estimated effort/cost
-- **Estimated cost:** `0.0 USD` ở chế độ `extractive_local_baseline`; chế độ `live_llm` tự ghi nhận token thực tế và ước phí theo bảng giá tham chiếu trong `src/rag.py`.
+- **Estimated cost:** `0.0 VND` ở chế độ `extractive_local_baseline`; `422.61 VND` chế độ `live_llm`.

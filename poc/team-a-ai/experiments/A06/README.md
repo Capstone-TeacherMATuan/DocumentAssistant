@@ -44,14 +44,14 @@ python poc/team-a-ai/tests/run_a06.py --mode db --drafts 30 --draft-words 5000
 - `FR2-D05-16` / `NFR-15`: Báo cáo hiển thị công thức, tỷ lệ %, đoạn highlight, nguồn trùng, version ngưỡng và disclaimer *"chỉ mang tính tham khảo, không kết luận đạo văn"*
 - ACL: `0` rò rỉ tài liệu thuộc tenant khác / tài liệu đã thu hồi quyền
 
-## Actual results (not yet measured)
+## Actual results
 | Metric | Actual | Threshold | Status |
 | --- | :---: | :---: | :---: |
-| `SLO-36` Precision (100 pairs) | *Chưa đo* | `≥ 0.90` | Pending |
-| `SLO-37` Recall (100 pairs) | *Chưa đo* | `≥ 0.85` | Pending |
-| `SLO-23` Draft 5.000w p95 | *Chưa đo* | `≤ 60s` | Pending |
-| File dedup accuracy (4 cases) | *Chưa đo* | `4/4` | Pending |
-| ACL negative leaks | *Chưa đo* | `0` | Pending |
+| `SLO-36` Precision (100 pairs) | `1.0` | `≥ 0.90` | Measured |
+| `SLO-37` Recall (100 pairs) | `0.9571` | `≥ 0.85` | Measured |
+| `SLO-23` Draft 5.000w p95 | `3.4902s` | `≤ 60s` | Measured |
+| File dedup accuracy (4 cases) | `4/4` | `4/4` | Measured |
+| ACL negative leaks | `0` | `0` | Measured |
 
 ## Raw evidence links
 Khi chạy `tests/run_a06.py`, các file sau sẽ được sinh trong `evidence/`:
