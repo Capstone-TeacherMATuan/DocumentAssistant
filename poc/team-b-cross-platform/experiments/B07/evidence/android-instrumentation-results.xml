@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="6" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-23T04:16:21" hostname="localhost">
+  <testsuite name="vn.documentassistant.b07.MobileCapabilityTest" tests="6" failures="0" errors="0" skipped="0" time="13.393" timestamp="2026-12-23T04:16:21" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="receivedImageShowsMetadata" classname="vn.documentassistant.b07.MobileCapabilityTest" time="2.488" />
+    <testcase name="locallyStoredTextCanBeReadBack" classname="vn.documentassistant.b07.MobileCapabilityTest" time="2.049" />
+    <testcase name="syntheticOcrFiveImages" classname="vn.documentassistant.b07.MobileCapabilityTest" time="4.069" />
+    <testcase name="demoLinkDecisions" classname="vn.documentassistant.b07.MobileCapabilityTest" time="1.489" />
+    <testcase name="syntheticQr" classname="vn.documentassistant.b07.MobileCapabilityTest" time="2.053" />
+    <testcase name="localNotificationIsPosted" classname="vn.documentassistant.b07.MobileCapabilityTest" time="1.245" />
+  </testsuite>
+</testsuites>
